@@ -1,0 +1,178 @@
+{
+ "regla": "cada dia, 3 selecciones de Betano de partidos distintos, cada una a 1.15 o menos, con cuota multiplicada >= 1.30; se elige la combinacion de mayor probabilidad (promedio del % del motor y del % de las casas).",
+ "escalera": {
+  "seguidos": 1,
+  "mejor_racha": 1,
+  "salieron": 1,
+  "fallaron": 0,
+  "actualizado": 1797091043
+ },
+ "pasos_en_juego": [
+  {
+   "dia": "2026-12-12",
+   "calculado": 1797087533,
+   "estado": "pendiente",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.304,
+   "prob": 0.786,
+   "patas": [
+    {
+     "fid": 1563333,
+     "ts": 1797087600,
+     "partido": "West Ham - Bristol City",
+     "competicion": "Championship (England)",
+     "inicio": "sáb 12-12 10:00",
+     "bet": 12,
+     "v": "Home/Draw",
+     "sel": "West Ham o empate",
+     "o": 1.15,
+     "pmot": 0.8989,
+     "pcas": 0.8554,
+     "p": 0.8869
+    },
+    {
+     "fid": 1570489,
+     "ts": 1797096600,
+     "partido": "Malaga - Barcelona",
+     "competicion": "La Liga (Spain)",
+     "inicio": "sáb 12-12 12:30",
+     "bet": 16,
+     "v": "Under 2.5",
+     "sel": "Malaga: menos de 2.5 goles",
+     "o": 1.06,
+     "pmot": 0.9519,
+     "pcas": 0.9069,
+     "p": 0.9445
+    },
+    {
+     "fid": 1552849,
+     "ts": 1797104700,
+     "partido": "Le Havre - Le Mans",
+     "competicion": "Ligue 1 (France)",
+     "inicio": "sáb 12-12 14:45",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.07,
+     "pmot": 0.9465,
+     "pcas": 0.9006,
+     "p": 0.9382
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-13",
+   "calculado": 1797091043,
+   "estado": "pendiente",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.306,
+   "prob": 0.806,
+   "patas": [
+    {
+     "fid": 1494829,
+     "ts": 1797177600,
+     "partido": "Brann - Aalesund",
+     "competicion": "Eliteserien (Norway)",
+     "inicio": "dom 13-12 11:00",
+     "bet": 5,
+     "v": "Over 1.5",
+     "sel": "Partido: más de 1.5 goles",
+     "o": 1.07,
+     "pmot": 0.9535,
+     "pcas": 0.8991,
+     "p": 0.9408
+    },
+    {
+     "fid": 1639815,
+     "ts": 1797188400,
+     "partido": "Independiente del Valle - Barcelona SC",
+     "competicion": "Liga Pro (Ecuador)",
+     "inicio": "dom 13-12 14:00",
+     "bet": 12,
+     "v": "Home/Draw",
+     "sel": "Independiente del Valle o empate",
+     "o": 1.1,
+     "pmot": 0.9468,
+     "pcas": 0.8705,
+     "p": 0.9209
+    },
+    {
+     "fid": 1650874,
+     "ts": 1797193800,
+     "partido": "USA - Jamaica",
+     "competicion": "Friendlies",
+     "inicio": "dom 13-12 15:30",
+     "bet": 12,
+     "v": "Home/Draw",
+     "sel": "USA o empate",
+     "o": 1.11,
+     "pmot": 0.9601,
+     "pcas": 0.8743,
+     "p": 0.9298
+    }
+   ]
+  }
+ ],
+ "ultimos": [
+  {
+   "dia": "2026-12-11",
+   "calculado": 1797007402,
+   "estado": "salió",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.306,
+   "prob": 0.771,
+   "patas": [
+    {
+     "fid": 1584494,
+     "ts": 1797008400,
+     "partido": "Çorum FK - Amed",
+     "competicion": "Süper Lig (Turkey)",
+     "inicio": "vie 11-12 12:00",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.06,
+     "pmot": 0.9344,
+     "pcas": 0.9136,
+     "p": 0.9397
+    },
+    {
+     "fid": 1570486,
+     "ts": 1797019200,
+     "partido": "Elche - Sevilla",
+     "competicion": "La Liga (Spain)",
+     "inicio": "vie 11-12 15:00",
+     "bet": 5,
+     "v": "Under 4.5",
+     "sel": "Partido: menos de 4.5 goles",
+     "o": 1.13,
+     "pmot": 0.9104,
+     "pcas": 0.8498,
+     "p": 0.8889
+    },
+    {
+     "fid": 1563324,
+     "ts": 1797019200,
+     "partido": "Bolton - Wrexham",
+     "competicion": "Championship (England)",
+     "inicio": "vie 11-12 15:00",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.09,
+     "pmot": 0.9338,
+     "pcas": 0.8855,
+     "p": 0.9231
+    }
+   ],
+   "res": [
+    true,
+    true,
+    true
+   ]
+  }
+ ]
+}

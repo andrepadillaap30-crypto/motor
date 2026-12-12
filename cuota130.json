@@ -1,0 +1,1558 @@
+{
+ "actualizado": "12-12-2026 10:57",
+ "regla": "por partido, la seleccion mas probable del motor entre las que las casas pagan 1.30 o mas (cuota tipica, mediana de las casas); 'auditor' = lo que dice el auditor de esa seleccion (SI, DUDOSA o NO), cuando la cubre",
+ "selecciones": [
+  {
+   "id": 1584496,
+   "inicio": "sáb 12-12 11:00",
+   "competicion": "Süper Lig (Turkey)",
+   "partido": "Eyüpspor - Galatasaray",
+   "seleccion": "Eyüpspor no pierde por 4 o más (hándicap +3.5)",
+   "cuota": 1.34,
+   "mejor_cuota": 1.4,
+   "casa": "Betfair",
+   "prob_motor": 0.842,
+   "confirmada": false,
+   "auditor": null
+  },
+  {
+   "id": 1561989,
+   "inicio": "sáb 12-12 11:00",
+   "competicion": "Bundesliga (Austria)",
+   "partido": "WSG Wattens - SCR Altach",
+   "seleccion": "Más de 7.5 corners",
+   "cuota": 1.3,
+   "mejor_cuota": 1.3,
+   "casa": "1xBet",
+   "prob_motor": 0.745,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.726,
+    "aviso": "fuera del XI de WSG Wattens: Nikolai Frederiksen (42% de los goles)"
+   }
+  },
+  {
+   "id": 1552852,
+   "inicio": "sáb 12-12 11:15",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Paris Saint Germain - Paris FC",
+   "seleccion": "Menos de 10.5 corners",
+   "cuota": 1.41,
+   "mejor_cuota": 1.44,
+   "casa": "Betano",
+   "prob_motor": 0.708,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.648,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1550233,
+   "inicio": "sáb 12-12 12:00",
+   "competicion": "Serie A (Italy)",
+   "partido": "Lecce - Sassuolo",
+   "seleccion": "Más de 0.5 goles en el 1er tiempo",
+   "cuota": 1.36,
+   "mejor_cuota": 1.4,
+   "casa": "Betano",
+   "prob_motor": 0.728,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.7,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1555448,
+   "inicio": "sáb 12-12 12:00",
+   "competicion": "Super League (Switzerland)",
+   "partido": "FC Zurich - Grasshoppers",
+   "seleccion": "FC Zurich: menos de 2.5 goles",
+   "cuota": 1.38,
+   "mejor_cuota": 1.4,
+   "casa": "Bet365",
+   "prob_motor": 0.787,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.714,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1555446,
+   "inicio": "sáb 12-12 12:00",
+   "competicion": "Super League (Switzerland)",
+   "partido": "FC ST. Gallen - FC Vaduz",
+   "seleccion": "FC ST. Gallen: menos de 3.5 goles",
+   "cuota": 1.32,
+   "mejor_cuota": 1.34,
+   "casa": "Betano",
+   "prob_motor": 0.724,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.716,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1558705,
+   "inicio": "sáb 12-12 12:15",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "RAAL La Louvière - Antwerp",
+   "seleccion": "Antwerp: más de 0.5 goles",
+   "cuota": 1.36,
+   "mejor_cuota": 1.38,
+   "casa": "Pinnacle",
+   "prob_motor": 0.777,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.724,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1557515,
+   "inicio": "sáb 12-12 12:30",
+   "competicion": "Premier League (England)",
+   "partido": "Manchester City - Chelsea",
+   "seleccion": "Chelsea: menos de 1.5 goles",
+   "cuota": 1.44,
+   "mejor_cuota": 1.47,
+   "casa": "Marathonbet",
+   "prob_motor": 0.731,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.685,
+    "aviso": "en el peor guion (si marca primero Chelsea) baja a 48%; ojo si la combinas con ese resultado"
+   }
+  },
+  {
+   "id": 1570489,
+   "inicio": "sáb 12-12 12:30",
+   "competicion": "La Liga (Spain)",
+   "partido": "Malaga - Barcelona",
+   "seleccion": "Barcelona gana por 2 o más (hándicap -1.5)",
+   "cuota": 1.47,
+   "mejor_cuota": 1.49,
+   "casa": "1xBet",
+   "prob_motor": 0.756,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.7,
+    "aviso": "en el peor guion (si marca primero Malaga) baja a 45%; ojo si la combinas con ese resultado"
+   }
+  },
+  {
+   "id": 1575249,
+   "inicio": "sáb 12-12 12:30",
+   "competicion": "Bundesliga (Germany)",
+   "partido": "Borussia Mönchengladbach - Eintracht Frankfurt",
+   "seleccion": "Eintracht Frankfurt: menos de 2.5 goles",
+   "cuota": 1.39,
+   "mejor_cuota": 1.44,
+   "casa": "Marathonbet",
+   "prob_motor": 0.738,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.695,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1552255,
+   "inicio": "sáb 12-12 12:45",
+   "competicion": "Eredivisie (Netherlands)",
+   "partido": "Heerenveen - GO Ahead Eagles",
+   "seleccion": "Menos de 4.5 goles",
+   "cuota": 1.34,
+   "mejor_cuota": 1.37,
+   "casa": "Pinnacle",
+   "prob_motor": 0.737,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.703,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1575569,
+   "inicio": "sáb 12-12 13:00",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Maritimo - Rio Ave",
+   "seleccion": "Más de 1.5 goles",
+   "cuota": 1.4,
+   "mejor_cuota": 1.43,
+   "casa": "Pinnacle",
+   "prob_motor": 0.727,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.701,
+    "aviso": "el último partido (Rio Ave de visita) no se dio: Arouca 0"
+   }
+  },
+  {
+   "id": 1561988,
+   "inicio": "sáb 12-12 13:30",
+   "competicion": "Bundesliga (Austria)",
+   "partido": "Rapid Vienna - Ried",
+   "seleccion": "Gana Rapid Vienna",
+   "cuota": 1.3,
+   "mejor_cuota": 1.31,
+   "casa": "Pinnacle",
+   "prob_motor": 0.796,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.751,
+    "aviso": "en el peor guion (si marca primero Ried) baja a 48%; ojo si la combinas con ese resultado"
+   }
+  },
+  {
+   "id": 1555447,
+   "inicio": "sáb 12-12 14:30",
+   "competicion": "Super League (Switzerland)",
+   "partido": "BSC Young Boys - Lausanne",
+   "seleccion": "BSC Young Boys: más de 1.5 goles",
+   "cuota": 1.33,
+   "mejor_cuota": 1.38,
+   "casa": "1xBet",
+   "prob_motor": 0.734,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.703,
+    "aviso": "el último partido (lo que permitió Lausanne de visita) no se dio: Servette FC 0"
+   }
+  },
+  {
+   "id": 1576267,
+   "inicio": "sáb 12-12 14:30",
+   "competicion": "2. Bundesliga (Germany)",
+   "partido": "Dynamo Dresden - Energie Cottbus",
+   "seleccion": "Energie Cottbus no pierde por 2 o más (hándicap +1.5)",
+   "cuota": 1.4,
+   "mejor_cuota": 1.42,
+   "casa": "Bet365",
+   "prob_motor": 0.728,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.685,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1550229,
+   "inicio": "sáb 12-12 14:45",
+   "competicion": "Serie A (Italy)",
+   "partido": "Como - Bologna",
+   "seleccion": "Más de 0.5 goles en el 1er tiempo",
+   "cuota": 1.34,
+   "mejor_cuota": 1.35,
+   "casa": "Marathonbet",
+   "prob_motor": 0.728,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.706,
+    "aviso": "Bologna de visita: solo 2 de 8"
+   }
+  },
+  {
+   "id": 1552846,
+   "inicio": "sáb 12-12 14:45",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Angers - Strasbourg",
+   "seleccion": "Más de 0.5 goles en el 1er tiempo",
+   "cuota": 1.3,
+   "mejor_cuota": 1.37,
+   "casa": "Betano",
+   "prob_motor": 0.769,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.752,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1552851,
+   "inicio": "sáb 12-12 14:45",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Nice - Lens",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.35,
+   "mejor_cuota": 1.45,
+   "casa": "Betano",
+   "prob_motor": 0.686,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.674,
+    "aviso": "el último partido (Nice en casa) no se dio: Estac Troyes 14"
+   }
+  },
+  {
+   "id": 1552848,
+   "inicio": "sáb 12-12 14:45",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Stade Brestois 29 - Estac Troyes",
+   "seleccion": "Estac Troyes: menos de 1.5 goles",
+   "cuota": 1.35,
+   "mejor_cuota": 1.36,
+   "casa": "Marathonbet",
+   "prob_motor": 0.732,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.724,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1552849,
+   "inicio": "sáb 12-12 14:45",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Le Havre - Le Mans",
+   "seleccion": "Le Mans: más de 0.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.3,
+   "casa": "Pinnacle",
+   "prob_motor": 0.779,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.762,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1558706,
+   "inicio": "sáb 12-12 14:45",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Zulte Waregem - Standard Liege",
+   "seleccion": "Más de 1.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.34,
+   "casa": "Betano",
+   "prob_motor": 0.769,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.749,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1558699,
+   "inicio": "sáb 12-12 14:45",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "SK Beveren - Cercle Brugge",
+   "seleccion": "Más de 0.5 goles en el 1er tiempo",
+   "cuota": 1.3,
+   "mejor_cuota": 1.37,
+   "casa": "Betano",
+   "prob_motor": 0.728,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.714,
+    "aviso": "el último partido (SK Beveren en casa) no se dio: Gent 0"
+   }
+  },
+  {
+   "id": 1570484,
+   "inicio": "sáb 12-12 15:00",
+   "competicion": "La Liga (Spain)",
+   "partido": "Real Betis - Racing Santander",
+   "seleccion": "Menos de 2.5 goles en el 1er tiempo",
+   "cuota": 1.3,
+   "mejor_cuota": 1.3,
+   "casa": "Marathonbet",
+   "prob_motor": 0.752,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.736,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1552260,
+   "inicio": "sáb 12-12 15:00",
+   "competicion": "Eredivisie (Netherlands)",
+   "partido": "PEC Zwolle - Excelsior",
+   "seleccion": "Menos de 3.5 goles",
+   "cuota": 1.4,
+   "mejor_cuota": 1.44,
+   "casa": "Betano",
+   "prob_motor": 0.726,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.694,
+    "aviso": "Excelsior de visita: solo 2 de 8"
+   }
+  },
+  {
+   "id": 1575568,
+   "inicio": "sáb 12-12 15:30",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "GIL Vicente - Sporting CP",
+   "seleccion": "Menos de 3.5 goles",
+   "cuota": 1.33,
+   "mejor_cuota": 1.35,
+   "casa": "Pinnacle",
+   "prob_motor": 0.775,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.735,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1639845,
+   "inicio": "sáb 12-12 16:30",
+   "competicion": "Liga Pro (Ecuador)",
+   "partido": "Delfin SC - Tecnico Universitario",
+   "seleccion": "Delfin SC: menos de 2.5 goles",
+   "cuota": 1.34,
+   "mejor_cuota": 1.39,
+   "casa": "Betano",
+   "prob_motor": 0.788,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.727,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1639847,
+   "inicio": "sáb 12-12 16:30",
+   "competicion": "Liga Pro (Ecuador)",
+   "partido": "Orense SC - Manta FC",
+   "seleccion": "Orense SC: menos de 3.5 goles",
+   "cuota": 1.44,
+   "mejor_cuota": 1.5,
+   "casa": "Betfair",
+   "prob_motor": 0.879,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.768,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1654478,
+   "inicio": "sáb 12-12 17:00",
+   "competicion": "Liga Profesional Argentina (Argentina)",
+   "partido": "Rosario Central - River Plate",
+   "seleccion": "River Plate no pierde por 3 o más (hándicap +2.5)",
+   "cuota": 10.95,
+   "mejor_cuota": 17.0,
+   "casa": "Bet365",
+   "prob_motor": 0.974,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "NO",
+    "prob": 0.517,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1654479,
+   "inicio": "sáb 12-12 18:30",
+   "competicion": "Major League Soccer (USA)",
+   "partido": "New England Revolution - Charlotte",
+   "seleccion": "Charlotte: más de 0.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.32,
+   "casa": "Pinnacle",
+   "prob_motor": 0.778,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.755,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1654480,
+   "inicio": "sáb 12-12 21:00",
+   "competicion": "Major League Soccer (USA)",
+   "partido": "Vancouver Whitecaps - St. Louis City",
+   "seleccion": "St. Louis City: más de 0.5 goles",
+   "cuota": 1.48,
+   "mejor_cuota": 1.53,
+   "casa": "Betfair",
+   "prob_motor": 0.729,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.675,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1584500,
+   "inicio": "dom 13-12 05:30",
+   "competicion": "Süper Lig (Turkey)",
+   "partido": "Kocaelispor - Gençlerbirliği S.K.",
+   "seleccion": "Menos de 3.5 goles",
+   "cuota": 1.33,
+   "mejor_cuota": 1.36,
+   "casa": "Pinnacle",
+   "prob_motor": 0.775,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.752,
+    "aviso": "el último partido (Gençlerbirliği S.K. de visita) no se dio: Samsunspor 4"
+   }
+  },
+  {
+   "id": 1552256,
+   "inicio": "dom 13-12 06:15",
+   "competicion": "Eredivisie (Netherlands)",
+   "partido": "PSV Eindhoven - Telstar",
+   "seleccion": "Menos de 5.5 goles",
+   "cuota": 1.32,
+   "mejor_cuota": 1.36,
+   "casa": "Betfair",
+   "prob_motor": 0.78,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.737,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1550232,
+   "inicio": "dom 13-12 06:30",
+   "competicion": "Serie A (Italy)",
+   "partido": "Lazio - AS Roma",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.31,
+   "mejor_cuota": 1.31,
+   "casa": "1xBet",
+   "prob_motor": 0.742,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.721,
+    "aviso": "el último partido (AS Roma de visita) no se dio: Bologna 13"
+   }
+  },
+  {
+   "id": 1558698,
+   "inicio": "dom 13-12 07:30",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Anderlecht - Charleroi",
+   "seleccion": "Anderlecht: menos de 2.5 goles",
+   "cuota": 1.31,
+   "mejor_cuota": 1.32,
+   "casa": "Betano",
+   "prob_motor": 0.788,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.75,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1576261,
+   "inicio": "dom 13-12 07:30",
+   "competicion": "2. Bundesliga (Germany)",
+   "partido": "Vfl Bochum - FC Heidenheim",
+   "seleccion": "Vfl Bochum o empate",
+   "cuota": 1.39,
+   "mejor_cuota": 1.45,
+   "casa": "Betano",
+   "prob_motor": 0.689,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.683,
+    "aviso": "en el peor guion (si marca primero FC Heidenheim) baja a 41%; ojo si la combinas con ese resultado"
+   }
+  },
+  {
+   "id": 1576263,
+   "inicio": "dom 13-12 07:30",
+   "competicion": "2. Bundesliga (Germany)",
+   "partido": "SpVgg Greuther Furth - VfL Wolfsburg",
+   "seleccion": "VfL Wolfsburg o empate",
+   "cuota": 1.3,
+   "mejor_cuota": 1.31,
+   "casa": "Pinnacle",
+   "prob_motor": 0.769,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.742,
+    "aviso": "en el peor guion (si marca primero SpVgg Greuther Furth) baja a 46%; ojo si la combinas con ese resultado"
+   }
+  },
+  {
+   "id": 1576268,
+   "inicio": "dom 13-12 07:30",
+   "competicion": "2. Bundesliga (Germany)",
+   "partido": "VfL Osnabruck - FC St. Pauli",
+   "seleccion": "Menos de 12.5 corners",
+   "cuota": 1.3,
+   "mejor_cuota": 1.3,
+   "casa": "1xBet",
+   "prob_motor": 0.742,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.72,
+    "aviso": "el último partido (FC St. Pauli de visita) no se dio: Dynamo Dresden 15"
+   }
+  },
+  {
+   "id": 1570483,
+   "inicio": "dom 13-12 08:00",
+   "competicion": "La Liga (Spain)",
+   "partido": "Atletico Madrid - Valencia",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.36,
+   "mejor_cuota": 1.4,
+   "casa": "1xBet",
+   "prob_motor": 0.741,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.686,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1584499,
+   "inicio": "dom 13-12 08:00",
+   "competicion": "Süper Lig (Turkey)",
+   "partido": "Göztepe - Konyaspor",
+   "seleccion": "Konyaspor no pierde por 2 o más (hándicap +1.5)",
+   "cuota": 1.3,
+   "mejor_cuota": 1.35,
+   "casa": "Betano",
+   "prob_motor": 0.728,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.718,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1584501,
+   "inicio": "dom 13-12 08:00",
+   "competicion": "Süper Lig (Turkey)",
+   "partido": "Rizespor - Başakşehir",
+   "seleccion": "Rizespor: menos de 2.5 goles",
+   "cuota": 1.32,
+   "mejor_cuota": 1.34,
+   "casa": "Pinnacle",
+   "prob_motor": 0.725,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.72,
+    "aviso": "el último partido (Rizespor en casa) no se dio: Kasımpaşa 3"
+   }
+  },
+  {
+   "id": 1555444,
+   "inicio": "dom 13-12 08:00",
+   "competicion": "Super League (Switzerland)",
+   "partido": "FC Luzern - Servette FC",
+   "seleccion": "FC Luzern: menos de 2.5 goles",
+   "cuota": 1.35,
+   "mejor_cuota": 1.36,
+   "casa": "Bet365",
+   "prob_motor": 0.827,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.758,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1552259,
+   "inicio": "dom 13-12 08:30",
+   "competicion": "Eredivisie (Netherlands)",
+   "partido": "Willem II - ADO Den Haag",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.4,
+   "mejor_cuota": 1.45,
+   "casa": "Betano",
+   "prob_motor": 0.687,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.656,
+    "aviso": "ADO Den Haag de visita: solo 3 de 6"
+   }
+  },
+  {
+   "id": 1552254,
+   "inicio": "dom 13-12 08:30",
+   "competicion": "Eredivisie (Netherlands)",
+   "partido": "Groningen - Feyenoord",
+   "seleccion": "Menos de 4.5 goles",
+   "cuota": 1.31,
+   "mejor_cuota": 1.33,
+   "casa": "1xBet",
+   "prob_motor": 0.787,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.744,
+    "aviso": "Feyenoord de visita: solo 3 de 8"
+   }
+  },
+  {
+   "id": 1561987,
+   "inicio": "dom 13-12 08:30",
+   "competicion": "Bundesliga (Austria)",
+   "partido": "Red Bull Salzburg - Wolfsberger AC",
+   "seleccion": "Más de 2.5 goles",
+   "cuota": 1.31,
+   "mejor_cuota": 1.34,
+   "casa": "Betano",
+   "prob_motor": 0.75,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.733,
+    "aviso": "el último partido (Red Bull Salzburg en casa) no se dio: Sparta Praha 1"
+   }
+  },
+  {
+   "id": 1561985,
+   "inicio": "dom 13-12 08:30",
+   "competicion": "Bundesliga (Austria)",
+   "partido": "Grazer AK - Sturm Graz",
+   "seleccion": "Grazer AK: más de 0.5 goles",
+   "cuota": 1.4,
+   "mejor_cuota": 1.45,
+   "casa": "Betano",
+   "prob_motor": 0.74,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.701,
+    "aviso": "Grazer AK en casa: solo 4 de 8"
+   }
+  },
+  {
+   "id": 1557507,
+   "inicio": "dom 13-12 09:00",
+   "competicion": "Premier League (England)",
+   "partido": "Arsenal - Bournemouth",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.31,
+   "mejor_cuota": 1.35,
+   "casa": "1xBet",
+   "prob_motor": 0.743,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.705,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1557508,
+   "inicio": "dom 13-12 09:00",
+   "competicion": "Premier League (England)",
+   "partido": "Brighton - Everton",
+   "seleccion": "Everton: menos de 1.5 goles",
+   "cuota": 1.33,
+   "mejor_cuota": 1.36,
+   "casa": "Betano",
+   "prob_motor": 0.774,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.737,
+    "aviso": "el último partido (lo que permitió Brighton en casa) no se dio: Monaco 2"
+   }
+  },
+  {
+   "id": 1557516,
+   "inicio": "dom 13-12 09:00",
+   "competicion": "Premier League (England)",
+   "partido": "Sunderland - Nottingham Forest",
+   "seleccion": "No hay empate",
+   "cuota": 1.35,
+   "mejor_cuota": 1.38,
+   "casa": "1xBet",
+   "prob_motor": 0.724,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.703,
+    "aviso": "el último partido (Nottingham Forest de visita) no se dio: Hull City 1-1"
+   }
+  },
+  {
+   "id": 1563327,
+   "inicio": "dom 13-12 09:00",
+   "competicion": "Championship (England)",
+   "partido": "Lincoln - Norwich",
+   "seleccion": "Más de 0.5 goles en el 1er tiempo",
+   "cuota": 1.31,
+   "mejor_cuota": 1.37,
+   "casa": "Betano",
+   "prob_motor": 0.728,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.71,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1550230,
+   "inicio": "dom 13-12 09:00",
+   "competicion": "Serie A (Italy)",
+   "partido": "Inter - Torino",
+   "seleccion": "Más de 8.5 corners",
+   "cuota": 1.42,
+   "mejor_cuota": 1.5,
+   "casa": "Betfair",
+   "prob_motor": 0.739,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.657,
+    "aviso": "Torino de visita: solo 2 de 8"
+   }
+  },
+  {
+   "id": 1552850,
+   "inicio": "dom 13-12 09:00",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Lorient - Lille",
+   "seleccion": "Lille: más de 0.5 goles",
+   "cuota": 1.33,
+   "mejor_cuota": 1.38,
+   "casa": "1xBet",
+   "prob_motor": 0.729,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.704,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1575252,
+   "inicio": "dom 13-12 09:30",
+   "competicion": "Bundesliga (Germany)",
+   "partido": "FSV Mainz 05 - SC Freiburg",
+   "seleccion": "FSV Mainz 05 o empate",
+   "cuota": 1.44,
+   "mejor_cuota": 1.47,
+   "casa": "Betano",
+   "prob_motor": 0.689,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "NO",
+    "prob": 0.653,
+    "aviso": "en su condición no se viene dando (2 de 8 y 3 de 8)"
+   }
+  },
+  {
+   "id": 1558700,
+   "inicio": "dom 13-12 10:00",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Club Brugge KV - KVC Westerlo",
+   "seleccion": "KVC Westerlo: menos de 1.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.32,
+   "casa": "Marathonbet",
+   "prob_motor": 0.731,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.716,
+    "aviso": "en el peor guion (si marca primero KVC Westerlo) baja a 45%; ojo si la combinas con ese resultado"
+   }
+  },
+  {
+   "id": 1556733,
+   "inicio": "dom 13-12 10:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Heart Of Midlothian - Motherwell",
+   "seleccion": "Menos de 12.5 corners",
+   "cuota": 1.3,
+   "mejor_cuota": 1.3,
+   "casa": "Marathonbet",
+   "prob_motor": 0.742,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.703,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1570485,
+   "inicio": "dom 13-12 10:15",
+   "competicion": "La Liga (Spain)",
+   "partido": "Deportivo La Coruna - Athletic Club",
+   "seleccion": "Más de 1.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.32,
+   "casa": "Betano",
+   "prob_motor": 0.77,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.758,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1575570,
+   "inicio": "dom 13-12 10:30",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Moreirense - Famalicao",
+   "seleccion": "Moreirense: menos de 1.5 goles",
+   "cuota": 1.32,
+   "mejor_cuota": 1.35,
+   "casa": "1xBet",
+   "prob_motor": 0.76,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.731,
+    "aviso": "Moreirense en casa: solo 4 de 8"
+   }
+  },
+  {
+   "id": 1575565,
+   "inicio": "dom 13-12 10:30",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Casa Pia - Nacional",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.34,
+   "mejor_cuota": 1.36,
+   "casa": "Betano",
+   "prob_motor": 0.741,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.7,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1555443,
+   "inicio": "dom 13-12 10:30",
+   "competicion": "Super League (Switzerland)",
+   "partido": "FC Lugano - FC Thun",
+   "seleccion": "Menos de 4.5 goles",
+   "cuota": 1.4,
+   "mejor_cuota": 1.44,
+   "casa": "Pinnacle",
+   "prob_motor": 0.741,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.699,
+    "aviso": "contra rivales parecidos no se dio (5 de 12)"
+   }
+  },
+  {
+   "id": 1555445,
+   "inicio": "dom 13-12 10:30",
+   "competicion": "Super League (Switzerland)",
+   "partido": "FC Sion - FC Basel 1893",
+   "seleccion": "FC Basel 1893: menos de 1.5 goles",
+   "cuota": 1.46,
+   "mejor_cuota": 1.47,
+   "casa": "Marathonbet",
+   "prob_motor": 0.732,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.689,
+    "aviso": "FC Basel 1893 de visita: solo 4 de 8"
+   }
+  },
+  {
+   "id": 1552253,
+   "inicio": "dom 13-12 10:45",
+   "competicion": "Eredivisie (Netherlands)",
+   "partido": "AZ Alkmaar - NEC Nijmegen",
+   "seleccion": "Menos de 4.5 goles",
+   "cuota": 1.32,
+   "mejor_cuota": 1.33,
+   "casa": "Pinnacle",
+   "prob_motor": 0.787,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.748,
+    "aviso": "NEC Nijmegen de visita: solo 4 de 8"
+   }
+  },
+  {
+   "id": 1584497,
+   "inicio": "dom 13-12 11:00",
+   "competicion": "Süper Lig (Turkey)",
+   "partido": "Fenerbahçe - Trabzonspor",
+   "seleccion": "Menos de 4.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.33,
+   "casa": "Betano",
+   "prob_motor": 0.74,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.732,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1561986,
+   "inicio": "dom 13-12 11:00",
+   "competicion": "Bundesliga (Austria)",
+   "partido": "Lask Linz - Austria Vienna",
+   "seleccion": "Gana Lask Linz",
+   "cuota": 1.4,
+   "mejor_cuota": 1.45,
+   "casa": "Bet365",
+   "prob_motor": 0.772,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.685,
+    "aviso": "en el peor guion (si marca primero Austria Vienna) baja a 38%; ojo si la combinas con ese resultado"
+   }
+  },
+  {
+   "id": 1494829,
+   "inicio": "dom 13-12 11:00",
+   "competicion": "Eliteserien (Norway)",
+   "partido": "Brann - Aalesund",
+   "seleccion": "Gana Brann",
+   "cuota": 1.52,
+   "mejor_cuota": 1.53,
+   "casa": "Betano",
+   "prob_motor": 0.796,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.692,
+    "aviso": "contra rivales parecidos no se dio (6 de 12)"
+   }
+  },
+  {
+   "id": 1494831,
+   "inicio": "dom 13-12 11:00",
+   "competicion": "Eliteserien (Norway)",
+   "partido": "Lillestrom - Tromso",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.36,
+   "mejor_cuota": 1.39,
+   "casa": "1xBet",
+   "prob_motor": 0.743,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.672,
+    "aviso": "contra rivales parecidos no se dio (5 de 12)"
+   }
+  },
+  {
+   "id": 1494828,
+   "inicio": "dom 13-12 11:00",
+   "competicion": "Eliteserien (Norway)",
+   "partido": "Bodo/Glimt - Sarpsborg 08 FF",
+   "seleccion": "Menos de 12.5 corners",
+   "cuota": 1.48,
+   "mejor_cuota": 1.5,
+   "casa": "Betano",
+   "prob_motor": 0.703,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.637,
+    "aviso": "contra rivales parecidos no se dio (6 de 12)"
+   }
+  },
+  {
+   "id": 1494832,
+   "inicio": "dom 13-12 11:00",
+   "competicion": "Eliteserien (Norway)",
+   "partido": "Rosenborg - KFUM Oslo",
+   "seleccion": "Menos de 12.5 corners",
+   "cuota": 1.36,
+   "mejor_cuota": 1.41,
+   "casa": "1xBet",
+   "prob_motor": 0.741,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.674,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1494833,
+   "inicio": "dom 13-12 11:00",
+   "competicion": "Eliteserien (Norway)",
+   "partido": "Sandefjord - Valerenga",
+   "seleccion": "Ambos marcan: sí",
+   "cuota": 1.3,
+   "mejor_cuota": 1.32,
+   "casa": "Betano",
+   "prob_motor": 0.775,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.747,
+    "aviso": "Sandefjord en casa: solo 3 de 8"
+   }
+  },
+  {
+   "id": 1494834,
+   "inicio": "dom 13-12 11:00",
+   "competicion": "Eliteserien (Norway)",
+   "partido": "Start - Kristiansund BK",
+   "seleccion": "Start no pierde por 2 o más (hándicap +1.5)",
+   "cuota": 1.4,
+   "mejor_cuota": 1.5,
+   "casa": "Betano",
+   "prob_motor": 0.839,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.76,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1494835,
+   "inicio": "dom 13-12 11:00",
+   "competicion": "Eliteserien (Norway)",
+   "partido": "Viking - Ham-Kam",
+   "seleccion": "Ham-Kam no pierde por 4 o más (hándicap +3.5)",
+   "cuota": 1.32,
+   "mejor_cuota": 1.33,
+   "casa": "Betfair",
+   "prob_motor": 0.734,
+   "confirmada": false,
+   "auditor": null
+  },
+  {
+   "id": 1494830,
+   "inicio": "dom 13-12 11:00",
+   "competicion": "Eliteserien (Norway)",
+   "partido": "Fredrikstad - Molde",
+   "seleccion": "Molde: menos de 2.5 goles",
+   "cuota": 1.51,
+   "mejor_cuota": 1.53,
+   "casa": "Pinnacle",
+   "prob_motor": 0.703,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.638,
+    "aviso": "contra rivales parecidos no se dio (4 de 12)"
+   }
+  },
+  {
+   "id": 1552853,
+   "inicio": "dom 13-12 11:15",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Rennes - Monaco",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.31,
+   "mejor_cuota": 1.36,
+   "casa": "Betano",
+   "prob_motor": 0.688,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.706,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1557509,
+   "inicio": "dom 13-12 11:30",
+   "competicion": "Premier League (England)",
+   "partido": "Coventry - Aston Villa",
+   "seleccion": "Aston Villa: menos de 2.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.32,
+   "casa": "Marathonbet",
+   "prob_motor": 0.741,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.734,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1575248,
+   "inicio": "dom 13-12 11:30",
+   "competicion": "Bundesliga (Germany)",
+   "partido": "1899 Hoffenheim - Bayern München",
+   "seleccion": "Más de 2.5 goles",
+   "cuota": 1.31,
+   "mejor_cuota": 1.34,
+   "casa": "Betano",
+   "prob_motor": 0.744,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.731,
+    "aviso": "fuera de lo probado: Bayern München llega sin M. Olise, H. Kane, I. Saibari, K. Laimer, J. Kimmich, S. Gnabry, J. Musiala (53% de sus remates y 56% de sus goles); en la base solo hay 10 partidos así"
+   }
+  },
+  {
+   "id": 1550235,
+   "inicio": "dom 13-12 12:00",
+   "competicion": "Serie A (Italy)",
+   "partido": "Parma - Fiorentina",
+   "seleccion": "Fiorentina: menos de 2.5 goles",
+   "cuota": 1.37,
+   "mejor_cuota": 1.41,
+   "casa": "Marathonbet",
+   "prob_motor": 0.74,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.709,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1570491,
+   "inicio": "dom 13-12 12:30",
+   "competicion": "La Liga (Spain)",
+   "partido": "Real Sociedad - Getafe",
+   "seleccion": "Más de 0.5 goles en el 1er tiempo",
+   "cuota": 1.33,
+   "mejor_cuota": 1.39,
+   "casa": "Betano",
+   "prob_motor": 0.728,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.714,
+    "aviso": "el último partido (Getafe de visita) no se dio: Espanyol 0"
+   }
+  },
+  {
+   "id": 1558704,
+   "inicio": "dom 13-12 12:30",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "KV Mechelen - Union St. Gilloise",
+   "seleccion": "Gana Union St. Gilloise",
+   "cuota": 1.42,
+   "mejor_cuota": 1.44,
+   "casa": "Betano",
+   "prob_motor": 0.736,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.696,
+    "aviso": "en el peor guion (si marca primero KV Mechelen) baja a 38%; ojo si la combinas con ese resultado"
+   }
+  },
+  {
+   "id": 1575571,
+   "inicio": "dom 13-12 13:00",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Vitória SC - Alverca",
+   "seleccion": "Alverca: menos de 1.5 goles",
+   "cuota": 1.33,
+   "mejor_cuota": 1.34,
+   "casa": "Marathonbet",
+   "prob_motor": 0.774,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.727,
+    "aviso": "el último partido (Alverca de visita) no se dio: Academico Viseu 2"
+   }
+  },
+  {
+   "id": 1558702,
+   "inicio": "dom 13-12 13:15",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Gent - St. Truiden",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.37,
+   "mejor_cuota": 1.4,
+   "casa": "1xBet",
+   "prob_motor": 0.742,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.678,
+    "aviso": "el último partido (Gent en casa) no se dio: FK Crvena Zvezda 13"
+   }
+  },
+  {
+   "id": 1575255,
+   "inicio": "dom 13-12 13:30",
+   "competicion": "Bundesliga (Germany)",
+   "partido": "Werder Bremen - Bayer Leverkusen",
+   "seleccion": "Menos de 4.5 goles",
+   "cuota": 1.36,
+   "mejor_cuota": 1.4,
+   "casa": "1xBet",
+   "prob_motor": 0.739,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.709,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1557510,
+   "inicio": "dom 13-12 14:00",
+   "competicion": "Premier League (England)",
+   "partido": "Crystal Palace - Manchester United",
+   "seleccion": "Manchester United: menos de 2.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.32,
+   "casa": "Marathonbet",
+   "prob_motor": 0.741,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.727,
+    "aviso": "contra rivales parecidos no se dio (4 de 12)"
+   }
+  },
+  {
+   "id": 1552252,
+   "inicio": "dom 13-12 14:00",
+   "competicion": "Eredivisie (Netherlands)",
+   "partido": "Ajax - Cambuur",
+   "seleccion": "Gana Ajax",
+   "cuota": 1.33,
+   "mejor_cuota": 1.38,
+   "casa": "Betano",
+   "prob_motor": 0.775,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.711,
+    "aviso": "en el peor guion (si marca primero Cambuur) baja a 42%; ojo si la combinas con ese resultado"
+   }
+  },
+  {
+   "id": 1639815,
+   "inicio": "dom 13-12 14:00",
+   "competicion": "Liga Pro (Ecuador)",
+   "partido": "Independiente del Valle - Barcelona SC",
+   "seleccion": "Gana Independiente del Valle",
+   "cuota": 1.34,
+   "mejor_cuota": 1.37,
+   "casa": "Betano",
+   "prob_motor": 0.855,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.737,
+    "aviso": "en su condición no se viene dando (4 de 8 y 3 de 8)"
+   }
+  },
+  {
+   "id": 1550234,
+   "inicio": "dom 13-12 14:45",
+   "competicion": "Serie A (Italy)",
+   "partido": "Napoli - AC Milan",
+   "seleccion": "Más de 7.5 corners",
+   "cuota": 1.31,
+   "mejor_cuota": 1.36,
+   "casa": "Betfair",
+   "prob_motor": 0.745,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.696,
+    "aviso": "AC Milan de visita: solo 4 de 8"
+   }
+  },
+  {
+   "id": 1552854,
+   "inicio": "dom 13-12 14:45",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Lyon - Marseille",
+   "seleccion": "Lyon o empate",
+   "cuota": 1.35,
+   "mejor_cuota": 1.4,
+   "casa": "Betano",
+   "prob_motor": 0.735,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.706,
+    "aviso": "contra rivales parecidos no se dio (6 de 12)"
+   }
+  },
+  {
+   "id": 1570490,
+   "inicio": "dom 13-12 15:00",
+   "competicion": "La Liga (Spain)",
+   "partido": "Real Madrid - Osasuna",
+   "seleccion": "Osasuna no pierde por 4 o más (hándicap +3.5)",
+   "cuota": 1.35,
+   "mejor_cuota": 1.38,
+   "casa": "Bet365",
+   "prob_motor": 0.741,
+   "confirmada": false,
+   "auditor": null
+  },
+  {
+   "id": 1575567,
+   "inicio": "dom 13-12 15:30",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "FC Porto - Estrela",
+   "seleccion": "FC Porto: menos de 3.5 goles",
+   "cuota": 1.36,
+   "mejor_cuota": 1.44,
+   "casa": "Betfair",
+   "prob_motor": 0.73,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.718,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1650874,
+   "inicio": "dom 13-12 15:30",
+   "competicion": "Friendlies",
+   "partido": "USA - Jamaica",
+   "seleccion": "Gana USA",
+   "cuota": 1.36,
+   "mejor_cuota": 1.45,
+   "casa": "1xBet",
+   "prob_motor": 0.859,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.765,
+    "aviso": "Jamaica de visita: solo 1 de 8"
+   }
+  },
+  {
+   "id": 1639816,
+   "inicio": "dom 13-12 16:30",
+   "competicion": "Liga Pro (Ecuador)",
+   "partido": "Macara - Aucas",
+   "seleccion": "Macara o empate",
+   "cuota": 1.9,
+   "mejor_cuota": 1.93,
+   "casa": "Pinnacle",
+   "prob_motor": 0.794,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.632,
+    "aviso": "en el peor guion (si marca primero Aucas) baja a 41%; ojo si la combinas con ese resultado"
+   }
+  },
+  {
+   "id": 1639817,
+   "inicio": "dom 13-12 16:30",
+   "competicion": "Liga Pro (Ecuador)",
+   "partido": "Universidad Catolica - LDU de Quito",
+   "seleccion": "Universidad Catolica no pierde por 2 o más (hándicap +1.5)",
+   "cuota": 1.31,
+   "mejor_cuota": 1.37,
+   "casa": "Pinnacle",
+   "prob_motor": 0.891,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.784,
+    "aviso": "el último partido (LDU de Quito de visita) no se dio: Macara 0-2"
+   }
+  },
+  {
+   "id": 1654322,
+   "inicio": "dom 13-12 17:00",
+   "competicion": "Primera División (Peru)",
+   "partido": "Alianza Lima - Universitario",
+   "seleccion": "Más de 1.5 goles",
+   "cuota": 1.36,
+   "mejor_cuota": 1.4,
+   "casa": "Betfair",
+   "prob_motor": 0.727,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.71,
+    "aviso": "el último partido (Universitario de visita) no se dio: Sport Huancayo 0"
+   }
+  },
+  {
+   "id": 1655703,
+   "inicio": "dom 13-12 18:30",
+   "competicion": "Primera A (Colombia)",
+   "partido": "Santa Fe - Bucaramanga",
+   "seleccion": "Menos de 3.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.34,
+   "casa": "Betano",
+   "prob_motor": 0.819,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.76,
+    "aviso": "Bucaramanga de visita: solo 4 de 8"
+   }
+  },
+  {
+   "id": 1654581,
+   "inicio": "dom 13-12 21:07",
+   "competicion": "Liga MX (Mexico)",
+   "partido": "Guadalajara Chivas - Cruz Azul",
+   "seleccion": "Cruz Azul: más de 0.5 goles",
+   "cuota": 1.36,
+   "mejor_cuota": 1.4,
+   "casa": "Betano",
+   "prob_motor": 0.73,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.711,
+    "aviso": ""
+   }
+  }
+ ]
+}
