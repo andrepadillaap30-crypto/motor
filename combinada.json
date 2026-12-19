@@ -1,0 +1,3187 @@
+{
+ "actualizado": "19-12-2026 08:01",
+ "regla": "las 3 patas SI de mayor % por partido (mercados de Betano); 'siguientes' = las que siguen en la lista, en orden",
+ "juntas_segun_patas": {
+  "3": {
+   "salen": 0.724,
+   "cuota_justa": 1.38
+  },
+  "4": {
+   "salen": 0.644,
+   "cuota_justa": 1.55
+  },
+  "5": {
+   "salen": 0.557,
+   "cuota_justa": 1.79
+  },
+  "6": {
+   "salen": 0.475,
+   "cuota_justa": 2.11
+  },
+  "7": {
+   "salen": 0.417,
+   "cuota_justa": 2.4
+  }
+ },
+ "partidos": [
+  {
+   "id": 1570501,
+   "inicio": "sáb 19-12 08:00",
+   "competicion": "La Liga (Spain)",
+   "partido": "Sevilla - Racing Santander",
+   "xi": "oficial",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Sevilla",
+     "prob": 0.927
+    },
+    {
+     "seleccion": "Racing Santander: menos de 2.5 fueras de juego",
+     "prob": 0.91
+    },
+    {
+     "seleccion": "Racing Santander: menos de 2.5 goles",
+     "prob": 0.899
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Sevilla: más de 0.5 goles",
+     "prob": 0.889
+    },
+    {
+     "seleccion": "Racing Santander: más de 1.5 tiros a puerta",
+     "prob": 0.872
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.844
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.842
+    }
+   ]
+  },
+  {
+   "id": 1584503,
+   "inicio": "sáb 19-12 08:00",
+   "competicion": "Süper Lig (Turkey)",
+   "partido": "Başakşehir - Erzurumspor FK",
+   "xi": "oficial",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Başakşehir",
+     "prob": 0.939
+    },
+    {
+     "seleccion": "Başakşehir: más de 0.5 atajadas del portero",
+     "prob": 0.88
+    },
+    {
+     "seleccion": "Erzurumspor FK: más de 0.5 tarjetas",
+     "prob": 0.855
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Başakşehir o empate",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "Erzurumspor FK: más de 1.5 tiros a puerta",
+     "prob": 0.836
+    },
+    {
+     "seleccion": "Erzurumspor FK: más de 1.5 corners",
+     "prob": 0.829
+    },
+    {
+     "seleccion": "Başakşehir: menos de 2.5 tarjetas",
+     "prob": 0.825
+    }
+   ]
+  },
+  {
+   "id": 1550244,
+   "inicio": "sáb 19-12 09:00",
+   "competicion": "Serie A (Italy)",
+   "partido": "Sassuolo - Parma",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Sassuolo",
+     "prob": 0.911
+    },
+    {
+     "seleccion": "Parma: menos de 2.5 goles",
+     "prob": 0.9
+    },
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.873
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "hándicap +2.5 Parma",
+     "prob": 0.869
+    },
+    {
+     "seleccion": "Parma: más de 0.5 tarjetas",
+     "prob": 0.862
+    },
+    {
+     "seleccion": "Sassuolo: más de 1.5 fueras de juego",
+     "prob": 0.862
+    },
+    {
+     "seleccion": "Parma: más de 1.5 corners",
+     "prob": 0.857
+    }
+   ]
+  },
+  {
+   "id": 1575265,
+   "inicio": "sáb 19-12 09:30",
+   "competicion": "Bundesliga (Germany)",
+   "partido": "FSV Mainz 05 - 1. FC Köln",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 FSV Mainz 05",
+     "prob": 0.947
+    },
+    {
+     "seleccion": "FSV Mainz 05: más de 0.5 tarjetas",
+     "prob": 0.919
+    },
+    {
+     "seleccion": "1. FC Köln: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.856
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "FSV Mainz 05: menos de 3.5 fueras de juego",
+     "prob": 0.853
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.852
+    },
+    {
+     "seleccion": "1. FC Köln: más de 1.5 atajadas del portero",
+     "prob": 0.838
+    },
+    {
+     "seleccion": "1. FC Köln: menos de 2.5 goles",
+     "prob": 0.829
+    }
+   ]
+  },
+  {
+   "id": 1575259,
+   "inicio": "sáb 19-12 09:30",
+   "competicion": "Bundesliga (Germany)",
+   "partido": "Bayer Leverkusen - Eintracht Frankfurt",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Eintracht Frankfurt: más de 0.5 tarjetas",
+     "prob": 0.9
+    },
+    {
+     "seleccion": "Bayer Leverkusen: menos de 2.5 tarjetas",
+     "prob": 0.866
+    },
+    {
+     "seleccion": "Partido: menos de 5.5 tarjetas",
+     "prob": 0.838
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "no hay empate",
+     "prob": 0.838
+    },
+    {
+     "seleccion": "Bayer Leverkusen: más de 1.5 corners en el 1er tiempo",
+     "prob": 0.813
+    },
+    {
+     "seleccion": "Bayer Leverkusen: menos de 5.5 corners en el 1er tiempo",
+     "prob": 0.812
+    },
+    {
+     "seleccion": "Eintracht Frankfurt: más de 2.5 atajadas del portero",
+     "prob": 0.809
+    }
+   ]
+  },
+  {
+   "id": 1575261,
+   "inicio": "sáb 19-12 09:30",
+   "competicion": "Bundesliga (Germany)",
+   "partido": "FC Augsburg - SC Paderborn 07",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "FC Augsburg: más de 0.5 goles",
+     "prob": 0.902
+    },
+    {
+     "seleccion": "SC Paderborn 07: más de 0.5 tarjetas",
+     "prob": 0.9
+    },
+    {
+     "seleccion": "FC Augsburg: más de 0.5 atajadas del portero",
+     "prob": 0.892
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.891
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.849
+    },
+    {
+     "seleccion": "SC Paderborn 07: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.834
+    },
+    {
+     "seleccion": "SC Paderborn 07: más de 1.5 tiros a puerta",
+     "prob": 0.833
+    }
+   ]
+  },
+  {
+   "id": 1575264,
+   "inicio": "sáb 19-12 09:30",
+   "competicion": "Bundesliga (Germany)",
+   "partido": "SV Elversberg - Hamburger SV",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Hamburger SV: más de 1.5 atajadas del portero",
+     "prob": 0.875
+    },
+    {
+     "seleccion": "SV Elversberg: más de 0.5 goles",
+     "prob": 0.866
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.863
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Hamburger SV: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.849
+    },
+    {
+     "seleccion": "SV Elversberg: más de 0.5 fueras de juego",
+     "prob": 0.848
+    },
+    {
+     "seleccion": "SV Elversberg: menos de 3.5 goles",
+     "prob": 0.843
+    },
+    {
+     "seleccion": "hándicap +2.5 Hamburger SV",
+     "prob": 0.835
+    }
+   ]
+  },
+  {
+   "id": 1557518,
+   "inicio": "sáb 19-12 10:00",
+   "competicion": "Premier League (England)",
+   "partido": "Bournemouth - Coventry",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Bournemouth",
+     "prob": 0.946
+    },
+    {
+     "seleccion": "Bournemouth: más de 0.5 goles",
+     "prob": 0.893
+    },
+    {
+     "seleccion": "Bournemouth o empate",
+     "prob": 0.878
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Coventry: más de 0.5 fueras de juego",
+     "prob": 0.851
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.837
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.826
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.82
+    }
+   ]
+  },
+  {
+   "id": 1557524,
+   "inicio": "sáb 19-12 10:00",
+   "competicion": "Premier League (England)",
+   "partido": "Manchester City - Hull City",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Manchester City o empate",
+     "prob": 0.93
+    },
+    {
+     "seleccion": "hándicap +0.5 Manchester City",
+     "prob": 0.923
+    },
+    {
+     "seleccion": "Hull City: más de 0.5 tarjetas",
+     "prob": 0.904
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.873
+    },
+    {
+     "seleccion": "no hay empate",
+     "prob": 0.866
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.864
+    },
+    {
+     "seleccion": "Manchester City: más de 1.5 corners en el 1er tiempo",
+     "prob": 0.863
+    }
+   ]
+  },
+  {
+   "id": 1557522,
+   "inicio": "sáb 19-12 10:00",
+   "competicion": "Premier League (England)",
+   "partido": "Leeds - Fulham",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Leeds: más de 0.5 atajadas del portero",
+     "prob": 0.91
+    },
+    {
+     "seleccion": "hándicap +2.5 Fulham",
+     "prob": 0.889
+    },
+    {
+     "seleccion": "Fulham: más de 1.5 tiros a puerta",
+     "prob": 0.835
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Fulham: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.828
+    },
+    {
+     "seleccion": "Fulham: menos de 3.5 fueras de juego",
+     "prob": 0.821
+    },
+    {
+     "seleccion": "Leeds: menos de 4.5 corners en el 1er tiempo",
+     "prob": 0.82
+    },
+    {
+     "seleccion": "Fulham: más de 1.5 atajadas del portero",
+     "prob": 0.815
+    }
+   ]
+  },
+  {
+   "id": 1563342,
+   "inicio": "sáb 19-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Southampton - Blackburn",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.87
+    },
+    {
+     "seleccion": "Southampton: más de 0.5 goles",
+     "prob": 0.861
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.833
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Blackburn: menos de 2.5 fueras de juego",
+     "prob": 0.817
+    },
+    {
+     "seleccion": "Southampton o empate",
+     "prob": 0.815
+    },
+    {
+     "seleccion": "Blackburn: menos de 3.5 tarjetas",
+     "prob": 0.811
+    },
+    {
+     "seleccion": "Blackburn: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.798
+    }
+   ]
+  },
+  {
+   "id": 1563337,
+   "inicio": "sáb 19-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Burnley - Stoke City",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Burnley: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.911
+    },
+    {
+     "seleccion": "Stoke City: más de 0.5 fueras de juego",
+     "prob": 0.885
+    },
+    {
+     "seleccion": "Stoke City: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.862
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Burnley: menos de 4.5 corners en el 1er tiempo",
+     "prob": 0.841
+    },
+    {
+     "seleccion": "Stoke City: menos de 5.5 tiros a puerta",
+     "prob": 0.839
+    },
+    {
+     "seleccion": "Stoke City: más de 2.5 corners",
+     "prob": 0.815
+    },
+    {
+     "seleccion": "Stoke City: menos de 3.5 fueras de juego",
+     "prob": 0.798
+    }
+   ]
+  },
+  {
+   "id": 1563338,
+   "inicio": "sáb 19-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Derby - Lincoln",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Lincoln",
+     "prob": 0.915
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.883
+    },
+    {
+     "seleccion": "Lincoln: más de 1.5 tiros a puerta",
+     "prob": 0.879
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Lincoln: más de 0.5 fueras de juego",
+     "prob": 0.861
+    },
+    {
+     "seleccion": "Derby: más de 2.5 tiros a puerta",
+     "prob": 0.852
+    },
+    {
+     "seleccion": "Derby: más de 0.5 tarjetas",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "Derby: menos de 2.5 fueras de juego",
+     "prob": 0.837
+    }
+   ]
+  },
+  {
+   "id": 1563339,
+   "inicio": "sáb 19-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Middlesbrough - Portsmouth",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Portsmouth: más de 0.5 tarjetas",
+     "prob": 0.904
+    },
+    {
+     "seleccion": "Middlesbrough o empate",
+     "prob": 0.874
+    },
+    {
+     "seleccion": "Portsmouth: más de 1.5 atajadas del portero",
+     "prob": 0.866
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Middlesbrough: más de 0.5 goles",
+     "prob": 0.861
+    },
+    {
+     "seleccion": "Portsmouth: más de 1.5 corners",
+     "prob": 0.856
+    },
+    {
+     "seleccion": "Middlesbrough: más de 0.5 atajadas del portero",
+     "prob": 0.84
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.829
+    }
+   ]
+  },
+  {
+   "id": 1563341,
+   "inicio": "sáb 19-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Norwich - Wolves",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Norwich: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.857
+    },
+    {
+     "seleccion": "Norwich: más de 0.5 tarjetas",
+     "prob": 0.837
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 2º tiempo",
+     "prob": 0.819
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.807
+    },
+    {
+     "seleccion": "Wolves: más de 0.5 fueras de juego",
+     "prob": 0.792
+    },
+    {
+     "seleccion": "Wolves: menos de 16.5 remates",
+     "prob": 0.789
+    },
+    {
+     "seleccion": "Wolves: más de 0.5 goles",
+     "prob": 0.785
+    }
+   ]
+  },
+  {
+   "id": 1563346,
+   "inicio": "sáb 19-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Wrexham - QPR",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "QPR: más de 0.5 atajadas del portero",
+     "prob": 0.913
+    },
+    {
+     "seleccion": "Wrexham: más de 0.5 fueras de juego",
+     "prob": 0.901
+    },
+    {
+     "seleccion": "QPR: más de 0.5 fueras de juego",
+     "prob": 0.86
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Wrexham: más de 2.5 corners",
+     "prob": 0.845
+    },
+    {
+     "seleccion": "Wrexham: más de 0.5 tarjetas",
+     "prob": 0.841
+    },
+    {
+     "seleccion": "Wrexham: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.835
+    },
+    {
+     "seleccion": "Partido: más de 5.5 tiros a puerta",
+     "prob": 0.816
+    }
+   ]
+  },
+  {
+   "id": 1558708,
+   "inicio": "sáb 19-12 10:00",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "SK Beveren - KV Mechelen",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "SK Beveren: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.906
+    },
+    {
+     "seleccion": "hándicap +1.5 SK Beveren",
+     "prob": 0.89
+    },
+    {
+     "seleccion": "hándicap +2.5 KV Mechelen",
+     "prob": 0.883
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "KV Mechelen: menos de 2.5 goles",
+     "prob": 0.872
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.855
+    },
+    {
+     "seleccion": "SK Beveren: menos de 3.5 fueras de juego",
+     "prob": 0.834
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.828
+    }
+   ]
+  },
+  {
+   "id": 1556738,
+   "inicio": "sáb 19-12 10:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Hibernian - ST Johnstone",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Hibernian",
+     "prob": 0.913
+    },
+    {
+     "seleccion": "ST Johnstone: más de 0.5 tarjetas",
+     "prob": 0.908
+    },
+    {
+     "seleccion": "ST Johnstone: menos de 2.5 goles",
+     "prob": 0.892
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Hibernian: menos de 3.5 goles",
+     "prob": 0.873
+    },
+    {
+     "seleccion": "ST Johnstone: más de 1.5 atajadas del portero",
+     "prob": 0.871
+    },
+    {
+     "seleccion": "Hibernian: más de 0.5 tarjetas",
+     "prob": 0.866
+    },
+    {
+     "seleccion": "hándicap +2.5 ST Johnstone",
+     "prob": 0.852
+    }
+   ]
+  },
+  {
+   "id": 1556741,
+   "inicio": "sáb 19-12 10:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "ST Mirren - Falkirk",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 ST Mirren",
+     "prob": 0.938
+    },
+    {
+     "seleccion": "ST Mirren: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.916
+    },
+    {
+     "seleccion": "ST Mirren: menos de 3.5 fueras de juego",
+     "prob": 0.873
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.869
+    },
+    {
+     "seleccion": "Falkirk: menos de 2.5 goles",
+     "prob": 0.863
+    },
+    {
+     "seleccion": "ST Mirren: más de 0.5 fueras de juego",
+     "prob": 0.854
+    },
+    {
+     "seleccion": "Partido: menos de 4.5 goles",
+     "prob": 0.847
+    }
+   ]
+  },
+  {
+   "id": 1556739,
+   "inicio": "sáb 19-12 10:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Motherwell - Dundee",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Dundee: más de 1.5 corners",
+     "prob": 0.901
+    },
+    {
+     "seleccion": "Dundee: más de 0.5 tarjetas",
+     "prob": 0.89
+    },
+    {
+     "seleccion": "Motherwell: más de 0.5 tarjetas",
+     "prob": 0.875
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Dundee: más de 1.5 atajadas del portero",
+     "prob": 0.865
+    },
+    {
+     "seleccion": "hándicap +2.5 Dundee",
+     "prob": 0.86
+    },
+    {
+     "seleccion": "Dundee: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.852
+    },
+    {
+     "seleccion": "Motherwell: menos de 4.5 corners en el 1er tiempo",
+     "prob": 0.833
+    }
+   ]
+  },
+  {
+   "id": 1556737,
+   "inicio": "sáb 19-12 10:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Dundee Utd - Kilmarnock",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Dundee Utd",
+     "prob": 0.94
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.865
+    },
+    {
+     "seleccion": "Dundee Utd: más de 0.5 goles",
+     "prob": 0.859
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.857
+    },
+    {
+     "seleccion": "Kilmarnock: más de 2.5 corners",
+     "prob": 0.851
+    },
+    {
+     "seleccion": "Dundee Utd: más de 3.5 tiros a puerta",
+     "prob": 0.848
+    },
+    {
+     "seleccion": "Dundee Utd: menos de 9.5 corners",
+     "prob": 0.83
+    }
+   ]
+  },
+  {
+   "id": 1570502,
+   "inicio": "sáb 19-12 10:15",
+   "competicion": "La Liga (Spain)",
+   "partido": "Valencia - Espanyol",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Espanyol: menos de 2.5 goles",
+     "prob": 0.895
+    },
+    {
+     "seleccion": "hándicap +1.5 Valencia",
+     "prob": 0.886
+    },
+    {
+     "seleccion": "Espanyol: más de 0.5 fueras de juego",
+     "prob": 0.865
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Espanyol: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.848
+    },
+    {
+     "seleccion": "Valencia: más de 1.5 fueras de juego",
+     "prob": 0.833
+    },
+    {
+     "seleccion": "Espanyol: menos de 5.5 tiros a puerta",
+     "prob": 0.829
+    },
+    {
+     "seleccion": "Partido: menos de 6.5 corners en el 1er tiempo",
+     "prob": 0.805
+    }
+   ]
+  },
+  {
+   "id": 1552262,
+   "inicio": "sáb 19-12 10:30",
+   "competicion": "Eredivisie (Netherlands)",
+   "partido": "Excelsior - AZ Alkmaar",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "AZ Alkmaar: más de 0.5 atajadas del portero",
+     "prob": 0.92
+    },
+    {
+     "seleccion": "AZ Alkmaar: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.906
+    },
+    {
+     "seleccion": "Excelsior: más de 0.5 tarjetas",
+     "prob": 0.867
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "AZ Alkmaar: más de 0.5 goles",
+     "prob": 0.856
+    },
+    {
+     "seleccion": "Excelsior: más de 1.5 corners",
+     "prob": 0.846
+    },
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.841
+    },
+    {
+     "seleccion": "AZ Alkmaar: menos de 3.5 goles",
+     "prob": 0.84
+    }
+   ]
+  },
+  {
+   "id": 1584505,
+   "inicio": "sáb 19-12 11:00",
+   "competicion": "Süper Lig (Turkey)",
+   "partido": "Galatasaray - Alanyaspor",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Galatasaray: más de 0.5 fueras de juego",
+     "prob": 0.914
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.863
+    },
+    {
+     "seleccion": "no hay empate",
+     "prob": 0.857
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Galatasaray: más de 13.5 remates",
+     "prob": 0.854
+    },
+    {
+     "seleccion": "Alanyaspor: menos de 2.5 corners en el 1er tiempo",
+     "prob": 0.849
+    },
+    {
+     "seleccion": "Alanyaspor: menos de 4.5 tiros a puerta",
+     "prob": 0.84
+    },
+    {
+     "seleccion": "Galatasaray: más de 4.5 tiros a puerta",
+     "prob": 0.838
+    }
+   ]
+  },
+  {
+   "id": 1550237,
+   "inicio": "sáb 19-12 12:00",
+   "competicion": "Serie A (Italy)",
+   "partido": "AC Milan - Como",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Como",
+     "prob": 0.933
+    },
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.89
+    },
+    {
+     "seleccion": "AC Milan: más de 0.5 fueras de juego",
+     "prob": 0.876
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Como: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.87
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.863
+    },
+    {
+     "seleccion": "Como: menos de 3.5 fueras de juego",
+     "prob": 0.86
+    },
+    {
+     "seleccion": "AC Milan: más de 0.5 tarjetas",
+     "prob": 0.857
+    }
+   ]
+  },
+  {
+   "id": 1555450,
+   "inicio": "sáb 19-12 12:00",
+   "competicion": "Super League (Switzerland)",
+   "partido": "Grasshoppers - FC Luzern",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Grasshoppers: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.853
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.852
+    },
+    {
+     "seleccion": "FC Luzern: más de 0.5 fueras de juego",
+     "prob": 0.841
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "FC Luzern: más de 1.5 atajadas del portero",
+     "prob": 0.839
+    },
+    {
+     "seleccion": "Partido: menos de 5.5 goles",
+     "prob": 0.832
+    },
+    {
+     "seleccion": "FC Luzern: menos de 4.5 corners en el 1er tiempo",
+     "prob": 0.827
+    },
+    {
+     "seleccion": "FC Luzern: menos de 8.5 corners",
+     "prob": 0.804
+    }
+   ]
+  },
+  {
+   "id": 1555451,
+   "inicio": "sáb 19-12 12:00",
+   "competicion": "Super League (Switzerland)",
+   "partido": "Lausanne - FC ST. Gallen",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "FC ST. Gallen: más de 0.5 tarjetas",
+     "prob": 0.915
+    },
+    {
+     "seleccion": "FC ST. Gallen: más de 0.5 fueras de juego",
+     "prob": 0.892
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.871
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "FC ST. Gallen: menos de 3.5 goles",
+     "prob": 0.87
+    },
+    {
+     "seleccion": "Lausanne: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.866
+    },
+    {
+     "seleccion": "Partido: más de 2.5 tarjetas",
+     "prob": 0.864
+    },
+    {
+     "seleccion": "Lausanne: menos de 2.5 goles",
+     "prob": 0.836
+    }
+   ]
+  },
+  {
+   "id": 1558709,
+   "inicio": "sáb 19-12 12:15",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Cercle Brugge - Zulte Waregem",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Zulte Waregem",
+     "prob": 0.918
+    },
+    {
+     "seleccion": "Cercle Brugge: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.891
+    },
+    {
+     "seleccion": "Zulte Waregem: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.874
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.843
+    },
+    {
+     "seleccion": "Cercle Brugge: más de 0.5 tarjetas",
+     "prob": 0.819
+    },
+    {
+     "seleccion": "Zulte Waregem: más de 1.5 atajadas del portero",
+     "prob": 0.811
+    },
+    {
+     "seleccion": "Zulte Waregem: más de 2.5 corners",
+     "prob": 0.803
+    }
+   ]
+  },
+  {
+   "id": 1557523,
+   "inicio": "sáb 19-12 12:30",
+   "competicion": "Premier League (England)",
+   "partido": "Liverpool - Tottenham",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Liverpool",
+     "prob": 0.911
+    },
+    {
+     "seleccion": "Tottenham: más de 0.5 fueras de juego",
+     "prob": 0.901
+    },
+    {
+     "seleccion": "Tottenham: más de 1.5 atajadas del portero",
+     "prob": 0.871
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Liverpool: más de 0.5 fueras de juego",
+     "prob": 0.851
+    },
+    {
+     "seleccion": "Liverpool: más de 0.5 goles",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.825
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.822
+    }
+   ]
+  },
+  {
+   "id": 1570499,
+   "inicio": "sáb 19-12 12:30",
+   "competicion": "La Liga (Spain)",
+   "partido": "Osasuna - Villarreal",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Villarreal: más de 0.5 tarjetas",
+     "prob": 0.907
+    },
+    {
+     "seleccion": "Osasuna: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.86
+    },
+    {
+     "seleccion": "Osasuna: menos de 2.5 goles",
+     "prob": 0.858
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Osasuna: más de 2.5 corners",
+     "prob": 0.823
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 2º tiempo",
+     "prob": 0.822
+    },
+    {
+     "seleccion": "Villarreal: menos de 7.5 corners",
+     "prob": 0.814
+    },
+    {
+     "seleccion": "Villarreal: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.806
+    }
+   ]
+  },
+  {
+   "id": 1575258,
+   "inicio": "sáb 19-12 12:30",
+   "competicion": "Bundesliga (Germany)",
+   "partido": "RB Leipzig - Borussia Dortmund",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "RB Leipzig: más de 0.5 tarjetas",
+     "prob": 0.884
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.883
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.878
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "RB Leipzig: más de 0.5 goles",
+     "prob": 0.875
+    },
+    {
+     "seleccion": "Borussia Dortmund: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.851
+    },
+    {
+     "seleccion": "hándicap +2.5 Borussia Dortmund",
+     "prob": 0.83
+    },
+    {
+     "seleccion": "RB Leipzig: menos de 4.5 corners en el 1er tiempo",
+     "prob": 0.82
+    }
+   ]
+  },
+  {
+   "id": 1552267,
+   "inicio": "sáb 19-12 12:45",
+   "competicion": "Eredivisie (Netherlands)",
+   "partido": "Fortuna Sittard - Sparta Rotterdam",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Sparta Rotterdam: más de 0.5 tarjetas",
+     "prob": 0.89
+    },
+    {
+     "seleccion": "Fortuna Sittard: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.889
+    },
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.857
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.841
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.836
+    },
+    {
+     "seleccion": "Fortuna Sittard: menos de 2.5 tarjetas",
+     "prob": 0.823
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.816
+    }
+   ]
+  },
+  {
+   "id": 1575572,
+   "inicio": "sáb 19-12 13:00",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Alverca - GIL Vicente",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Alverca: menos de 2.5 fueras de juego",
+     "prob": 0.888
+    },
+    {
+     "seleccion": "Alverca: más de 1.5 tiros a puerta",
+     "prob": 0.867
+    },
+    {
+     "seleccion": "Alverca: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.863
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Alverca: menos de 2.5 goles",
+     "prob": 0.862
+    },
+    {
+     "seleccion": "GIL Vicente: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.858
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 2º tiempo",
+     "prob": 0.841
+    },
+    {
+     "seleccion": "GIL Vicente: menos de 6.5 corners",
+     "prob": 0.815
+    }
+   ]
+  },
+  {
+   "id": 1555449,
+   "inicio": "sáb 19-12 14:30",
+   "competicion": "Super League (Switzerland)",
+   "partido": "FC Basel 1893 - FC Zurich",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "FC Basel 1893: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.903
+    },
+    {
+     "seleccion": "FC Basel 1893: más de 2.5 tiros a puerta",
+     "prob": 0.854
+    },
+    {
+     "seleccion": "FC Zurich: menos de 2.5 goles",
+     "prob": 0.843
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.838
+    },
+    {
+     "seleccion": "FC Zurich: más de 1.5 tiros a puerta",
+     "prob": 0.834
+    },
+    {
+     "seleccion": "FC Zurich: más de 1.5 atajadas del portero",
+     "prob": 0.834
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.829
+    }
+   ]
+  },
+  {
+   "id": 1576269,
+   "inicio": "sáb 19-12 14:30",
+   "competicion": "2. Bundesliga (Germany)",
+   "partido": "Vfl Bochum - FC Magdeburg",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Vfl Bochum",
+     "prob": 0.94
+    },
+    {
+     "seleccion": "FC Magdeburg: más de 0.5 tarjetas",
+     "prob": 0.888
+    },
+    {
+     "seleccion": "Vfl Bochum: más de 0.5 tarjetas",
+     "prob": 0.872
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.854
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.84
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.827
+    },
+    {
+     "seleccion": "Vfl Bochum: más de 0.5 fueras de juego",
+     "prob": 0.825
+    }
+   ]
+  },
+  {
+   "id": 1550238,
+   "inicio": "sáb 19-12 14:45",
+   "competicion": "Serie A (Italy)",
+   "partido": "AS Roma - Juventus",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 AS Roma",
+     "prob": 0.901
+    },
+    {
+     "seleccion": "Juventus: más de 0.5 tarjetas",
+     "prob": 0.892
+    },
+    {
+     "seleccion": "Juventus: menos de 2.5 goles",
+     "prob": 0.875
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "hándicap +2.5 Juventus",
+     "prob": 0.86
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.858
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.844
+    },
+    {
+     "seleccion": "AS Roma: más de 0.5 goles",
+     "prob": 0.835
+    }
+   ]
+  },
+  {
+   "id": 1558711,
+   "inicio": "sáb 19-12 14:45",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Lommel United - RAAL La Louvière",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 RAAL La Louvière",
+     "prob": 0.916
+    },
+    {
+     "seleccion": "RAAL La Louvière: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.874
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.863
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "RAAL La Louvière: más de 0.5 fueras de juego",
+     "prob": 0.86
+    },
+    {
+     "seleccion": "Partido: menos de 4.5 goles",
+     "prob": 0.851
+    },
+    {
+     "seleccion": "Lommel United: más de 0.5 tarjetas",
+     "prob": 0.834
+    },
+    {
+     "seleccion": "RAAL La Louvière: más de 2.5 corners",
+     "prob": 0.827
+    }
+   ]
+  },
+  {
+   "id": 1558710,
+   "inicio": "sáb 19-12 14:45",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Charleroi - Genk",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Genk",
+     "prob": 0.915
+    },
+    {
+     "seleccion": "Genk: más de 0.5 tarjetas",
+     "prob": 0.889
+    },
+    {
+     "seleccion": "Genk: más de 1.5 atajadas del portero",
+     "prob": 0.849
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Charleroi: más de 2.5 tiros a puerta",
+     "prob": 0.843
+    },
+    {
+     "seleccion": "Genk: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.841
+    },
+    {
+     "seleccion": "Genk: menos de 3.5 tarjetas",
+     "prob": 0.84
+    },
+    {
+     "seleccion": "Genk: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.836
+    }
+   ]
+  },
+  {
+   "id": 1570495,
+   "inicio": "sáb 19-12 15:00",
+   "competicion": "La Liga (Spain)",
+   "partido": "Barcelona - Real Sociedad",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Real Sociedad: más de 0.5 fueras de juego",
+     "prob": 0.886
+    },
+    {
+     "seleccion": "Barcelona: menos de 2.5 tarjetas",
+     "prob": 0.878
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 1er tiempo",
+     "prob": 0.873
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Real Sociedad: más de 2.5 atajadas del portero",
+     "prob": 0.842
+    },
+    {
+     "seleccion": "Real Sociedad: menos de 5.5 corners",
+     "prob": 0.836
+    },
+    {
+     "seleccion": "Barcelona: más de 1.5 corners en el 1er tiempo",
+     "prob": 0.826
+    },
+    {
+     "seleccion": "Barcelona: más de 4.5 corners",
+     "prob": 0.816
+    }
+   ]
+  },
+  {
+   "id": 1552269,
+   "inicio": "sáb 19-12 15:00",
+   "competicion": "Eredivisie (Netherlands)",
+   "partido": "Utrecht - Heerenveen",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Heerenveen: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.888
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.868
+    },
+    {
+     "seleccion": "Utrecht: más de 1.5 atajadas del portero",
+     "prob": 0.855
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Heerenveen: menos de 2.5 fueras de juego",
+     "prob": 0.852
+    },
+    {
+     "seleccion": "Heerenveen: más de 2.5 corners",
+     "prob": 0.849
+    },
+    {
+     "seleccion": "Utrecht: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.845
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.843
+    }
+   ]
+  },
+  {
+   "id": 1575573,
+   "inicio": "sáb 19-12 15:30",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Arouca - Casa Pia",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Arouca",
+     "prob": 0.916
+    },
+    {
+     "seleccion": "Arouca: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.911
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles",
+     "prob": 0.904
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.888
+    },
+    {
+     "seleccion": "Arouca: menos de 2.5 fueras de juego",
+     "prob": 0.88
+    },
+    {
+     "seleccion": "Arouca: menos de 4.5 corners en el 1er tiempo",
+     "prob": 0.851
+    },
+    {
+     "seleccion": "Casa Pia: más de 1.5 tiros a puerta",
+     "prob": 0.843
+    }
+   ]
+  },
+  {
+   "id": 1584506,
+   "inicio": "dom 20-12 05:30",
+   "competicion": "Süper Lig (Turkey)",
+   "partido": "Gençlerbirliği S.K. - Çorum FK",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Çorum FK",
+     "prob": 0.941
+    },
+    {
+     "seleccion": "Gençlerbirliği S.K.: más de 0.5 tarjetas",
+     "prob": 0.886
+    },
+    {
+     "seleccion": "Partido: menos de 4.5 goles",
+     "prob": 0.849
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Gençlerbirliği S.K.: menos de 2.5 goles",
+     "prob": 0.842
+    },
+    {
+     "seleccion": "Partido: más de 2.5 tarjetas",
+     "prob": 0.839
+    },
+    {
+     "seleccion": "Çorum FK: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.823
+    },
+    {
+     "seleccion": "Çorum FK: menos de 2.5 fueras de juego",
+     "prob": 0.819
+    }
+   ]
+  },
+  {
+   "id": 1552265,
+   "inicio": "dom 20-12 06:15",
+   "competicion": "Eredivisie (Netherlands)",
+   "partido": "NEC Nijmegen - ADO Den Haag",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 NEC Nijmegen",
+     "prob": 0.938
+    },
+    {
+     "seleccion": "NEC Nijmegen: más de 0.5 goles",
+     "prob": 0.914
+    },
+    {
+     "seleccion": "ADO Den Haag: menos de 2.5 goles",
+     "prob": 0.893
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.879
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.873
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.867
+    },
+    {
+     "seleccion": "NEC Nijmegen o empate",
+     "prob": 0.864
+    }
+   ]
+  },
+  {
+   "id": 1550240,
+   "inicio": "dom 20-12 06:30",
+   "competicion": "Serie A (Italy)",
+   "partido": "Fiorentina - Bologna",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Fiorentina: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.896
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.864
+    },
+    {
+     "seleccion": "Fiorentina: más de 2.5 tiros a puerta",
+     "prob": 0.854
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Bologna: más de 1.5 atajadas del portero",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "Bologna: menos de 3.5 fueras de juego",
+     "prob": 0.836
+    },
+    {
+     "seleccion": "Partido: menos de 6.5 corners en el 1er tiempo",
+     "prob": 0.826
+    },
+    {
+     "seleccion": "Bologna: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.811
+    }
+   ]
+  },
+  {
+   "id": 1556736,
+   "inicio": "dom 20-12 07:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Aberdeen - Celtic",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Celtic",
+     "prob": 0.923
+    },
+    {
+     "seleccion": "Aberdeen: menos de 2.5 goles",
+     "prob": 0.897
+    },
+    {
+     "seleccion": "Celtic: más de 0.5 goles",
+     "prob": 0.892
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Aberdeen: menos de 3.5 fueras de juego",
+     "prob": 0.873
+    },
+    {
+     "seleccion": "Aberdeen: más de 0.5 tarjetas",
+     "prob": 0.872
+    },
+    {
+     "seleccion": "Celtic: menos de 2.5 fueras de juego",
+     "prob": 0.867
+    },
+    {
+     "seleccion": "Celtic o empate",
+     "prob": 0.837
+    }
+   ]
+  },
+  {
+   "id": 1558713,
+   "inicio": "dom 20-12 07:30",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Standard Liege - Anderlecht",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Anderlecht",
+     "prob": 0.949
+    },
+    {
+     "seleccion": "Anderlecht: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.908
+    },
+    {
+     "seleccion": "Standard Liege: más de 0.5 fueras de juego",
+     "prob": 0.902
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Standard Liege: más de 0.5 tarjetas",
+     "prob": 0.867
+    },
+    {
+     "seleccion": "Anderlecht: más de 2.5 tiros a puerta",
+     "prob": 0.863
+    },
+    {
+     "seleccion": "Anderlecht: menos de 4.5 corners en el 1er tiempo",
+     "prob": 0.847
+    },
+    {
+     "seleccion": "Standard Liege: más de 1.5 atajadas del portero",
+     "prob": 0.844
+    }
+   ]
+  },
+  {
+   "id": 1576272,
+   "inicio": "dom 20-12 07:30",
+   "competicion": "2. Bundesliga (Germany)",
+   "partido": "Hannover 96 - FC Kaiserslautern",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 FC Kaiserslautern",
+     "prob": 0.885
+    },
+    {
+     "seleccion": "Hannover 96: más de 0.5 fueras de juego",
+     "prob": 0.865
+    },
+    {
+     "seleccion": "Hannover 96: más de 0.5 tarjetas",
+     "prob": 0.825
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Hannover 96: menos de 3.5 fueras de juego",
+     "prob": 0.824
+    },
+    {
+     "seleccion": "FC Kaiserslautern: más de 2.5 tiros a puerta",
+     "prob": 0.821
+    },
+    {
+     "seleccion": "Hannover 96: más de 0.5 goles",
+     "prob": 0.819
+    },
+    {
+     "seleccion": "FC Kaiserslautern: menos de 6.5 tiros a puerta",
+     "prob": 0.815
+    }
+   ]
+  },
+  {
+   "id": 1576273,
+   "inicio": "dom 20-12 07:30",
+   "competicion": "2. Bundesliga (Germany)",
+   "partido": "FC Heidenheim - Eintracht Braunschweig",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Eintracht Braunschweig: más de 0.5 tarjetas",
+     "prob": 0.868
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.848
+    },
+    {
+     "seleccion": "FC Heidenheim: más de 0.5 fueras de juego",
+     "prob": 0.846
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "FC Heidenheim: más de 0.5 tarjetas",
+     "prob": 0.843
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.84
+    },
+    {
+     "seleccion": "Eintracht Braunschweig: más de 1.5 tiros a puerta",
+     "prob": 0.808
+    },
+    {
+     "seleccion": "FC Heidenheim: menos de 2.5 tarjetas",
+     "prob": 0.806
+    }
+   ]
+  },
+  {
+   "id": 1576271,
+   "inicio": "dom 20-12 07:30",
+   "competicion": "2. Bundesliga (Germany)",
+   "partido": "SV Darmstadt 98 - SpVgg Greuther Furth",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 SpVgg Greuther Furth",
+     "prob": 0.907
+    },
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.874
+    },
+    {
+     "seleccion": "SpVgg Greuther Furth: menos de 6.5 tiros a puerta",
+     "prob": 0.871
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.863
+    },
+    {
+     "seleccion": "SV Darmstadt 98: menos de 2.5 tarjetas",
+     "prob": 0.833
+    },
+    {
+     "seleccion": "SpVgg Greuther Furth: más de 0.5 tarjetas",
+     "prob": 0.82
+    },
+    {
+     "seleccion": "SV Darmstadt 98: más de 0.5 tarjetas",
+     "prob": 0.812
+    }
+   ]
+  },
+  {
+   "id": 1570500,
+   "inicio": "dom 20-12 08:00",
+   "competicion": "La Liga (Spain)",
+   "partido": "Rayo Vallecano - Malaga",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Rayo Vallecano: más de 0.5 goles",
+     "prob": 0.882
+    },
+    {
+     "seleccion": "Rayo Vallecano: más de 0.5 atajadas del portero",
+     "prob": 0.877
+    },
+    {
+     "seleccion": "Rayo Vallecano o empate",
+     "prob": 0.862
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "hándicap +0.5 Rayo Vallecano",
+     "prob": 0.859
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.845
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.834
+    },
+    {
+     "seleccion": "Rayo Vallecano: menos de 3.5 fueras de juego",
+     "prob": 0.81
+    }
+   ]
+  },
+  {
+   "id": 1584509,
+   "inicio": "dom 20-12 08:00",
+   "competicion": "Süper Lig (Turkey)",
+   "partido": "Samsunspor - Gaziantep FK",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Gaziantep FK: más de 0.5 fueras de juego",
+     "prob": 0.865
+    },
+    {
+     "seleccion": "Gaziantep FK: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.846
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.845
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Gaziantep FK: menos de 3.5 tarjetas",
+     "prob": 0.845
+    },
+    {
+     "seleccion": "Samsunspor: más de 0.5 tarjetas",
+     "prob": 0.844
+    },
+    {
+     "seleccion": "Gaziantep FK: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.833
+    },
+    {
+     "seleccion": "Gaziantep FK: menos de 6.5 corners",
+     "prob": 0.827
+    }
+   ]
+  },
+  {
+   "id": 1555454,
+   "inicio": "dom 20-12 08:00",
+   "competicion": "Super League (Switzerland)",
+   "partido": "FC Vaduz - FC Lugano",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "FC Vaduz: más de 0.5 tarjetas",
+     "prob": 0.918
+    },
+    {
+     "seleccion": "FC Lugano: más de 0.5 tarjetas",
+     "prob": 0.908
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.869
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.866
+    },
+    {
+     "seleccion": "FC Vaduz: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.863
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.86
+    },
+    {
+     "seleccion": "FC Vaduz: más de 0.5 fueras de juego",
+     "prob": 0.846
+    }
+   ]
+  },
+  {
+   "id": 1552263,
+   "inicio": "dom 20-12 08:30",
+   "competicion": "Eredivisie (Netherlands)",
+   "partido": "Feyenoord - Twente",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Feyenoord: más de 0.5 tarjetas",
+     "prob": 0.879
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.855
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.852
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Twente: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "Feyenoord: más de 0.5 goles",
+     "prob": 0.826
+    },
+    {
+     "seleccion": "Twente: más de 1.5 atajadas del portero",
+     "prob": 0.818
+    },
+    {
+     "seleccion": "Twente: más de 0.5 goles",
+     "prob": 0.801
+    }
+   ]
+  },
+  {
+   "id": 1552261,
+   "inicio": "dom 20-12 08:30",
+   "competicion": "Eredivisie (Netherlands)",
+   "partido": "Cambuur - Groningen",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Cambuur",
+     "prob": 0.914
+    },
+    {
+     "seleccion": "hándicap +2.5 Groningen",
+     "prob": 0.905
+    },
+    {
+     "seleccion": "Groningen: más de 0.5 tarjetas",
+     "prob": 0.902
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Cambuur: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.894
+    },
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.883
+    },
+    {
+     "seleccion": "Cambuur: más de 0.5 tarjetas",
+     "prob": 0.88
+    },
+    {
+     "seleccion": "Cambuur: más de 2.5 corners",
+     "prob": 0.868
+    }
+   ]
+  },
+  {
+   "id": 1557520,
+   "inicio": "dom 20-12 09:00",
+   "competicion": "Premier League (England)",
+   "partido": "Brighton - Ipswich",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Brighton: más de 0.5 goles",
+     "prob": 0.915
+    },
+    {
+     "seleccion": "Brighton o empate",
+     "prob": 0.914
+    },
+    {
+     "seleccion": "hándicap +0.5 Brighton",
+     "prob": 0.908
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.857
+    },
+    {
+     "seleccion": "Brighton: más de 0.5 atajadas del portero",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "no hay empate",
+     "prob": 0.844
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.835
+    }
+   ]
+  },
+  {
+   "id": 1557525,
+   "inicio": "dom 20-12 09:00",
+   "competicion": "Premier League (England)",
+   "partido": "Nottingham Forest - Everton",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Everton",
+     "prob": 0.901
+    },
+    {
+     "seleccion": "Everton: más de 0.5 tarjetas",
+     "prob": 0.879
+    },
+    {
+     "seleccion": "Nottingham Forest: más de 0.5 tarjetas",
+     "prob": 0.85
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Nottingham Forest: más de 2.5 tiros a puerta",
+     "prob": 0.846
+    },
+    {
+     "seleccion": "Everton: más de 1.5 atajadas del portero",
+     "prob": 0.838
+    },
+    {
+     "seleccion": "Everton: más de 1.5 tiros a puerta",
+     "prob": 0.831
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 2º tiempo",
+     "prob": 0.831
+    }
+   ]
+  },
+  {
+   "id": 1557526,
+   "inicio": "dom 20-12 09:00",
+   "competicion": "Premier League (England)",
+   "partido": "Sunderland - Crystal Palace",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Crystal Palace: menos de 2.5 fueras de juego",
+     "prob": 0.884
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.869
+    },
+    {
+     "seleccion": "Crystal Palace: menos de 2.5 goles",
+     "prob": 0.865
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 4.5 goles",
+     "prob": 0.855
+    },
+    {
+     "seleccion": "Sunderland: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.838
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.829
+    },
+    {
+     "seleccion": "Crystal Palace: menos de 3.5 tarjetas",
+     "prob": 0.828
+    }
+   ]
+  },
+  {
+   "id": 1550245,
+   "inicio": "dom 20-12 09:00",
+   "competicion": "Serie A (Italy)",
+   "partido": "Torino - Cagliari",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Cagliari: menos de 2.5 goles",
+     "prob": 0.903
+    },
+    {
+     "seleccion": "hándicap +1.5 Torino",
+     "prob": 0.9
+    },
+    {
+     "seleccion": "Torino: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.893
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Cagliari: más de 0.5 fueras de juego",
+     "prob": 0.89
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.884
+    },
+    {
+     "seleccion": "Cagliari: más de 0.5 tarjetas",
+     "prob": 0.865
+    },
+    {
+     "seleccion": "Torino: más de 2.5 tiros a puerta",
+     "prob": 0.859
+    }
+   ]
+  },
+  {
+   "id": 1550246,
+   "inicio": "dom 20-12 09:00",
+   "competicion": "Serie A (Italy)",
+   "partido": "Venezia - Monza",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Monza",
+     "prob": 0.915
+    },
+    {
+     "seleccion": "Venezia: más de 0.5 atajadas del portero",
+     "prob": 0.89
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.87
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Venezia: más de 0.5 fueras de juego",
+     "prob": 0.857
+    },
+    {
+     "seleccion": "Monza: menos de 2.5 fueras de juego",
+     "prob": 0.814
+    },
+    {
+     "seleccion": "Partido: más de 6.5 tiros a puerta",
+     "prob": 0.806
+    },
+    {
+     "seleccion": "Venezia: menos de 2.5 goles",
+     "prob": 0.805
+    }
+   ]
+  },
+  {
+   "id": 1575260,
+   "inicio": "dom 20-12 09:30",
+   "competicion": "Bundesliga (Germany)",
+   "partido": "SC Freiburg - VfB Stuttgart",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "SC Freiburg: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.9
+    },
+    {
+     "seleccion": "hándicap +2.5 VfB Stuttgart",
+     "prob": 0.876
+    },
+    {
+     "seleccion": "SC Freiburg: menos de 3.5 goles",
+     "prob": 0.876
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "VfB Stuttgart: más de 1.5 atajadas del portero",
+     "prob": 0.87
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "SC Freiburg: más de 0.5 tarjetas",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "SC Freiburg: más de 0.5 goles",
+     "prob": 0.838
+    }
+   ]
+  },
+  {
+   "id": 1556740,
+   "inicio": "dom 20-12 09:30",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Rangers - Heart Of Midlothian",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Rangers",
+     "prob": 0.916
+    },
+    {
+     "seleccion": "Rangers: menos de 2.5 fueras de juego",
+     "prob": 0.907
+    },
+    {
+     "seleccion": "Heart Of Midlothian: más de 1.5 corners",
+     "prob": 0.901
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Heart Of Midlothian: menos de 2.5 goles",
+     "prob": 0.882
+    },
+    {
+     "seleccion": "Rangers: más de 0.5 goles",
+     "prob": 0.871
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.862
+    },
+    {
+     "seleccion": "Rangers: más de 3.5 tiros a puerta",
+     "prob": 0.817
+    }
+   ]
+  },
+  {
+   "id": 1558714,
+   "inicio": "dom 20-12 10:00",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "St. Truiden - Kortrijk",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "St. Truiden: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.889
+    },
+    {
+     "seleccion": "St. Truiden: más de 0.5 tarjetas",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "Kortrijk: más de 1.5 corners",
+     "prob": 0.838
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.835
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.828
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.822
+    },
+    {
+     "seleccion": "Kortrijk: más de 1.5 tarjetas",
+     "prob": 0.816
+    }
+   ]
+  },
+  {
+   "id": 1570496,
+   "inicio": "dom 20-12 10:15",
+   "competicion": "La Liga (Spain)",
+   "partido": "Celta Vigo - Atletico Madrid",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Partido: más de 0.5 goles",
+     "prob": 0.905
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.893
+    },
+    {
+     "seleccion": "Celta Vigo: más de 0.5 atajadas del portero",
+     "prob": 0.893
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Celta Vigo: más de 0.5 fueras de juego",
+     "prob": 0.875
+    },
+    {
+     "seleccion": "Celta Vigo: menos de 5.5 tiros a puerta",
+     "prob": 0.856
+    },
+    {
+     "seleccion": "Atletico Madrid: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.843
+    },
+    {
+     "seleccion": "Celta Vigo: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.801
+    }
+   ]
+  },
+  {
+   "id": 1575577,
+   "inicio": "dom 20-12 10:30",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Nacional - Moreirense",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Nacional: más de 0.5 tarjetas",
+     "prob": 0.922
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.895
+    },
+    {
+     "seleccion": "Moreirense: menos de 2.5 goles",
+     "prob": 0.887
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Nacional: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.878
+    },
+    {
+     "seleccion": "hándicap +1.5 Nacional",
+     "prob": 0.866
+    },
+    {
+     "seleccion": "Nacional: menos de 2.5 goles",
+     "prob": 0.853
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 2º tiempo",
+     "prob": 0.852
+    }
+   ]
+  },
+  {
+   "id": 1555453,
+   "inicio": "dom 20-12 10:30",
+   "competicion": "Super League (Switzerland)",
+   "partido": "FC Thun - FC Sion",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "FC Thun: más de 0.5 tarjetas",
+     "prob": 0.91
+    },
+    {
+     "seleccion": "FC Sion: más de 0.5 fueras de juego",
+     "prob": 0.891
+    },
+    {
+     "seleccion": "FC Sion: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.883
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "hándicap +2.5 FC Thun",
+     "prob": 0.864
+    },
+    {
+     "seleccion": "FC Sion: más de 0.5 tarjetas",
+     "prob": 0.86
+    },
+    {
+     "seleccion": "FC Sion: más de 0.5 goles",
+     "prob": 0.854
+    },
+    {
+     "seleccion": "FC Sion: más de 2.5 corners",
+     "prob": 0.841
+    }
+   ]
+  },
+  {
+   "id": 1555452,
+   "inicio": "dom 20-12 10:30",
+   "competicion": "Super League (Switzerland)",
+   "partido": "Servette FC - BSC Young Boys",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Servette FC: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.887
+    },
+    {
+     "seleccion": "BSC Young Boys: más de 1.5 atajadas del portero",
+     "prob": 0.855
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.83
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.825
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.824
+    },
+    {
+     "seleccion": "BSC Young Boys: más de 0.5 goles",
+     "prob": 0.815
+    },
+    {
+     "seleccion": "Servette FC: más de 2.5 tiros a puerta",
+     "prob": 0.81
+    }
+   ]
+  },
+  {
+   "id": 1552264,
+   "inicio": "dom 20-12 10:45",
+   "competicion": "Eredivisie (Netherlands)",
+   "partido": "GO Ahead Eagles - Ajax",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Ajax",
+     "prob": 0.92
+    },
+    {
+     "seleccion": "Ajax: más de 0.5 goles",
+     "prob": 0.911
+    },
+    {
+     "seleccion": "Ajax: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.908
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.887
+    },
+    {
+     "seleccion": "GO Ahead Eagles: más de 1.5 atajadas del portero",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.847
+    },
+    {
+     "seleccion": "GO Ahead Eagles: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.831
+    }
+   ]
+  },
+  {
+   "id": 1584504,
+   "inicio": "dom 20-12 11:00",
+   "competicion": "Süper Lig (Turkey)",
+   "partido": "Beşiktaş - Rizespor",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Beşiktaş",
+     "prob": 0.94
+    },
+    {
+     "seleccion": "Beşiktaş: más de 0.5 goles",
+     "prob": 0.91
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.876
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.875
+    },
+    {
+     "seleccion": "Beşiktaş o empate",
+     "prob": 0.86
+    },
+    {
+     "seleccion": "Beşiktaş: más de 0.5 fueras de juego",
+     "prob": 0.853
+    },
+    {
+     "seleccion": "Rizespor: menos de 3.5 tarjetas",
+     "prob": 0.851
+    }
+   ]
+  },
+  {
+   "id": 1557517,
+   "inicio": "dom 20-12 11:30",
+   "competicion": "Premier League (England)",
+   "partido": "Arsenal - Manchester United",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Arsenal",
+     "prob": 0.944
+    },
+    {
+     "seleccion": "Arsenal: más de 0.5 atajadas del portero",
+     "prob": 0.896
+    },
+    {
+     "seleccion": "Arsenal o empate",
+     "prob": 0.87
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Arsenal: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.866
+    },
+    {
+     "seleccion": "Manchester United: menos de 3.5 fueras de juego",
+     "prob": 0.844
+    },
+    {
+     "seleccion": "Arsenal: más de 0.5 tarjetas",
+     "prob": 0.835
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.821
+    }
+   ]
+  },
+  {
+   "id": 1575262,
+   "inicio": "dom 20-12 11:30",
+   "competicion": "Bundesliga (Germany)",
+   "partido": "Union Berlin - 1899 Hoffenheim",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Union Berlin: menos de 3.5 fueras de juego",
+     "prob": 0.874
+    },
+    {
+     "seleccion": "1899 Hoffenheim: más de 0.5 goles",
+     "prob": 0.856
+    },
+    {
+     "seleccion": "Union Berlin: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.85
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "hándicap +2.5 Union Berlin",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "1899 Hoffenheim: menos de 3.5 goles",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.846
+    },
+    {
+     "seleccion": "Union Berlin: más de 1.5 atajadas del portero",
+     "prob": 0.839
+    }
+   ]
+  },
+  {
+   "id": 1550242,
+   "inicio": "dom 20-12 12:00",
+   "competicion": "Serie A (Italy)",
+   "partido": "Genoa - Udinese",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Udinese",
+     "prob": 0.915
+    },
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.869
+    },
+    {
+     "seleccion": "Udinese: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.865
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 2º tiempo",
+     "prob": 0.835
+    },
+    {
+     "seleccion": "Genoa: menos de 2.5 goles",
+     "prob": 0.833
+    },
+    {
+     "seleccion": "Partido: menos de 5.5 fueras de juego",
+     "prob": 0.832
+    },
+    {
+     "seleccion": "Udinese: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.829
+    }
+   ]
+  },
+  {
+   "id": 1570493,
+   "inicio": "dom 20-12 12:30",
+   "competicion": "La Liga (Spain)",
+   "partido": "Alaves - Elche",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Alaves",
+     "prob": 0.917
+    },
+    {
+     "seleccion": "Alaves: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.9
+    },
+    {
+     "seleccion": "Alaves: más de 1.5 fueras de juego",
+     "prob": 0.866
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Elche: más de 1.5 atajadas del portero",
+     "prob": 0.86
+    },
+    {
+     "seleccion": "Partido: más de 2.5 tarjetas",
+     "prob": 0.853
+    },
+    {
+     "seleccion": "Partido: más de 2.5 fueras de juego",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "Partido: menos de 6.5 corners en el 1er tiempo",
+     "prob": 0.815
+    }
+   ]
+  },
+  {
+   "id": 1570498,
+   "inicio": "dom 20-12 12:30",
+   "competicion": "La Liga (Spain)",
+   "partido": "Getafe - Levante",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Getafe",
+     "prob": 0.945
+    },
+    {
+     "seleccion": "hándicap +2.5 Levante",
+     "prob": 0.919
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles",
+     "prob": 0.898
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.889
+    },
+    {
+     "seleccion": "Levante: menos de 2.5 goles",
+     "prob": 0.881
+    },
+    {
+     "seleccion": "Levante: más de 1.5 tiros a puerta",
+     "prob": 0.875
+    },
+    {
+     "seleccion": "Getafe: más de 0.5 fueras de juego",
+     "prob": 0.862
+    }
+   ]
+  },
+  {
+   "id": 1558712,
+   "inicio": "dom 20-12 12:30",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Union St. Gilloise - Club Brugge KV",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Union St. Gilloise",
+     "prob": 0.944
+    },
+    {
+     "seleccion": "Union St. Gilloise: más de 0.5 atajadas del portero",
+     "prob": 0.87
+    },
+    {
+     "seleccion": "Union St. Gilloise: menos de 2.5 fueras de juego",
+     "prob": 0.855
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Club Brugge KV: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.849
+    },
+    {
+     "seleccion": "Club Brugge KV: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.824
+    },
+    {
+     "seleccion": "Club Brugge KV: menos de 2.5 goles",
+     "prob": 0.818
+    }
+   ]
+  },
+  {
+   "id": 1575575,
+   "inicio": "dom 20-12 13:00",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Estrela - Maritimo",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Estrela",
+     "prob": 0.912
+    },
+    {
+     "seleccion": "Maritimo: menos de 2.5 goles",
+     "prob": 0.906
+    },
+    {
+     "seleccion": "Maritimo: menos de 3.5 fueras de juego",
+     "prob": 0.894
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 5.5 fueras de juego",
+     "prob": 0.883
+    },
+    {
+     "seleccion": "hándicap +2.5 Maritimo",
+     "prob": 0.883
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.875
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.845
+    }
+   ]
+  },
+  {
+   "id": 1558715,
+   "inicio": "dom 20-12 13:15",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "KVC Westerlo - Gent",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 KVC Westerlo",
+     "prob": 0.908
+    },
+    {
+     "seleccion": "KVC Westerlo: menos de 2.5 fueras de juego",
+     "prob": 0.898
+    },
+    {
+     "seleccion": "KVC Westerlo: más de 0.5 tarjetas",
+     "prob": 0.877
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.855
+    },
+    {
+     "seleccion": "KVC Westerlo: menos de 2.5 goles",
+     "prob": 0.846
+    },
+    {
+     "seleccion": "Partido: menos de 4.5 goles",
+     "prob": 0.831
+    },
+    {
+     "seleccion": "KVC Westerlo: más de 2.5 corners",
+     "prob": 0.825
+    }
+   ]
+  },
+  {
+   "id": 1575263,
+   "inicio": "dom 20-12 13:30",
+   "competicion": "Bundesliga (Germany)",
+   "partido": "FC Schalke 04 - Borussia Mönchengladbach",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Borussia Mönchengladbach: más de 0.5 tarjetas",
+     "prob": 0.917
+    },
+    {
+     "seleccion": "FC Schalke 04: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.896
+    },
+    {
+     "seleccion": "FC Schalke 04: más de 0.5 tarjetas",
+     "prob": 0.875
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Borussia Mönchengladbach: más de 1.5 atajadas del portero",
+     "prob": 0.866
+    },
+    {
+     "seleccion": "FC Schalke 04: más de 0.5 goles",
+     "prob": 0.823
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.822
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.807
+    }
+   ]
+  },
+  {
+   "id": 1552266,
+   "inicio": "dom 20-12 14:00",
+   "competicion": "Eredivisie (Netherlands)",
+   "partido": "PSV Eindhoven - PEC Zwolle",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "PSV Eindhoven o empate",
+     "prob": 0.948
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.91
+    },
+    {
+     "seleccion": "no hay empate",
+     "prob": 0.898
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "PEC Zwolle: más de 0.5 tarjetas",
+     "prob": 0.888
+    },
+    {
+     "seleccion": "PSV Eindhoven: más de 1.5 corners en el 1er tiempo",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 1er tiempo",
+     "prob": 0.843
+    },
+    {
+     "seleccion": "gana PSV Eindhoven",
+     "prob": 0.841
+    }
+   ]
+  },
+  {
+   "id": 1550239,
+   "inicio": "dom 20-12 14:45",
+   "competicion": "Serie A (Italy)",
+   "partido": "Atalanta - Napoli",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Napoli",
+     "prob": 0.922
+    },
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.886
+    },
+    {
+     "seleccion": "Atalanta: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.881
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Napoli: más de 1.5 atajadas del portero",
+     "prob": 0.875
+    },
+    {
+     "seleccion": "Partido: menos de 5.5 fueras de juego",
+     "prob": 0.854
+    },
+    {
+     "seleccion": "Napoli: más de 0.5 tarjetas",
+     "prob": 0.845
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.845
+    }
+   ]
+  },
+  {
+   "id": 1570497,
+   "inicio": "dom 20-12 15:00",
+   "competicion": "La Liga (Spain)",
+   "partido": "Deportivo La Coruna - Real Madrid",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +0.5 Real Madrid",
+     "prob": 0.917
+    },
+    {
+     "seleccion": "Real Madrid o empate",
+     "prob": 0.914
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.895
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Deportivo La Coruna: más de 0.5 tarjetas",
+     "prob": 0.891
+    },
+    {
+     "seleccion": "Real Madrid: más de 0.5 atajadas del portero",
+     "prob": 0.884
+    },
+    {
+     "seleccion": "no hay empate",
+     "prob": 0.857
+    },
+    {
+     "seleccion": "Deportivo La Coruna: más de 1.5 tiros a puerta",
+     "prob": 0.85
+    }
+   ]
+  },
+  {
+   "id": 1575579,
+   "inicio": "dom 20-12 15:30",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Santa Clara - Vitória SC",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Vitória SC: más de 0.5 atajadas del portero",
+     "prob": 0.913
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 2º tiempo",
+     "prob": 0.889
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles",
+     "prob": 0.888
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Vitória SC: menos de 3.5 fueras de juego",
+     "prob": 0.866
+    },
+    {
+     "seleccion": "Vitória SC: más de 1.5 tiros a puerta",
+     "prob": 0.863
+    },
+    {
+     "seleccion": "Vitória SC: más de 0.5 fueras de juego",
+     "prob": 0.834
+    },
+    {
+     "seleccion": "Santa Clara: más de 1.5 tiros a puerta",
+     "prob": 0.828
+    }
+   ]
+  }
+ ]
+}
