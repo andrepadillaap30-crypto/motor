@@ -1,0 +1,652 @@
+{
+ "actualizado": "26-12-2026 04:19",
+ "regla": "por partido, la seleccion mas probable del motor entre las que las casas pagan 1.30 o mas (cuota tipica, mediana de las casas); 'auditor' = lo que dice el auditor de esa seleccion (SI, DUDOSA o NO), cuando la cubre",
+ "selecciones": [
+  {
+   "id": 1557527,
+   "inicio": "sáb 26-12 07:30",
+   "competicion": "Premier League (England)",
+   "partido": "Aston Villa - Leeds",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.3,
+   "mejor_cuota": 1.31,
+   "casa": "1xBet",
+   "prob_motor": 0.742,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.709,
+    "aviso": "el último partido (Leeds de visita) no se dio: Liverpool 12"
+   }
+  },
+  {
+   "id": 1563355,
+   "inicio": "sáb 26-12 07:30",
+   "competicion": "Championship (England)",
+   "partido": "Sheffield Utd - Middlesbrough",
+   "seleccion": "Middlesbrough o empate",
+   "cuota": 1.34,
+   "mejor_cuota": 1.38,
+   "casa": "Betano",
+   "prob_motor": 0.769,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.732,
+    "aviso": "en el peor guion (si marca primero Sheffield Utd) baja a 44%; ojo si la combinas con ese resultado"
+   }
+  },
+  {
+   "id": 1563348,
+   "inicio": "sáb 26-12 07:30",
+   "competicion": "Championship (England)",
+   "partido": "Bolton - Burnley",
+   "seleccion": "Bolton o empate",
+   "cuota": 1.44,
+   "mejor_cuota": 1.45,
+   "casa": "Pinnacle",
+   "prob_motor": 0.69,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.68,
+    "aviso": "en el peor guion (si marca primero Burnley) baja a 40%; ojo si la combinas con ese resultado"
+   }
+  },
+  {
+   "id": 1558717,
+   "inicio": "sáb 26-12 07:30",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Club Brugge KV - Charleroi",
+   "seleccion": "Club Brugge KV: menos de 3.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.32,
+   "casa": "Betano",
+   "prob_motor": 0.781,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.762,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1557531,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premier League (England)",
+   "partido": "Fulham - Brighton",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.31,
+   "mejor_cuota": 1.35,
+   "casa": "1xBet",
+   "prob_motor": 0.742,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.7,
+    "aviso": "Fulham sin jugadores que hacen el 35% de sus remates (ya se le bajaron 6% los remates)"
+   }
+  },
+  {
+   "id": 1557530,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premier League (England)",
+   "partido": "Everton - Sunderland",
+   "seleccion": "Sunderland no pierde por 2 o más (hándicap +1.5)",
+   "cuota": 1.3,
+   "mejor_cuota": 1.31,
+   "casa": "Betano",
+   "prob_motor": 0.796,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.744,
+    "aviso": "el último partido (Sunderland de visita) no se dio: AC Milan 3-0"
+   }
+  },
+  {
+   "id": 1557536,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premier League (England)",
+   "partido": "Tottenham - Bournemouth",
+   "seleccion": "Bournemouth: más de 0.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.32,
+   "casa": "1xBet",
+   "prob_motor": 0.73,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.732,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1557533,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premier League (England)",
+   "partido": "Ipswich - Brentford",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.32,
+   "mejor_cuota": 1.35,
+   "casa": "1xBet",
+   "prob_motor": 0.741,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.699,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1563358,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Wolves - Swansea",
+   "seleccion": "Swansea: menos de 1.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.31,
+   "casa": "Betano",
+   "prob_motor": 0.775,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.758,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1563349,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Cardiff - Millwall",
+   "seleccion": "Menos de 4.5 goles",
+   "cuota": 1.33,
+   "mejor_cuota": 1.35,
+   "casa": "Pinnacle",
+   "prob_motor": 0.737,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.708,
+    "aviso": "el último partido (Cardiff en casa) no se dio: Southampton 5"
+   }
+  },
+  {
+   "id": 1563357,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "West Ham - Norwich",
+   "seleccion": "Norwich: menos de 1.5 goles",
+   "cuota": 1.38,
+   "mejor_cuota": 1.41,
+   "casa": "Marathonbet",
+   "prob_motor": 0.73,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.683,
+    "aviso": "contra rivales parecidos no se dio (5 de 12)"
+   }
+  },
+  {
+   "id": 1563353,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Preston - Derby",
+   "seleccion": "Preston: más de 0.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.32,
+   "casa": "Pinnacle",
+   "prob_motor": 0.786,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.752,
+    "aviso": "el último partido (lo que permitió Derby de visita) no se dio: Blackburn 0"
+   }
+  },
+  {
+   "id": 1563347,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Blackburn - Birmingham",
+   "seleccion": "Blackburn: más de 0.5 goles",
+   "cuota": 1.36,
+   "mejor_cuota": 1.39,
+   "casa": "Betano",
+   "prob_motor": 0.74,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.709,
+    "aviso": "el último partido (Blackburn en casa) no se dio: Derby 0"
+   }
+  },
+  {
+   "id": 1563354,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "QPR - Bristol City",
+   "seleccion": "QPR: menos de 2.5 goles",
+   "cuota": 1.36,
+   "mejor_cuota": 1.38,
+   "casa": "Betano",
+   "prob_motor": 0.787,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.717,
+    "aviso": "el último partido (QPR en casa) no se dio: Watford 3"
+   }
+  },
+  {
+   "id": 1563356,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Stoke City - Wrexham",
+   "seleccion": "Stoke City: más de 0.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.33,
+   "casa": "Pinnacle",
+   "prob_motor": 0.786,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.737,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1563350,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Charlton - Southampton",
+   "seleccion": "Southampton: menos de 2.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.33,
+   "casa": "Bet365",
+   "prob_motor": 0.78,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.733,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1563352,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Portsmouth - Watford",
+   "seleccion": "Menos de 1.5 goles en el 1er tiempo",
+   "cuota": 1.37,
+   "mejor_cuota": 1.45,
+   "casa": "Betano",
+   "prob_motor": 0.716,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.695,
+    "aviso": "el último partido (Watford de visita) no se dio: QPR 3"
+   }
+  },
+  {
+   "id": 1563351,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Lincoln - West Brom",
+   "seleccion": "Más de 1.5 goles",
+   "cuota": 1.4,
+   "mejor_cuota": 1.44,
+   "casa": "Betano",
+   "prob_motor": 0.727,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.709,
+    "aviso": "el último partido (West Brom de visita) no se dio: Stoke City 1"
+   }
+  },
+  {
+   "id": 1558720,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Kortrijk - Cercle Brugge",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.4,
+   "mejor_cuota": 1.41,
+   "casa": "1xBet",
+   "prob_motor": 0.741,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.662,
+    "aviso": "el último partido (Cercle Brugge de visita) no se dio: SK Beveren 19"
+   }
+  },
+  {
+   "id": 1556742,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Celtic - Motherwell",
+   "seleccion": "Menos de 4.5 goles",
+   "cuota": 1.43,
+   "mejor_cuota": 1.45,
+   "casa": "Betano",
+   "prob_motor": 0.786,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.705,
+    "aviso": "el último partido (Celtic en casa) no se dio: ST Johnstone 6"
+   }
+  },
+  {
+   "id": 1556743,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Dundee - ST Mirren",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.42,
+   "mejor_cuota": 1.5,
+   "casa": "Betano",
+   "prob_motor": 0.741,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.644,
+    "aviso": "el último partido (Dundee en casa) no se dio: Falkirk 12"
+   }
+  },
+  {
+   "id": 1556747,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "ST Johnstone - Aberdeen",
+   "seleccion": "Menos de 12.5 corners",
+   "cuota": 1.37,
+   "mejor_cuota": 1.38,
+   "casa": "Betano",
+   "prob_motor": 0.7,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.69,
+    "aviso": "Aberdeen de visita: solo 4 de 8"
+   }
+  },
+  {
+   "id": 1556744,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Falkirk - Dundee Utd",
+   "seleccion": "Más de 9.5 corners",
+   "cuota": 1.33,
+   "mejor_cuota": 1.37,
+   "casa": "1xBet",
+   "prob_motor": 0.672,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.673,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1558722,
+   "inicio": "sáb 26-12 12:15",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "OH Leuven - KVC Westerlo",
+   "seleccion": "OH Leuven o empate",
+   "cuota": 1.33,
+   "mejor_cuota": 1.34,
+   "casa": "Pinnacle",
+   "prob_motor": 0.794,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.733,
+    "aviso": "contra rivales parecidos no se dio (6 de 12)"
+   }
+  },
+  {
+   "id": 1557532,
+   "inicio": "sáb 26-12 12:30",
+   "competicion": "Premier League (England)",
+   "partido": "Hull City - Liverpool",
+   "seleccion": "Menos de 4.5 goles",
+   "cuota": 1.33,
+   "mejor_cuota": 1.34,
+   "casa": "1xBet",
+   "prob_motor": 0.788,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.761,
+    "aviso": "fuera de lo probado: Hull City llega sin O. McBurnie, T. Iroegbunam, L. Coyle, E. Stroud (24% de sus remates y 47% de sus goles); en la base solo hay 10 partidos así"
+   }
+  },
+  {
+   "id": 1556746,
+   "inicio": "sáb 26-12 12:45",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Kilmarnock - Rangers",
+   "seleccion": "Kilmarnock no pierde por 3 o más (hándicap +2.5)",
+   "cuota": 1.4,
+   "mejor_cuota": 1.42,
+   "casa": "Betano",
+   "prob_motor": 0.731,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.71,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1558724,
+   "inicio": "sáb 26-12 14:45",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Standard Liege - Union St. Gilloise",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.37,
+   "mejor_cuota": 1.4,
+   "casa": "Betano",
+   "prob_motor": 0.687,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.674,
+    "aviso": "Standard Liege en casa: solo 3 de 8"
+   }
+  },
+  {
+   "id": 1558723,
+   "inicio": "sáb 26-12 14:45",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "RAAL La Louvière - SK Beveren",
+   "seleccion": "Más de 0.5 goles en el 1er tiempo",
+   "cuota": 1.31,
+   "mejor_cuota": 1.39,
+   "casa": "Betano",
+   "prob_motor": 0.728,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.714,
+    "aviso": "el último partido (SK Beveren de visita) no se dio: Charleroi 0"
+   }
+  },
+  {
+   "id": 1557535,
+   "inicio": "sáb 26-12 15:00",
+   "competicion": "Premier League (England)",
+   "partido": "Newcastle - Manchester City",
+   "seleccion": "Manchester City: menos de 2.5 goles",
+   "cuota": 1.34,
+   "mejor_cuota": 1.38,
+   "casa": "Marathonbet",
+   "prob_motor": 0.736,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.704,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1556745,
+   "inicio": "dom 27-12 07:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Heart Of Midlothian - Hibernian",
+   "seleccion": "Menos de 12.5 corners",
+   "cuota": 1.3,
+   "mejor_cuota": 1.33,
+   "casa": "Betano",
+   "prob_motor": 0.744,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.701,
+    "aviso": "el último partido (Heart Of Midlothian en casa) no se dio: Motherwell 14"
+   }
+  },
+  {
+   "id": 1558716,
+   "inicio": "dom 27-12 07:30",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Anderlecht - St. Truiden",
+   "seleccion": "St. Truiden no pierde por 2 o más (hándicap +1.5)",
+   "cuota": 1.35,
+   "mejor_cuota": 1.38,
+   "casa": "Bet365",
+   "prob_motor": 0.728,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.701,
+    "aviso": "el último partido (Anderlecht en casa) no se dio: Charleroi 3-0"
+   }
+  },
+  {
+   "id": 1557528,
+   "inicio": "dom 27-12 09:00",
+   "competicion": "Premier League (England)",
+   "partido": "Coventry - Chelsea",
+   "seleccion": "Coventry: más de 0.5 goles",
+   "cuota": 1.36,
+   "mejor_cuota": 1.4,
+   "casa": "Pinnacle",
+   "prob_motor": 0.74,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.698,
+    "aviso": "el último partido (Coventry en casa) no se dio: Aston Villa 0"
+   }
+  },
+  {
+   "id": 1558718,
+   "inicio": "dom 27-12 10:00",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Genk - Lommel United",
+   "seleccion": "Gana Genk",
+   "cuota": 1.36,
+   "mejor_cuota": 1.38,
+   "casa": "Bet365",
+   "prob_motor": 0.772,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.695,
+    "aviso": "en el peor guion (si marca primero Lommel United) baja a 38%; ojo si la combinas con ese resultado"
+   }
+  },
+  {
+   "id": 1575588,
+   "inicio": "dom 27-12 10:30",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Santa Clara - Estrela",
+   "seleccion": "Estrela: menos de 1.5 goles",
+   "cuota": 1.32,
+   "mejor_cuota": 1.33,
+   "casa": "Betfair",
+   "prob_motor": 0.774,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.727,
+    "aviso": "en su condición no se viene dando (3 de 8 y 4 de 8)"
+   }
+  },
+  {
+   "id": 1557534,
+   "inicio": "dom 27-12 11:30",
+   "competicion": "Premier League (England)",
+   "partido": "Manchester United - Nottingham Forest",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.33,
+   "mejor_cuota": 1.36,
+   "casa": "1xBet",
+   "prob_motor": 0.741,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.692,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1558719,
+   "inicio": "dom 27-12 12:30",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Gent - Antwerp",
+   "seleccion": "Más de 0.5 goles en el 1er tiempo",
+   "cuota": 1.31,
+   "mejor_cuota": 1.38,
+   "casa": "Betano",
+   "prob_motor": 0.728,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.724,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1558721,
+   "inicio": "dom 27-12 13:15",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "KV Mechelen - Zulte Waregem",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.47,
+   "mejor_cuota": 1.5,
+   "casa": "Pinnacle",
+   "prob_motor": 0.741,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.65,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1557529,
+   "inicio": "dom 27-12 14:00",
+   "competicion": "Premier League (England)",
+   "partido": "Crystal Palace - Arsenal",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.35,
+   "mejor_cuota": 1.36,
+   "casa": "Betfair",
+   "prob_motor": 0.687,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.682,
+    "aviso": "Crystal Palace sin jugadores que hacen el 29% de sus remates y el 50% de sus goles: fuera de lo probado"
+   }
+  }
+ ]
+}

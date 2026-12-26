@@ -1,0 +1,1502 @@
+{
+ "actualizado": "26-12-2026 04:19",
+ "regla": "las 3 patas SI de mayor % por partido (mercados de Betano); 'siguientes' = las que siguen en la lista, en orden",
+ "juntas_segun_patas": {
+  "3": {
+   "salen": 0.724,
+   "cuota_justa": 1.38
+  },
+  "4": {
+   "salen": 0.644,
+   "cuota_justa": 1.55
+  },
+  "5": {
+   "salen": 0.557,
+   "cuota_justa": 1.79
+  },
+  "6": {
+   "salen": 0.475,
+   "cuota_justa": 2.11
+  },
+  "7": {
+   "salen": 0.417,
+   "cuota_justa": 2.4
+  }
+ },
+ "partidos": [
+  {
+   "id": 1557527,
+   "inicio": "sáb 26-12 07:30",
+   "competicion": "Premier League (England)",
+   "partido": "Aston Villa - Leeds",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Aston Villa",
+     "prob": 0.948
+    },
+    {
+     "seleccion": "Leeds: más de 0.5 tarjetas",
+     "prob": 0.913
+    },
+    {
+     "seleccion": "Aston Villa: más de 0.5 atajadas del portero",
+     "prob": 0.906
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Aston Villa: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.905
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.882
+    },
+    {
+     "seleccion": "Aston Villa: más de 0.5 tarjetas",
+     "prob": 0.879
+    },
+    {
+     "seleccion": "Leeds: menos de 2.5 goles",
+     "prob": 0.871
+    }
+   ]
+  },
+  {
+   "id": 1563355,
+   "inicio": "sáb 26-12 07:30",
+   "competicion": "Championship (England)",
+   "partido": "Sheffield Utd - Middlesbrough",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Middlesbrough",
+     "prob": 0.949
+    },
+    {
+     "seleccion": "Sheffield Utd: más de 0.5 tarjetas",
+     "prob": 0.889
+    },
+    {
+     "seleccion": "Sheffield Utd: menos de 2.5 goles",
+     "prob": 0.877
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.865
+    },
+    {
+     "seleccion": "Sheffield Utd: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.855
+    },
+    {
+     "seleccion": "Sheffield Utd: menos de 3.5 tarjetas",
+     "prob": 0.854
+    },
+    {
+     "seleccion": "Middlesbrough: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.85
+    }
+   ]
+  },
+  {
+   "id": 1563348,
+   "inicio": "sáb 26-12 07:30",
+   "competicion": "Championship (England)",
+   "partido": "Bolton - Burnley",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Bolton: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.91
+    },
+    {
+     "seleccion": "hándicap +2.5 Burnley",
+     "prob": 0.9
+    },
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.892
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Burnley: más de 0.5 tarjetas",
+     "prob": 0.89
+    },
+    {
+     "seleccion": "Partido: menos de 7.5 fueras de juego",
+     "prob": 0.861
+    },
+    {
+     "seleccion": "Burnley: más de 1.5 atajadas del portero",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "Bolton: más de 0.5 atajadas del portero",
+     "prob": 0.842
+    }
+   ]
+  },
+  {
+   "id": 1558717,
+   "inicio": "sáb 26-12 07:30",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Club Brugge KV - Charleroi",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Club Brugge KV",
+     "prob": 0.931
+    },
+    {
+     "seleccion": "Charleroi: menos de 2.5 fueras de juego",
+     "prob": 0.908
+    },
+    {
+     "seleccion": "Club Brugge KV: más de 0.5 goles",
+     "prob": 0.901
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Charleroi: menos de 2.5 goles",
+     "prob": 0.895
+    },
+    {
+     "seleccion": "Charleroi: más de 1.5 corners",
+     "prob": 0.864
+    },
+    {
+     "seleccion": "Club Brugge KV o empate",
+     "prob": 0.851
+    },
+    {
+     "seleccion": "Partido: menos de 5.5 goles",
+     "prob": 0.849
+    }
+   ]
+  },
+  {
+   "id": 1557531,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premier League (England)",
+   "partido": "Fulham - Brighton",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Brighton: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.907
+    },
+    {
+     "seleccion": "Fulham: más de 0.5 tarjetas",
+     "prob": 0.881
+    },
+    {
+     "seleccion": "Fulham: más de 0.5 fueras de juego",
+     "prob": 0.859
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Brighton: más de 2.5 tiros a puerta",
+     "prob": 0.855
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.849
+    },
+    {
+     "seleccion": "Fulham: más de 1.5 atajadas del portero",
+     "prob": 0.828
+    },
+    {
+     "seleccion": "Fulham: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.821
+    }
+   ]
+  },
+  {
+   "id": 1557530,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premier League (England)",
+   "partido": "Everton - Sunderland",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Sunderland",
+     "prob": 0.892
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.888
+    },
+    {
+     "seleccion": "Everton: más de 0.5 tarjetas",
+     "prob": 0.866
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Everton: menos de 4.5 corners en el 1er tiempo",
+     "prob": 0.837
+    },
+    {
+     "seleccion": "Everton: menos de 2.5 fueras de juego",
+     "prob": 0.829
+    },
+    {
+     "seleccion": "Sunderland: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.828
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 2º tiempo",
+     "prob": 0.822
+    }
+   ]
+  },
+  {
+   "id": 1557536,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premier League (England)",
+   "partido": "Tottenham - Bournemouth",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Bournemouth",
+     "prob": 0.916
+    },
+    {
+     "seleccion": "Tottenham: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.895
+    },
+    {
+     "seleccion": "Tottenham: más de 0.5 tarjetas",
+     "prob": 0.884
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.821
+    },
+    {
+     "seleccion": "Bournemouth: más de 1.5 atajadas del portero",
+     "prob": 0.818
+    },
+    {
+     "seleccion": "Partido: menos de 5.5 fueras de juego",
+     "prob": 0.811
+    },
+    {
+     "seleccion": "Tottenham: menos de 2.5 goles",
+     "prob": 0.803
+    }
+   ]
+  },
+  {
+   "id": 1557533,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premier League (England)",
+   "partido": "Ipswich - Brentford",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Brentford",
+     "prob": 0.912
+    },
+    {
+     "seleccion": "Brentford: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.879
+    },
+    {
+     "seleccion": "Brentford: más de 0.5 goles",
+     "prob": 0.849
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Brentford: más de 2.5 tiros a puerta",
+     "prob": 0.847
+    },
+    {
+     "seleccion": "Ipswich: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.846
+    },
+    {
+     "seleccion": "hándicap +2.5 Ipswich",
+     "prob": 0.844
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.837
+    }
+   ]
+  },
+  {
+   "id": 1563358,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Wolves - Swansea",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Wolves",
+     "prob": 0.937
+    },
+    {
+     "seleccion": "Swansea: más de 0.5 tarjetas",
+     "prob": 0.89
+    },
+    {
+     "seleccion": "Swansea: más de 1.5 corners",
+     "prob": 0.868
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.852
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.845
+    },
+    {
+     "seleccion": "Wolves o empate",
+     "prob": 0.844
+    },
+    {
+     "seleccion": "Wolves: menos de 3.5 fueras de juego",
+     "prob": 0.821
+    }
+   ]
+  },
+  {
+   "id": 1563349,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Cardiff - Millwall",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Cardiff",
+     "prob": 0.93
+    },
+    {
+     "seleccion": "Millwall: más de 0.5 tarjetas",
+     "prob": 0.919
+    },
+    {
+     "seleccion": "Millwall: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.891
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "hándicap +2.5 Millwall",
+     "prob": 0.877
+    },
+    {
+     "seleccion": "Cardiff: más de 0.5 goles",
+     "prob": 0.857
+    },
+    {
+     "seleccion": "Cardiff: menos de 2.5 fueras de juego",
+     "prob": 0.848
+    },
+    {
+     "seleccion": "Cardiff: más de 3.5 corners",
+     "prob": 0.842
+    }
+   ]
+  },
+  {
+   "id": 1563357,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "West Ham - Norwich",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 West Ham",
+     "prob": 0.919
+    },
+    {
+     "seleccion": "Norwich: más de 0.5 tarjetas",
+     "prob": 0.88
+    },
+    {
+     "seleccion": "Norwich: más de 1.5 atajadas del portero",
+     "prob": 0.875
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "West Ham: más de 0.5 goles",
+     "prob": 0.872
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.844
+    },
+    {
+     "seleccion": "West Ham: más de 0.5 tarjetas",
+     "prob": 0.843
+    },
+    {
+     "seleccion": "Norwich: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.84
+    }
+   ]
+  },
+  {
+   "id": 1563353,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Preston - Derby",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Derby",
+     "prob": 0.917
+    },
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.912
+    },
+    {
+     "seleccion": "Derby: menos de 3.5 fueras de juego",
+     "prob": 0.88
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Derby: más de 0.5 tarjetas",
+     "prob": 0.876
+    },
+    {
+     "seleccion": "Preston: más de 0.5 tarjetas",
+     "prob": 0.873
+    },
+    {
+     "seleccion": "Derby: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.855
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.84
+    }
+   ]
+  },
+  {
+   "id": 1563347,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Blackburn - Birmingham",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Blackburn: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.885
+    },
+    {
+     "seleccion": "Blackburn: más de 0.5 tarjetas",
+     "prob": 0.879
+    },
+    {
+     "seleccion": "Birmingham: más de 0.5 tarjetas",
+     "prob": 0.879
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Birmingham: menos de 2.5 fueras de juego",
+     "prob": 0.877
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.871
+    },
+    {
+     "seleccion": "Birmingham: más de 2.5 corners",
+     "prob": 0.859
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.839
+    }
+   ]
+  },
+  {
+   "id": 1563354,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "QPR - Bristol City",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Bristol City: más de 0.5 tarjetas",
+     "prob": 0.879
+    },
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.867
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.857
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.847
+    },
+    {
+     "seleccion": "hándicap +2.5 Bristol City",
+     "prob": 0.845
+    },
+    {
+     "seleccion": "Bristol City: más de 1.5 atajadas del portero",
+     "prob": 0.839
+    },
+    {
+     "seleccion": "QPR: más de 0.5 goles",
+     "prob": 0.835
+    }
+   ]
+  },
+  {
+   "id": 1563356,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Stoke City - Wrexham",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Stoke City: más de 0.5 atajadas del portero",
+     "prob": 0.896
+    },
+    {
+     "seleccion": "Stoke City: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.879
+    },
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.857
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 5.5 fueras de juego",
+     "prob": 0.846
+    },
+    {
+     "seleccion": "Wrexham: más de 0.5 tarjetas",
+     "prob": 0.838
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.834
+    },
+    {
+     "seleccion": "Wrexham: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.83
+    }
+   ]
+  },
+  {
+   "id": 1563350,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Charlton - Southampton",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Southampton",
+     "prob": 0.893
+    },
+    {
+     "seleccion": "Charlton: menos de 2.5 goles",
+     "prob": 0.866
+    },
+    {
+     "seleccion": "Southampton: más de 2.5 tiros a puerta",
+     "prob": 0.865
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Charlton: más de 1.5 atajadas del portero",
+     "prob": 0.838
+    },
+    {
+     "seleccion": "Southampton: más de 0.5 goles",
+     "prob": 0.828
+    },
+    {
+     "seleccion": "Charlton: menos de 7.5 corners",
+     "prob": 0.818
+    },
+    {
+     "seleccion": "Partido: menos de 5.5 fueras de juego",
+     "prob": 0.81
+    }
+   ]
+  },
+  {
+   "id": 1563352,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Portsmouth - Watford",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Portsmouth: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.91
+    },
+    {
+     "seleccion": "hándicap +1.5 Portsmouth",
+     "prob": 0.904
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles",
+     "prob": 0.903
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.894
+    },
+    {
+     "seleccion": "Watford: más de 0.5 tarjetas",
+     "prob": 0.891
+    },
+    {
+     "seleccion": "Portsmouth: más de 0.5 tarjetas",
+     "prob": 0.869
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 2º tiempo",
+     "prob": 0.865
+    }
+   ]
+  },
+  {
+   "id": 1563351,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Championship (England)",
+   "partido": "Lincoln - West Brom",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 West Brom",
+     "prob": 0.923
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles",
+     "prob": 0.908
+    },
+    {
+     "seleccion": "West Brom: más de 0.5 atajadas del portero",
+     "prob": 0.906
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.888
+    },
+    {
+     "seleccion": "West Brom: más de 2.5 tiros a puerta",
+     "prob": 0.858
+    },
+    {
+     "seleccion": "Lincoln: más de 1.5 tiros a puerta",
+     "prob": 0.853
+    },
+    {
+     "seleccion": "West Brom: menos de 2.5 fueras de juego",
+     "prob": 0.852
+    }
+   ]
+  },
+  {
+   "id": 1558720,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Kortrijk - Cercle Brugge",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Cercle Brugge",
+     "prob": 0.934
+    },
+    {
+     "seleccion": "Cercle Brugge: más de 0.5 tarjetas",
+     "prob": 0.896
+    },
+    {
+     "seleccion": "Kortrijk: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.878
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Kortrijk: menos de 2.5 fueras de juego",
+     "prob": 0.844
+    },
+    {
+     "seleccion": "Kortrijk: menos de 2.5 goles",
+     "prob": 0.835
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.832
+    },
+    {
+     "seleccion": "Cercle Brugge: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.828
+    }
+   ]
+  },
+  {
+   "id": 1556742,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Celtic - Motherwell",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Motherwell: más de 0.5 tarjetas",
+     "prob": 0.922
+    },
+    {
+     "seleccion": "Motherwell: menos de 2.5 fueras de juego",
+     "prob": 0.879
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.869
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Celtic: menos de 3.5 fueras de juego",
+     "prob": 0.865
+    },
+    {
+     "seleccion": "Celtic: más de 1.5 corners en el 1er tiempo",
+     "prob": 0.864
+    },
+    {
+     "seleccion": "no hay empate",
+     "prob": 0.845
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.844
+    }
+   ]
+  },
+  {
+   "id": 1556743,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Dundee - ST Mirren",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Dundee",
+     "prob": 0.934
+    },
+    {
+     "seleccion": "hándicap +2.5 ST Mirren",
+     "prob": 0.927
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.87
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 4.5 goles",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "Dundee: más de 0.5 tarjetas",
+     "prob": 0.846
+    },
+    {
+     "seleccion": "ST Mirren: menos de 2.5 goles",
+     "prob": 0.844
+    },
+    {
+     "seleccion": "Dundee: menos de 2.5 fueras de juego",
+     "prob": 0.843
+    }
+   ]
+  },
+  {
+   "id": 1556747,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "ST Johnstone - Aberdeen",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 ST Johnstone",
+     "prob": 0.938
+    },
+    {
+     "seleccion": "hándicap +2.5 Aberdeen",
+     "prob": 0.913
+    },
+    {
+     "seleccion": "ST Johnstone: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.91
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "ST Johnstone: menos de 2.5 fueras de juego",
+     "prob": 0.902
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.857
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.849
+    },
+    {
+     "seleccion": "ST Johnstone: menos de 4.5 corners en el 1er tiempo",
+     "prob": 0.842
+    }
+   ]
+  },
+  {
+   "id": 1556744,
+   "inicio": "sáb 26-12 10:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Falkirk - Dundee Utd",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Dundee Utd",
+     "prob": 0.922
+    },
+    {
+     "seleccion": "Falkirk: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.916
+    },
+    {
+     "seleccion": "hándicap +2.5 Falkirk",
+     "prob": 0.911
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.837
+    },
+    {
+     "seleccion": "Dundee Utd: menos de 4.5 corners en el 1er tiempo",
+     "prob": 0.836
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.826
+    },
+    {
+     "seleccion": "Partido: menos de 7.5 corners en el 1er tiempo",
+     "prob": 0.824
+    }
+   ]
+  },
+  {
+   "id": 1558722,
+   "inicio": "sáb 26-12 12:15",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "OH Leuven - KVC Westerlo",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "OH Leuven: más de 0.5 tarjetas",
+     "prob": 0.881
+    },
+    {
+     "seleccion": "KVC Westerlo: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.877
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.858
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "hándicap +2.5 KVC Westerlo",
+     "prob": 0.857
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.838
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.82
+    },
+    {
+     "seleccion": "OH Leuven: más de 3.5 corners",
+     "prob": 0.812
+    }
+   ]
+  },
+  {
+   "id": 1557532,
+   "inicio": "sáb 26-12 12:30",
+   "competicion": "Premier League (England)",
+   "partido": "Hull City - Liverpool",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Liverpool: más de 0.5 goles",
+     "prob": 0.886
+    },
+    {
+     "seleccion": "Liverpool: más de 0.5 tarjetas",
+     "prob": 0.834
+    },
+    {
+     "seleccion": "Liverpool: más de 13.5 remates",
+     "prob": 0.777
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Liverpool: más de 0.5 fueras de juego",
+     "prob": 0.765
+    },
+    {
+     "seleccion": "Liverpool: más de 4.5 corners",
+     "prob": 0.743
+    },
+    {
+     "seleccion": "Liverpool: menos de 8.5 corners",
+     "prob": 0.74
+    },
+    {
+     "seleccion": "Liverpool: más de 4.5 tiros a puerta",
+     "prob": 0.735
+    }
+   ]
+  },
+  {
+   "id": 1556746,
+   "inicio": "sáb 26-12 12:45",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Kilmarnock - Rangers",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Rangers",
+     "prob": 0.938
+    },
+    {
+     "seleccion": "Kilmarnock: más de 0.5 tarjetas",
+     "prob": 0.922
+    },
+    {
+     "seleccion": "Rangers o empate",
+     "prob": 0.874
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.859
+    },
+    {
+     "seleccion": "Kilmarnock: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.839
+    },
+    {
+     "seleccion": "Rangers: menos de 9.5 corners",
+     "prob": 0.824
+    },
+    {
+     "seleccion": "Rangers: más de 0.5 tarjetas",
+     "prob": 0.816
+    }
+   ]
+  },
+  {
+   "id": 1558724,
+   "inicio": "sáb 26-12 14:45",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Standard Liege - Union St. Gilloise",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Union St. Gilloise",
+     "prob": 0.94
+    },
+    {
+     "seleccion": "Union St. Gilloise: más de 0.5 goles",
+     "prob": 0.876
+    },
+    {
+     "seleccion": "Union St. Gilloise o empate",
+     "prob": 0.856
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Standard Liege: más de 0.5 tarjetas",
+     "prob": 0.855
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.834
+    },
+    {
+     "seleccion": "Standard Liege: más de 1.5 tiros a puerta",
+     "prob": 0.833
+    },
+    {
+     "seleccion": "Union St. Gilloise: menos de 2.5 tarjetas",
+     "prob": 0.807
+    }
+   ]
+  },
+  {
+   "id": 1558723,
+   "inicio": "sáb 26-12 14:45",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "RAAL La Louvière - SK Beveren",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 SK Beveren",
+     "prob": 0.921
+    },
+    {
+     "seleccion": "RAAL La Louvière: más de 0.5 tarjetas",
+     "prob": 0.872
+    },
+    {
+     "seleccion": "SK Beveren: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.871
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "SK Beveren: menos de 2.5 fueras de juego",
+     "prob": 0.855
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.849
+    },
+    {
+     "seleccion": "Partido: menos de 4.5 goles",
+     "prob": 0.837
+    },
+    {
+     "seleccion": "RAAL La Louvière: más de 2.5 tiros a puerta",
+     "prob": 0.831
+    }
+   ]
+  },
+  {
+   "id": 1557535,
+   "inicio": "sáb 26-12 15:00",
+   "competicion": "Premier League (England)",
+   "partido": "Newcastle - Manchester City",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Manchester City: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.893
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.832
+    },
+    {
+     "seleccion": "Newcastle: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.825
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Newcastle: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.815
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.81
+    },
+    {
+     "seleccion": "Newcastle: menos de 16.5 faltas",
+     "prob": 0.774
+    },
+    {
+     "seleccion": "Partido: menos de 27.5 faltas",
+     "prob": 0.763
+    }
+   ]
+  },
+  {
+   "id": 1556745,
+   "inicio": "dom 27-12 07:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Heart Of Midlothian - Hibernian",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Heart Of Midlothian",
+     "prob": 0.923
+    },
+    {
+     "seleccion": "Hibernian: menos de 2.5 goles",
+     "prob": 0.901
+    },
+    {
+     "seleccion": "Heart Of Midlothian: más de 0.5 tarjetas",
+     "prob": 0.889
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Heart Of Midlothian: más de 0.5 goles",
+     "prob": 0.853
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.837
+    },
+    {
+     "seleccion": "Partido: más de 2.5 tarjetas",
+     "prob": 0.83
+    },
+    {
+     "seleccion": "Heart Of Midlothian: más de 3.5 tiros a puerta",
+     "prob": 0.827
+    }
+   ]
+  },
+  {
+   "id": 1558716,
+   "inicio": "dom 27-12 07:30",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Anderlecht - St. Truiden",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Anderlecht: más de 0.5 tarjetas",
+     "prob": 0.916
+    },
+    {
+     "seleccion": "hándicap +1.5 Anderlecht",
+     "prob": 0.899
+    },
+    {
+     "seleccion": "St. Truiden: menos de 2.5 goles",
+     "prob": 0.867
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "St. Truiden: más de 1.5 atajadas del portero",
+     "prob": 0.858
+    },
+    {
+     "seleccion": "hándicap +2.5 St. Truiden",
+     "prob": 0.854
+    },
+    {
+     "seleccion": "Anderlecht: más de 0.5 goles",
+     "prob": 0.843
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.831
+    }
+   ]
+  },
+  {
+   "id": 1557528,
+   "inicio": "dom 27-12 09:00",
+   "competicion": "Premier League (England)",
+   "partido": "Coventry - Chelsea",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Chelsea",
+     "prob": 0.9
+    },
+    {
+     "seleccion": "Coventry: más de 0.5 tarjetas",
+     "prob": 0.877
+    },
+    {
+     "seleccion": "Coventry: menos de 2.5 goles",
+     "prob": 0.863
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Coventry: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.862
+    },
+    {
+     "seleccion": "Chelsea: menos de 3.5 fueras de juego",
+     "prob": 0.861
+    },
+    {
+     "seleccion": "Coventry: menos de 3.5 tarjetas",
+     "prob": 0.861
+    },
+    {
+     "seleccion": "Chelsea: más de 0.5 goles",
+     "prob": 0.857
+    }
+   ]
+  },
+  {
+   "id": 1558718,
+   "inicio": "dom 27-12 10:00",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Genk - Lommel United",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Genk",
+     "prob": 0.946
+    },
+    {
+     "seleccion": "Genk: más de 0.5 goles",
+     "prob": 0.912
+    },
+    {
+     "seleccion": "Genk o empate",
+     "prob": 0.88
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.86
+    },
+    {
+     "seleccion": "Lommel United: más de 1.5 corners",
+     "prob": 0.859
+    },
+    {
+     "seleccion": "no hay empate",
+     "prob": 0.82
+    },
+    {
+     "seleccion": "Genk: más de 1.5 corners en el 1er tiempo",
+     "prob": 0.799
+    }
+   ]
+  },
+  {
+   "id": 1575588,
+   "inicio": "dom 27-12 10:30",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Santa Clara - Estrela",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Santa Clara: más de 0.5 atajadas del portero",
+     "prob": 0.901
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 2º tiempo",
+     "prob": 0.87
+    },
+    {
+     "seleccion": "Santa Clara: más de 0.5 fueras de juego",
+     "prob": 0.861
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Estrela: más de 1.5 tarjetas",
+     "prob": 0.836
+    },
+    {
+     "seleccion": "Partido: menos de 6.5 corners en el 1er tiempo",
+     "prob": 0.833
+    },
+    {
+     "seleccion": "Estrela: más de 1.5 atajadas del portero",
+     "prob": 0.821
+    },
+    {
+     "seleccion": "Estrela: más de 1.5 tiros a puerta",
+     "prob": 0.819
+    }
+   ]
+  },
+  {
+   "id": 1557534,
+   "inicio": "dom 27-12 11:30",
+   "competicion": "Premier League (England)",
+   "partido": "Manchester United - Nottingham Forest",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Manchester United",
+     "prob": 0.942
+    },
+    {
+     "seleccion": "Manchester United: más de 0.5 atajadas del portero",
+     "prob": 0.888
+    },
+    {
+     "seleccion": "Manchester United: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.882
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Manchester United: menos de 4.5 corners en el 1er tiempo",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.846
+    },
+    {
+     "seleccion": "Nottingham Forest: menos de 2.5 goles",
+     "prob": 0.842
+    },
+    {
+     "seleccion": "Nottingham Forest: más de 1.5 atajadas del portero",
+     "prob": 0.813
+    }
+   ]
+  },
+  {
+   "id": 1558719,
+   "inicio": "dom 27-12 12:30",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "Gent - Antwerp",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Antwerp: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.852
+    },
+    {
+     "seleccion": "Antwerp: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.832
+    },
+    {
+     "seleccion": "Gent: más de 0.5 tarjetas",
+     "prob": 0.828
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Antwerp: menos de 2.5 fueras de juego",
+     "prob": 0.822
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.806
+    },
+    {
+     "seleccion": "Antwerp: menos de 5.5 tiros a puerta",
+     "prob": 0.801
+    },
+    {
+     "seleccion": "Gent: menos de 2.5 tarjetas",
+     "prob": 0.786
+    }
+   ]
+  },
+  {
+   "id": 1558721,
+   "inicio": "dom 27-12 13:15",
+   "competicion": "Jupiler Pro League (Belgium)",
+   "partido": "KV Mechelen - Zulte Waregem",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Zulte Waregem",
+     "prob": 0.937
+    },
+    {
+     "seleccion": "KV Mechelen: más de 0.5 tarjetas",
+     "prob": 0.912
+    },
+    {
+     "seleccion": "hándicap +2.5 KV Mechelen",
+     "prob": 0.906
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Zulte Waregem: más de 0.5 tarjetas",
+     "prob": 0.883
+    },
+    {
+     "seleccion": "KV Mechelen: más de 0.5 fueras de juego",
+     "prob": 0.883
+    },
+    {
+     "seleccion": "Zulte Waregem: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.865
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.854
+    }
+   ]
+  },
+  {
+   "id": 1557529,
+   "inicio": "dom 27-12 14:00",
+   "competicion": "Premier League (England)",
+   "partido": "Crystal Palace - Arsenal",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Arsenal: menos de 2.5 fueras de juego",
+     "prob": 0.786
+    },
+    {
+     "seleccion": "Arsenal: menos de 2.5 tarjetas",
+     "prob": 0.777
+    },
+    {
+     "seleccion": "Arsenal: menos de 20.5 remates",
+     "prob": 0.763
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Arsenal: más de 13.5 remates",
+     "prob": 0.751
+    },
+    {
+     "seleccion": "Arsenal: más de 0.5 fueras de juego",
+     "prob": 0.725
+    }
+   ]
+  }
+ ]
+}
