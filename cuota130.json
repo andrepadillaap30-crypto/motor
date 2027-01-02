@@ -1,0 +1,444 @@
+{
+ "actualizado": "02-01-2027 14:59",
+ "regla": "por partido, la seleccion mas probable del motor entre las que las casas pagan 1.30 o mas (cuota tipica, mediana de las casas); 'auditor' = lo que dice el auditor de esa seleccion (SI, DUDOSA o NO), cuando la cubre",
+ "selecciones": [
+  {
+   "id": 1570505,
+   "inicio": "sáb 02-01 15:00",
+   "competicion": "La Liga (Spain)",
+   "partido": "Espanyol - Barcelona",
+   "seleccion": "Menos de 2.5 goles en el 1er tiempo",
+   "cuota": 1.32,
+   "mejor_cuota": 1.33,
+   "casa": "William Hill",
+   "prob_motor": 0.755,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.724,
+    "aviso": "el último partido (Barcelona de visita) no se dio: Malaga 3"
+   }
+  },
+  {
+   "id": 1552859,
+   "inicio": "sáb 02-01 15:00",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Monaco - Nice",
+   "seleccion": "Más de 7.5 corners",
+   "cuota": 1.3,
+   "mejor_cuota": 1.34,
+   "casa": "Betano",
+   "prob_motor": 0.745,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.715,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1552861,
+   "inicio": "sáb 02-01 15:00",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Toulouse - Angers",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.32,
+   "mejor_cuota": 1.33,
+   "casa": "1xBet",
+   "prob_motor": 0.687,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.705,
+    "aviso": "Toulouse en casa: solo 4 de 8"
+   }
+  },
+  {
+   "id": 1552858,
+   "inicio": "sáb 02-01 15:00",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Lorient - Auxerre",
+   "seleccion": "Más de 1.5 goles",
+   "cuota": 1.33,
+   "mejor_cuota": 1.36,
+   "casa": "Betano",
+   "prob_motor": 0.771,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.739,
+    "aviso": "fuera del XI de Auxerre: D. Namaso (20% de los goles)"
+   }
+  },
+  {
+   "id": 1552862,
+   "inicio": "sáb 02-01 15:00",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Estac Troyes - Rennes",
+   "seleccion": "Rennes o empate",
+   "cuota": 1.3,
+   "mejor_cuota": 1.33,
+   "casa": "Pinnacle",
+   "prob_motor": 0.77,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.759,
+    "aviso": "el último partido (Rennes de visita) no se dio: Toulouse 3-2"
+   }
+  },
+  {
+   "id": 1575598,
+   "inicio": "sáb 02-01 15:30",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Sporting CP - Santa Clara",
+   "seleccion": "Menos de 3.5 goles",
+   "cuota": 1.5,
+   "mejor_cuota": 1.55,
+   "casa": "Betano",
+   "prob_motor": 0.726,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.665,
+    "aviso": "contra rivales parecidos no se dio (6 de 12)"
+   }
+  },
+  {
+   "id": 1550252,
+   "inicio": "dom 03-01 06:30",
+   "competicion": "Serie A (Italy)",
+   "partido": "Inter - Sassuolo",
+   "seleccion": "Más de 2.5 goles",
+   "cuota": 1.31,
+   "mejor_cuota": 1.34,
+   "casa": "Betano",
+   "prob_motor": 0.758,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.742,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1556758,
+   "inicio": "dom 03-01 07:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Rangers - Celtic",
+   "seleccion": "Celtic: más de 0.5 goles",
+   "cuota": 1.33,
+   "mejor_cuota": 1.36,
+   "casa": "Bet365",
+   "prob_motor": 0.777,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.73,
+    "aviso": "lo que permite Rangers en casa: solo 4 de 8"
+   }
+  },
+  {
+   "id": 1570512,
+   "inicio": "dom 03-01 08:00",
+   "competicion": "La Liga (Spain)",
+   "partido": "Villarreal - Sevilla",
+   "seleccion": "Sevilla no pierde por 2 o más (hándicap +1.5)",
+   "cuota": 1.31,
+   "mejor_cuota": 1.37,
+   "casa": "Betano",
+   "prob_motor": 0.729,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.712,
+    "aviso": "el último partido (Villarreal en casa) no se dio: Rayo Vallecano 2-0"
+   }
+  },
+  {
+   "id": 1557551,
+   "inicio": "dom 03-01 09:00",
+   "competicion": "Premier League (England)",
+   "partido": "Chelsea - Newcastle",
+   "seleccion": "Newcastle: menos de 1.5 goles",
+   "cuota": 1.45,
+   "mejor_cuota": 1.5,
+   "casa": "Marathonbet",
+   "prob_motor": 0.73,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.669,
+    "aviso": "en su condición no se viene dando (4 de 8 y 4 de 8)"
+   }
+  },
+  {
+   "id": 1550256,
+   "inicio": "dom 03-01 09:00",
+   "competicion": "Serie A (Italy)",
+   "partido": "Udinese - Atalanta",
+   "seleccion": "Udinese: más de 0.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.32,
+   "casa": "Betano",
+   "prob_motor": 0.786,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.748,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1550250,
+   "inicio": "dom 03-01 09:00",
+   "competicion": "Serie A (Italy)",
+   "partido": "Como - Lecce",
+   "seleccion": "Menos de 11.5 corners",
+   "cuota": 1.37,
+   "mejor_cuota": 1.39,
+   "casa": "1xBet",
+   "prob_motor": 0.687,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.68,
+    "aviso": "el último partido (Lecce de visita) no se dio: Napoli 15"
+   }
+  },
+  {
+   "id": 1552856,
+   "inicio": "dom 03-01 09:00",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Le Mans - Lyon",
+   "seleccion": "Le Mans: más de 0.5 goles",
+   "cuota": 1.4,
+   "mejor_cuota": 1.45,
+   "casa": "Betano",
+   "prob_motor": 0.74,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.703,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1556759,
+   "inicio": "dom 03-01 09:30",
+   "competicion": "Premiership (Scotland)",
+   "partido": "ST Mirren - Aberdeen",
+   "seleccion": "Menos de 12.5 corners",
+   "cuota": 1.38,
+   "mejor_cuota": 1.4,
+   "casa": "1xBet",
+   "prob_motor": 0.742,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.687,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1570510,
+   "inicio": "dom 03-01 10:15",
+   "competicion": "La Liga (Spain)",
+   "partido": "Real Madrid - Getafe",
+   "seleccion": "Getafe no pierde por 4 o más (hándicap +3.5)",
+   "cuota": 1.37,
+   "mejor_cuota": 1.38,
+   "casa": "Bet365",
+   "prob_motor": 0.785,
+   "confirmada": false,
+   "auditor": null
+  },
+  {
+   "id": 1575587,
+   "inicio": "dom 03-01 10:30",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Moreirense - Academico Viseu",
+   "seleccion": "Más de 1.5 goles",
+   "cuota": 1.33,
+   "mejor_cuota": 1.36,
+   "casa": "Betano",
+   "prob_motor": 0.769,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.728,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1552857,
+   "inicio": "dom 03-01 11:15",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Lille - Strasbourg",
+   "seleccion": "Más de 0.5 goles en el 1er tiempo",
+   "cuota": 1.38,
+   "mejor_cuota": 1.44,
+   "casa": "Betano",
+   "prob_motor": 0.728,
+   "confirmada": true,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.704,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1552860,
+   "inicio": "dom 03-01 11:15",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Paris FC - Le Havre",
+   "seleccion": "Gana Paris FC",
+   "cuota": 1.33,
+   "mejor_cuota": 1.37,
+   "casa": "1xBet",
+   "prob_motor": 0.777,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.72,
+    "aviso": "en el peor guion (si marca primero Le Havre) baja a 38%; ojo si la combinas con ese resultado"
+   }
+  },
+  {
+   "id": 1557554,
+   "inicio": "dom 03-01 11:30",
+   "competicion": "Premier League (England)",
+   "partido": "Manchester City - Tottenham",
+   "seleccion": "Menos de 12.5 corners",
+   "cuota": 1.35,
+   "mejor_cuota": 1.36,
+   "casa": "1xBet",
+   "prob_motor": 0.799,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.716,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1550254,
+   "inicio": "dom 03-01 12:00",
+   "competicion": "Serie A (Italy)",
+   "partido": "Parma - Napoli",
+   "seleccion": "Napoli: menos de 2.5 goles",
+   "cuota": 1.53,
+   "mejor_cuota": 1.59,
+   "casa": "Marathonbet",
+   "prob_motor": 0.704,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.643,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1570507,
+   "inicio": "dom 03-01 12:30",
+   "competicion": "La Liga (Spain)",
+   "partido": "Malaga - Elche",
+   "seleccion": "Más de 0.5 goles en el 1er tiempo",
+   "cuota": 1.32,
+   "mejor_cuota": 1.38,
+   "casa": "Betano",
+   "prob_motor": 0.728,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.71,
+    "aviso": "Elche de visita: solo 4 de 8"
+   }
+  },
+  {
+   "id": 1570508,
+   "inicio": "dom 03-01 12:30",
+   "competicion": "La Liga (Spain)",
+   "partido": "Racing Santander - Athletic Club",
+   "seleccion": "Racing Santander: más de 0.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.33,
+   "casa": "Betano",
+   "prob_motor": 0.786,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.736,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1550248,
+   "inicio": "dom 03-01 14:45",
+   "competicion": "Serie A (Italy)",
+   "partido": "Bologna - Juventus",
+   "seleccion": "Más de 1.5 goles",
+   "cuota": 1.37,
+   "mejor_cuota": 1.4,
+   "casa": "Betano",
+   "prob_motor": 0.769,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.724,
+    "aviso": "el último partido (Bologna en casa) no se dio: AS Roma 1"
+   }
+  },
+  {
+   "id": 1552863,
+   "inicio": "dom 03-01 14:45",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Lens - Paris Saint Germain",
+   "seleccion": "Lens: más de 0.5 goles",
+   "cuota": 1.3,
+   "mejor_cuota": 1.35,
+   "casa": "Pinnacle",
+   "prob_motor": 0.786,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.746,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1570504,
+   "inicio": "dom 03-01 15:00",
+   "competicion": "La Liga (Spain)",
+   "partido": "Celta Vigo - Deportivo La Coruna",
+   "seleccion": "Deportivo La Coruna no pierde por 2 o más (hándicap +1.5)",
+   "cuota": 1.3,
+   "mejor_cuota": 1.32,
+   "casa": "Pinnacle",
+   "prob_motor": 0.729,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "SÍ",
+    "prob": 0.729,
+    "aviso": ""
+   }
+  },
+  {
+   "id": 1575589,
+   "inicio": "dom 03-01 15:30",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Vitória SC - Rio Ave",
+   "seleccion": "Más de 0.5 goles en el 1er tiempo",
+   "cuota": 1.31,
+   "mejor_cuota": 1.39,
+   "casa": "Betano",
+   "prob_motor": 0.728,
+   "confirmada": false,
+   "auditor": {
+    "veredicto": "DUDOSA",
+    "prob": 0.703,
+    "aviso": "contra rivales parecidos no se dio (3 de 12)"
+   }
+  }
+ ]
+}

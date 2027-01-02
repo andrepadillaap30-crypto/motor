@@ -1,0 +1,990 @@
+{
+ "regla": "cada dia, 3 selecciones de Betano de partidos distintos, cada una a 1.15 o menos, con cuota multiplicada >= 1.30; se elige la combinacion de mayor probabilidad (promedio del % del motor y del % de las casas).",
+ "escalera": {
+  "seguidos": 5,
+  "mejor_racha": 5,
+  "salieron": 13,
+  "fallaron": 2,
+  "actualizado": 1798919981
+ },
+ "pasos_en_juego": [
+  {
+   "dia": "2027-01-02",
+   "calculado": 1798908240,
+   "estado": "pendiente",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.304,
+   "prob": 0.764,
+   "patas": [
+    {
+     "fid": 1550247,
+     "ts": 1798909200,
+     "partido": "AS Roma - Frosinone",
+     "competicion": "Serie A (Italy)",
+     "inicio": "sáb 02-01 12:00",
+     "bet": 5,
+     "v": "Over 1.5",
+     "sel": "Partido: más de 1.5 goles",
+     "o": 1.07,
+     "pmot": 0.9412,
+     "pcas": 0.8995,
+     "p": 0.9349
+    },
+    {
+     "fid": 1550253,
+     "ts": 1798919100,
+     "partido": "Monza - AC Milan",
+     "competicion": "Serie A (Italy)",
+     "inicio": "sáb 02-01 14:45",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.06,
+     "pmot": 0.9432,
+     "pcas": 0.9131,
+     "p": 0.9438
+    },
+    {
+     "fid": 1552861,
+     "ts": 1798920000,
+     "partido": "Toulouse - Angers",
+     "competicion": "Ligue 1 (France)",
+     "inicio": "sáb 02-01 15:00",
+     "bet": 12,
+     "v": "Home/Draw",
+     "sel": "Toulouse o empate",
+     "o": 1.15,
+     "pmot": 0.8719,
+     "pcas": 0.8434,
+     "p": 0.8654
+    }
+   ]
+  },
+  {
+   "dia": "2027-01-03",
+   "calculado": 1798919981,
+   "estado": "pendiente",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.305,
+   "prob": 0.769,
+   "patas": [
+    {
+     "fid": 1550252,
+     "ts": 1798975800,
+     "partido": "Inter - Sassuolo",
+     "competicion": "Serie A (Italy)",
+     "inicio": "dom 03-01 06:30",
+     "bet": 12,
+     "v": "Home/Draw",
+     "sel": "Inter o empate",
+     "o": 1.07,
+     "pmot": 0.9362,
+     "pcas": 0.9077,
+     "p": 0.9372
+    },
+    {
+     "fid": 1552857,
+     "ts": 1798992900,
+     "partido": "Lille - Strasbourg",
+     "competicion": "Ligue 1 (France)",
+     "inicio": "dom 03-01 11:15",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.07,
+     "pmot": 0.9351,
+     "pcas": 0.9052,
+     "p": 0.9352
+    },
+    {
+     "fid": 1552863,
+     "ts": 1799005500,
+     "partido": "Lens - Paris Saint Germain",
+     "competicion": "Ligue 1 (France)",
+     "inicio": "dom 03-01 14:45",
+     "bet": 5,
+     "v": "Over 1.5",
+     "sel": "Partido: más de 1.5 goles",
+     "o": 1.14,
+     "pmot": 0.9023,
+     "pcas": 0.8387,
+     "p": 0.8776
+    }
+   ]
+  }
+ ],
+ "ultimos": [
+  {
+   "dia": "2026-12-11",
+   "calculado": 1797007402,
+   "estado": "salió",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.306,
+   "prob": 0.771,
+   "patas": [
+    {
+     "fid": 1584494,
+     "ts": 1797008400,
+     "partido": "Çorum FK - Amed",
+     "competicion": "Süper Lig (Turkey)",
+     "inicio": "vie 11-12 12:00",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.06,
+     "pmot": 0.9344,
+     "pcas": 0.9136,
+     "p": 0.9397
+    },
+    {
+     "fid": 1570486,
+     "ts": 1797019200,
+     "partido": "Elche - Sevilla",
+     "competicion": "La Liga (Spain)",
+     "inicio": "vie 11-12 15:00",
+     "bet": 5,
+     "v": "Under 4.5",
+     "sel": "Partido: menos de 4.5 goles",
+     "o": 1.13,
+     "pmot": 0.9104,
+     "pcas": 0.8498,
+     "p": 0.8889
+    },
+    {
+     "fid": 1563324,
+     "ts": 1797019200,
+     "partido": "Bolton - Wrexham",
+     "competicion": "Championship (England)",
+     "inicio": "vie 11-12 15:00",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.09,
+     "pmot": 0.9338,
+     "pcas": 0.8855,
+     "p": 0.9231
+    }
+   ],
+   "res": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "dia": "2026-12-12",
+   "calculado": 1797087533,
+   "estado": "salió",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.304,
+   "prob": 0.786,
+   "patas": [
+    {
+     "fid": 1563333,
+     "ts": 1797087600,
+     "partido": "West Ham - Bristol City",
+     "competicion": "Championship (England)",
+     "inicio": "sáb 12-12 10:00",
+     "bet": 12,
+     "v": "Home/Draw",
+     "sel": "West Ham o empate",
+     "o": 1.15,
+     "pmot": 0.8989,
+     "pcas": 0.8554,
+     "p": 0.8869
+    },
+    {
+     "fid": 1570489,
+     "ts": 1797096600,
+     "partido": "Malaga - Barcelona",
+     "competicion": "La Liga (Spain)",
+     "inicio": "sáb 12-12 12:30",
+     "bet": 16,
+     "v": "Under 2.5",
+     "sel": "Malaga: menos de 2.5 goles",
+     "o": 1.06,
+     "pmot": 0.9519,
+     "pcas": 0.9069,
+     "p": 0.9445
+    },
+    {
+     "fid": 1552849,
+     "ts": 1797104700,
+     "partido": "Le Havre - Le Mans",
+     "competicion": "Ligue 1 (France)",
+     "inicio": "sáb 12-12 14:45",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.07,
+     "pmot": 0.9465,
+     "pcas": 0.9006,
+     "p": 0.9382
+    }
+   ],
+   "res": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "dia": "2026-12-13",
+   "calculado": 1797165930,
+   "estado": "salió",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.306,
+   "prob": 0.796,
+   "patas": [
+    {
+     "fid": 1570483,
+     "ts": 1797166800,
+     "partido": "Atletico Madrid - Valencia",
+     "competicion": "La Liga (Spain)",
+     "inicio": "dom 13-12 08:00",
+     "bet": 12,
+     "v": "Home/Draw",
+     "sel": "Atletico Madrid o empate",
+     "o": 1.11,
+     "pmot": 0.911,
+     "pcas": 0.8755,
+     "p": 0.9059
+    },
+    {
+     "fid": 1639815,
+     "ts": 1797188400,
+     "partido": "Independiente del Valle - Barcelona SC",
+     "competicion": "Liga Pro (Ecuador)",
+     "inicio": "dom 13-12 14:00",
+     "bet": 12,
+     "v": "Home/Draw",
+     "sel": "Independiente del Valle o empate",
+     "o": 1.11,
+     "pmot": 0.947,
+     "pcas": 0.8709,
+     "p": 0.9213
+    },
+    {
+     "fid": 1650874,
+     "ts": 1797193800,
+     "partido": "USA - Jamaica",
+     "competicion": "Friendlies",
+     "inicio": "dom 13-12 15:30",
+     "bet": 12,
+     "v": "Home/Draw",
+     "sel": "USA o empate",
+     "o": 1.06,
+     "pmot": 0.9601,
+     "pcas": 0.9148,
+     "p": 0.9532
+    }
+   ],
+   "res": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "dia": "2026-12-14",
+   "calculado": 1797277204,
+   "estado": "falló",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.317,
+   "prob": 0.771,
+   "patas": [
+    {
+     "fid": 1550231,
+     "ts": 1797277500,
+     "partido": "Juventus - Monza",
+     "competicion": "Serie A (Italy)",
+     "inicio": "lun 14-12 14:45",
+     "bet": 12,
+     "v": "Home/Draw",
+     "sel": "Juventus o empate",
+     "o": 1.13,
+     "pmot": 0.8994,
+     "pcas": 0.8795,
+     "p": 0.9025
+    },
+    {
+     "fid": 1570487,
+     "ts": 1797278400,
+     "partido": "Espanyol - Celta Vigo",
+     "competicion": "La Liga (Spain)",
+     "inicio": "lun 14-12 15:00",
+     "bet": 5,
+     "v": "Under 4.5",
+     "sel": "Partido: menos de 4.5 goles",
+     "o": 1.11,
+     "pmot": 0.9179,
+     "pcas": 0.8701,
+     "p": 0.9062
+    },
+    {
+     "fid": 1656691,
+     "ts": 1797289200,
+     "partido": "U. Catolica - Everton de Vina",
+     "competicion": "Primera División (Chile)",
+     "inicio": "lun 14-12 18:00",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.05,
+     "pmot": 0.9369,
+     "pcas": 0.9176,
+     "p": 0.9429
+    }
+   ],
+   "res": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "dia": "2026-12-17",
+   "calculado": 1797536929,
+   "estado": "salió",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.305,
+   "prob": 0.778,
+   "patas": [
+    {
+     "fid": 1636463,
+     "ts": 1797537600,
+     "partido": "Panathinaikos - Brighton",
+     "competicion": "UEFA Europa Conference League",
+     "inicio": "jue 17-12 15:00",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.06,
+     "pmot": 0.9617,
+     "pcas": 0.9184,
+     "p": 0.9553
+    },
+    {
+     "fid": 1636455,
+     "ts": 1797537600,
+     "partido": "Monaco - Lincoln Red Imps FC",
+     "competicion": "UEFA Europa Conference League",
+     "inicio": "jue 17-12 15:00",
+     "bet": 16,
+     "v": "Over 1.5",
+     "sel": "Monaco: más de 1.5 goles",
+     "o": 1.08,
+     "pmot": 0.9298,
+     "pcas": 0.881,
+     "p": 0.9185
+    },
+    {
+     "fid": 1636458,
+     "ts": 1797537600,
+     "partido": "FC Nordsjaelland - KuPS",
+     "competicion": "UEFA Europa Conference League",
+     "inicio": "jue 17-12 15:00",
+     "bet": 17,
+     "v": "Under 1.5",
+     "sel": "KuPS: menos de 1.5 goles",
+     "o": 1.14,
+     "pmot": 0.8958,
+     "pcas": 0.8579,
+     "p": 0.887
+    }
+   ],
+   "res": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "dia": "2026-12-18",
+   "calculado": 1797613158,
+   "estado": "salió",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.304,
+   "prob": 0.776,
+   "patas": [
+    {
+     "fid": 1584502,
+     "ts": 1797613200,
+     "partido": "Amed - Göztepe",
+     "competicion": "Süper Lig (Turkey)",
+     "inicio": "vie 18-12 12:00",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.05,
+     "pmot": 0.962,
+     "pcas": 0.9129,
+     "p": 0.9531
+    },
+    {
+     "fid": 1576275,
+     "ts": 1797615000,
+     "partido": "FC Nurnberg - VfL Osnabruck",
+     "competicion": "2. Bundesliga (Germany)",
+     "inicio": "vie 18-12 12:30",
+     "bet": 16,
+     "v": "Over 0.5",
+     "sel": "FC Nurnberg: más de 0.5 goles",
+     "o": 1.15,
+     "pmot": 0.8932,
+     "pcas": 0.8345,
+     "p": 0.8713
+    },
+    {
+     "fid": 1575257,
+     "ts": 1797622200,
+     "partido": "Bayern München - Werder Bremen",
+     "competicion": "Bundesliga (Germany)",
+     "inicio": "vie 18-12 14:30",
+     "bet": 5,
+     "v": "Over 1.5",
+     "sel": "Partido: más de 1.5 goles",
+     "o": 1.08,
+     "pmot": 0.9482,
+     "pcas": 0.8927,
+     "p": 0.9345
+    }
+   ],
+   "res": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "dia": "2026-12-19",
+   "calculado": 1797683274,
+   "estado": "salió",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.306,
+   "prob": 0.773,
+   "patas": [
+    {
+     "fid": 1584503,
+     "ts": 1797685200,
+     "partido": "Başakşehir - Erzurumspor FK",
+     "competicion": "Süper Lig (Turkey)",
+     "inicio": "sáb 19-12 08:00",
+     "bet": 16,
+     "v": "Over 0.5",
+     "sel": "Başakşehir: más de 0.5 goles",
+     "o": 1.13,
+     "pmot": 0.9091,
+     "pcas": 0.8585,
+     "p": 0.8941
+    },
+    {
+     "fid": 1575261,
+     "ts": 1797690600,
+     "partido": "FC Augsburg - SC Paderborn 07",
+     "competicion": "Bundesliga (Germany)",
+     "inicio": "sáb 19-12 09:30",
+     "bet": 16,
+     "v": "Over 0.5",
+     "sel": "FC Augsburg: más de 0.5 goles",
+     "o": 1.09,
+     "pmot": 0.9256,
+     "pcas": 0.878,
+     "p": 0.9147
+    },
+    {
+     "fid": 1557524,
+     "ts": 1797692400,
+     "partido": "Manchester City - Hull City",
+     "competicion": "Premier League (England)",
+     "inicio": "sáb 19-12 10:00",
+     "bet": 12,
+     "v": "Home/Draw",
+     "sel": "Manchester City o empate",
+     "o": 1.06,
+     "pmot": 0.9425,
+     "pcas": 0.9181,
+     "p": 0.9457
+    }
+   ],
+   "res": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "dia": "2026-12-20",
+   "calculado": 1797775059,
+   "estado": "salió",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.307,
+   "prob": 0.789,
+   "patas": [
+    {
+     "fid": 1557520,
+     "ts": 1797775200,
+     "partido": "Brighton - Ipswich",
+     "competicion": "Premier League (England)",
+     "inicio": "dom 20-12 09:00",
+     "bet": 12,
+     "v": "Home/Draw",
+     "sel": "Brighton o empate",
+     "o": 1.09,
+     "pmot": 0.9247,
+     "pcas": 0.8982,
+     "p": 0.9259
+    },
+    {
+     "fid": 1570497,
+     "ts": 1797796800,
+     "partido": "Deportivo La Coruna - Real Madrid",
+     "competicion": "La Liga (Spain)",
+     "inicio": "dom 20-12 15:00",
+     "bet": 12,
+     "v": "Draw/Away",
+     "sel": "Empate o Real Madrid",
+     "o": 1.09,
+     "pmot": 0.9068,
+     "pcas": 0.9108,
+     "p": 0.9243
+    },
+    {
+     "fid": 1575579,
+     "ts": 1797798600,
+     "partido": "Santa Clara - Vitória SC",
+     "competicion": "Primeira Liga (Portugal)",
+     "inicio": "dom 20-12 15:30",
+     "bet": 5,
+     "v": "Under 4.5",
+     "sel": "Partido: menos de 4.5 goles",
+     "o": 1.1,
+     "pmot": 0.9384,
+     "pcas": 0.8803,
+     "p": 0.9224
+    }
+   ],
+   "res": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "dia": "2026-12-21",
+   "calculado": 1797855555,
+   "estado": "salió",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.304,
+   "prob": 0.731,
+   "patas": [
+    {
+     "fid": 1584510,
+     "ts": 1797872400,
+     "partido": "Trabzonspor - Kocaelispor",
+     "competicion": "Süper Lig (Turkey)",
+     "inicio": "lun 21-12 12:00",
+     "bet": 6,
+     "v": "Under 2.5",
+     "sel": "1er tiempo: menos de 2.5 goles",
+     "o": 1.15,
+     "pmot": 0.8928,
+     "pcas": 0.8216,
+     "p": 0.8657
+    },
+    {
+     "fid": 1575578,
+     "ts": 1797878700,
+     "partido": "Rio Ave - Benfica",
+     "competicion": "Primeira Liga (Portugal)",
+     "inicio": "lun 21-12 13:45",
+     "bet": 12,
+     "v": "Home/Away",
+     "sel": "No hay empate",
+     "o": 1.08,
+     "pmot": 0.8522,
+     "pcas": 0.8977,
+     "p": 0.8894
+    },
+    {
+     "fid": 1570494,
+     "ts": 1797883200,
+     "partido": "Athletic Club - Real Betis",
+     "competicion": "La Liga (Spain)",
+     "inicio": "lun 21-12 15:00",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.05,
+     "pmot": 0.9504,
+     "pcas": 0.9203,
+     "p": 0.9497
+    }
+   ],
+   "res": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "dia": "2026-12-26",
+   "calculado": 1798297061,
+   "estado": "falló",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.307,
+   "prob": 0.778,
+   "patas": [
+    {
+     "fid": 1563352,
+     "ts": 1798297200,
+     "partido": "Portsmouth - Watford",
+     "competicion": "Championship (England)",
+     "inicio": "sáb 26-12 10:00",
+     "bet": 5,
+     "v": "Under 4.5",
+     "sel": "Partido: menos de 4.5 goles",
+     "o": 1.11,
+     "pmot": 0.927,
+     "pcas": 0.8698,
+     "p": 0.9105
+    },
+    {
+     "fid": 1563351,
+     "ts": 1798297200,
+     "partido": "Lincoln - West Brom",
+     "competicion": "Championship (England)",
+     "inicio": "sáb 26-12 10:00",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.09,
+     "pmot": 0.9348,
+     "pcas": 0.8828,
+     "p": 0.9221
+    },
+    {
+     "fid": 1563353,
+     "ts": 1798297200,
+     "partido": "Preston - Derby",
+     "competicion": "Championship (England)",
+     "inicio": "sáb 26-12 10:00",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.08,
+     "pmot": 0.9332,
+     "pcas": 0.8914,
+     "p": 0.9262
+    }
+   ],
+   "res": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "dia": "2026-12-27",
+   "calculado": 1798379860,
+   "estado": "salió",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.317,
+   "prob": 0.768,
+   "patas": [
+    {
+     "fid": 1557528,
+     "ts": 1798380000,
+     "partido": "Coventry - Chelsea",
+     "competicion": "Premier League (England)",
+     "inicio": "dom 27-12 09:00",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.05,
+     "pmot": 0.952,
+     "pcas": 0.9288,
+     "p": 0.9505
+    },
+    {
+     "fid": 1575588,
+     "ts": 1798385400,
+     "partido": "Santa Clara - Estrela",
+     "competicion": "Primeira Liga (Portugal)",
+     "inicio": "dom 27-12 10:30",
+     "bet": 5,
+     "v": "Under 4.5",
+     "sel": "Partido: menos de 4.5 goles",
+     "o": 1.1,
+     "pmot": 0.9225,
+     "pcas": 0.8732,
+     "p": 0.9104
+    },
+    {
+     "fid": 1557529,
+     "ts": 1798398000,
+     "partido": "Crystal Palace - Arsenal",
+     "competicion": "Premier League (England)",
+     "inicio": "dom 27-12 14:00",
+     "bet": 12,
+     "v": "Draw/Away",
+     "sel": "Empate o Arsenal",
+     "o": 1.14,
+     "pmot": 0.8778,
+     "pcas": 0.8718,
+     "p": 0.8872
+    }
+   ],
+   "res": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "dia": "2026-12-28",
+   "calculado": 1798474212,
+   "estado": "salió",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.306,
+   "prob": 0.734,
+   "patas": [
+    {
+     "fid": 1575586,
+     "ts": 1798480800,
+     "partido": "Maritimo - SC Braga",
+     "competicion": "Primeira Liga (Portugal)",
+     "inicio": "lun 28-12 13:00",
+     "bet": 16,
+     "v": "Under 2.5",
+     "sel": "Maritimo: menos de 2.5 goles",
+     "o": 1.06,
+     "pmot": 0.9319,
+     "pcas": 0.8954,
+     "p": 0.9279
+    },
+    {
+     "fid": 1575585,
+     "ts": 1798483500,
+     "partido": "GIL Vicente - Arouca",
+     "competicion": "Primeira Liga (Portugal)",
+     "inicio": "lun 28-12 13:45",
+     "bet": 5,
+     "v": "Under 4.5",
+     "sel": "Partido: menos de 4.5 goles",
+     "o": 1.11,
+     "pmot": 0.8982,
+     "pcas": 0.8731,
+     "p": 0.8982
+    },
+    {
+     "fid": 1575584,
+     "ts": 1798490700,
+     "partido": "FC Porto - Nacional",
+     "competicion": "Primeira Liga (Portugal)",
+     "inicio": "lun 28-12 15:45",
+     "bet": 5,
+     "v": "Over 1.5",
+     "sel": "Partido: más de 1.5 goles",
+     "o": 1.11,
+     "pmot": 0.862,
+     "pcas": 0.8734,
+     "p": 0.8802
+    }
+   ],
+   "res": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "dia": "2026-12-29",
+   "calculado": 1798557921,
+   "estado": "salió",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.307,
+   "prob": 0.768,
+   "patas": [
+    {
+     "fid": 1575582,
+     "ts": 1798569900,
+     "partido": "Casa Pia - Famalicao",
+     "competicion": "Primeira Liga (Portugal)",
+     "inicio": "mar 29-12 13:45",
+     "bet": 5,
+     "v": "Under 4.5",
+     "sel": "Partido: menos de 4.5 goles",
+     "o": 1.09,
+     "pmot": 0.9156,
+     "pcas": 0.8837,
+     "p": 0.913
+    },
+    {
+     "fid": 1563362,
+     "ts": 1798573500,
+     "partido": "Derby - Sheffield Utd",
+     "competicion": "Championship (England)",
+     "inicio": "mar 29-12 14:45",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.08,
+     "pmot": 0.9317,
+     "pcas": 0.8976,
+     "p": 0.9291
+    },
+    {
+     "fid": 1563360,
+     "ts": 1798573500,
+     "partido": "Bristol City - Stoke City",
+     "competicion": "Championship (England)",
+     "inicio": "mar 29-12 14:45",
+     "bet": 6,
+     "v": "Under 2.5",
+     "sel": "1er tiempo: menos de 2.5 goles",
+     "o": 1.11,
+     "pmot": 0.9117,
+     "pcas": 0.8729,
+     "p": 0.9048
+    }
+   ],
+   "res": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "dia": "2026-12-30",
+   "calculado": 1798658863,
+   "estado": "salió",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.304,
+   "prob": 0.767,
+   "patas": [
+    {
+     "fid": 1557539,
+     "ts": 1798659000,
+     "partido": "Crystal Palace - Bournemouth",
+     "competicion": "Premier League (England)",
+     "inicio": "mié 30-12 14:30",
+     "bet": 80,
+     "v": "Under 6.5",
+     "sel": "Partido: menos de 6.5 tarjetas",
+     "o": 1.15,
+     "pmot": 0.9113,
+     "pcas": 0.813,
+     "p": 0.871
+    },
+    {
+     "fid": 1557544,
+     "ts": 1798659000,
+     "partido": "Manchester United - Sunderland",
+     "competicion": "Premier League (England)",
+     "inicio": "mié 30-12 14:30",
+     "bet": 17,
+     "v": "Under 2.5",
+     "sel": "Sunderland: menos de 2.5 goles",
+     "o": 1.07,
+     "pmot": 0.9475,
+     "pcas": 0.8943,
+     "p": 0.9351
+    },
+    {
+     "fid": 1575583,
+     "ts": 1798661700,
+     "partido": "Estoril - Alverca",
+     "competicion": "Primeira Liga (Portugal)",
+     "inicio": "mié 30-12 15:15",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.06,
+     "pmot": 0.9431,
+     "pcas": 0.9087,
+     "p": 0.9412
+    }
+   ],
+   "res": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "dia": "2027-01-01",
+   "calculado": 1798708920,
+   "estado": "salió",
+   "metodo": "betano_v2",
+   "casa": "Betano",
+   "cuota": 1.304,
+   "prob": 0.753,
+   "patas": [
+    {
+     "fid": 1563372,
+     "ts": 1798815600,
+     "partido": "Bristol City - West Ham",
+     "competicion": "Championship (England)",
+     "inicio": "vie 01-01 10:00",
+     "bet": 17,
+     "v": "Over 0.5",
+     "sel": "West Ham: más de 0.5 goles",
+     "o": 1.15,
+     "pmot": 0.8817,
+     "pcas": 0.8367,
+     "p": 0.8665
+    },
+    {
+     "fid": 1563371,
+     "ts": 1798815600,
+     "partido": "Birmingham - Portsmouth",
+     "competicion": "Championship (England)",
+     "inicio": "vie 01-01 10:00",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.07,
+     "pmot": 0.9235,
+     "pcas": 0.9004,
+     "p": 0.9266
+    },
+    {
+     "fid": 1563382,
+     "ts": 1798815600,
+     "partido": "Wrexham - Bolton",
+     "competicion": "Championship (England)",
+     "inicio": "vie 01-01 10:00",
+     "bet": 5,
+     "v": "Over 0.5",
+     "sel": "Partido: más de 0.5 goles",
+     "o": 1.06,
+     "pmot": 0.9416,
+     "pcas": 0.9052,
+     "p": 0.9384
+    }
+   ],
+   "res": [
+    true,
+    true,
+    true
+   ]
+  }
+ ]
+}

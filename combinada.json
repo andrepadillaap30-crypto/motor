@@ -1,0 +1,1042 @@
+{
+ "actualizado": "02-01-2027 14:59",
+ "regla": "las 3 patas SI de mayor % por partido (mercados de Betano); 'siguientes' = las que siguen en la lista, en orden",
+ "juntas_segun_patas": {
+  "3": {
+   "salen": 0.724,
+   "cuota_justa": 1.38
+  },
+  "4": {
+   "salen": 0.644,
+   "cuota_justa": 1.55
+  },
+  "5": {
+   "salen": 0.557,
+   "cuota_justa": 1.79
+  },
+  "6": {
+   "salen": 0.475,
+   "cuota_justa": 2.11
+  },
+  "7": {
+   "salen": 0.417,
+   "cuota_justa": 2.4
+  }
+ },
+ "partidos": [
+  {
+   "id": 1570505,
+   "inicio": "sáb 02-01 15:00",
+   "competicion": "La Liga (Spain)",
+   "partido": "Espanyol - Barcelona",
+   "xi": "oficial",
+   "patas": [
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.902
+    },
+    {
+     "seleccion": "Espanyol: más de 0.5 fueras de juego",
+     "prob": 0.899
+    },
+    {
+     "seleccion": "no hay empate",
+     "prob": 0.869
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Espanyol: más de 2.5 atajadas del portero",
+     "prob": 0.847
+    },
+    {
+     "seleccion": "Barcelona: más de 0.5 tarjetas",
+     "prob": 0.833
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 1er tiempo",
+     "prob": 0.828
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.826
+    }
+   ]
+  },
+  {
+   "id": 1552859,
+   "inicio": "sáb 02-01 15:00",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Monaco - Nice",
+   "xi": "oficial",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Monaco",
+     "prob": 0.89
+    },
+    {
+     "seleccion": "hándicap +2.5 Nice",
+     "prob": 0.88
+    },
+    {
+     "seleccion": "Nice: menos de 3.5 fueras de juego",
+     "prob": 0.866
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.848
+    },
+    {
+     "seleccion": "Nice: menos de 3.5 tarjetas",
+     "prob": 0.836
+    },
+    {
+     "seleccion": "Monaco: más de 0.5 tarjetas",
+     "prob": 0.826
+    },
+    {
+     "seleccion": "Monaco: más de 0.5 goles",
+     "prob": 0.822
+    }
+   ]
+  },
+  {
+   "id": 1552861,
+   "inicio": "sáb 02-01 15:00",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Toulouse - Angers",
+   "xi": "oficial",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Toulouse",
+     "prob": 0.946
+    },
+    {
+     "seleccion": "Angers: más de 1.5 atajadas del portero",
+     "prob": 0.885
+    },
+    {
+     "seleccion": "Toulouse: más de 0.5 goles",
+     "prob": 0.875
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Toulouse: menos de 3.5 fueras de juego",
+     "prob": 0.866
+    },
+    {
+     "seleccion": "Toulouse o empate",
+     "prob": 0.857
+    },
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.852
+    },
+    {
+     "seleccion": "Toulouse: más de 3.5 corners",
+     "prob": 0.828
+    }
+   ]
+  },
+  {
+   "id": 1552858,
+   "inicio": "sáb 02-01 15:00",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Lorient - Auxerre",
+   "xi": "oficial",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Lorient",
+     "prob": 0.937
+    },
+    {
+     "seleccion": "Auxerre: más de 1.5 atajadas del portero",
+     "prob": 0.866
+    },
+    {
+     "seleccion": "Auxerre: más de 1.5 corners",
+     "prob": 0.849
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "hándicap +2.5 Auxerre",
+     "prob": 0.843
+    },
+    {
+     "seleccion": "Lorient o empate",
+     "prob": 0.822
+    },
+    {
+     "seleccion": "Lorient: más de 0.5 goles",
+     "prob": 0.819
+    },
+    {
+     "seleccion": "Partido: menos de 5.5 tarjetas",
+     "prob": 0.814
+    }
+   ]
+  },
+  {
+   "id": 1552862,
+   "inicio": "sáb 02-01 15:00",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Estac Troyes - Rennes",
+   "xi": "oficial",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Rennes",
+     "prob": 0.889
+    },
+    {
+     "seleccion": "Rennes: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.869
+    },
+    {
+     "seleccion": "Estac Troyes: más de 1.5 atajadas del portero",
+     "prob": 0.857
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Rennes: más de 0.5 goles",
+     "prob": 0.856
+    },
+    {
+     "seleccion": "Rennes: más de 3.5 tiros a puerta",
+     "prob": 0.842
+    },
+    {
+     "seleccion": "Estac Troyes: menos de 2.5 fueras de juego",
+     "prob": 0.838
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.838
+    }
+   ]
+  },
+  {
+   "id": 1575598,
+   "inicio": "sáb 02-01 15:30",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Sporting CP - Santa Clara",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +0.5 Sporting CP",
+     "prob": 0.886
+    },
+    {
+     "seleccion": "Sporting CP o empate",
+     "prob": 0.881
+    },
+    {
+     "seleccion": "Sporting CP: más de 0.5 goles",
+     "prob": 0.87
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Sporting CP: más de 0.5 atajadas del portero",
+     "prob": 0.87
+    },
+    {
+     "seleccion": "Partido: más de 2.5 tarjetas",
+     "prob": 0.866
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.851
+    },
+    {
+     "seleccion": "Sporting CP: más de 0.5 fueras de juego",
+     "prob": 0.842
+    }
+   ]
+  },
+  {
+   "id": 1550252,
+   "inicio": "dom 03-01 06:30",
+   "competicion": "Serie A (Italy)",
+   "partido": "Inter - Sassuolo",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +0.5 Inter",
+     "prob": 0.93
+    },
+    {
+     "seleccion": "Inter o empate",
+     "prob": 0.927
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.905
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.889
+    },
+    {
+     "seleccion": "Inter: menos de 2.5 tarjetas",
+     "prob": 0.878
+    },
+    {
+     "seleccion": "no hay empate",
+     "prob": 0.877
+    },
+    {
+     "seleccion": "Inter: más de 0.5 atajadas del portero",
+     "prob": 0.871
+    }
+   ]
+  },
+  {
+   "id": 1556758,
+   "inicio": "dom 03-01 07:00",
+   "competicion": "Premiership (Scotland)",
+   "partido": "Rangers - Celtic",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Rangers",
+     "prob": 0.947
+    },
+    {
+     "seleccion": "Rangers: más de 0.5 tarjetas",
+     "prob": 0.861
+    },
+    {
+     "seleccion": "Rangers: más de 0.5 goles",
+     "prob": 0.858
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "hándicap +2.5 Celtic",
+     "prob": 0.848
+    },
+    {
+     "seleccion": "Celtic: más de 1.5 atajadas del portero",
+     "prob": 0.828
+    },
+    {
+     "seleccion": "Celtic: menos de 6.5 tiros a puerta",
+     "prob": 0.826
+    },
+    {
+     "seleccion": "Celtic: más de 2.5 corners",
+     "prob": 0.824
+    }
+   ]
+  },
+  {
+   "id": 1570512,
+   "inicio": "dom 03-01 08:00",
+   "competicion": "La Liga (Spain)",
+   "partido": "Villarreal - Sevilla",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Villarreal: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.908
+    },
+    {
+     "seleccion": "hándicap +1.5 Villarreal",
+     "prob": 0.9
+    },
+    {
+     "seleccion": "Sevilla: menos de 2.5 goles",
+     "prob": 0.872
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Sevilla: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.864
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.842
+    },
+    {
+     "seleccion": "Villarreal: más de 0.5 goles",
+     "prob": 0.831
+    },
+    {
+     "seleccion": "Villarreal: menos de 2.5 fueras de juego",
+     "prob": 0.831
+    }
+   ]
+  },
+  {
+   "id": 1557551,
+   "inicio": "dom 03-01 09:00",
+   "competicion": "Premier League (England)",
+   "partido": "Chelsea - Newcastle",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Newcastle: más de 0.5 fueras de juego",
+     "prob": 0.914
+    },
+    {
+     "seleccion": "hándicap +1.5 Chelsea",
+     "prob": 0.905
+    },
+    {
+     "seleccion": "Newcastle: menos de 2.5 goles",
+     "prob": 0.883
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Chelsea: más de 0.5 tarjetas",
+     "prob": 0.881
+    },
+    {
+     "seleccion": "Chelsea: más de 0.5 goles",
+     "prob": 0.852
+    },
+    {
+     "seleccion": "Chelsea: más de 3.5 tiros a puerta",
+     "prob": 0.846
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.833
+    }
+   ]
+  },
+  {
+   "id": 1550256,
+   "inicio": "dom 03-01 09:00",
+   "competicion": "Serie A (Italy)",
+   "partido": "Udinese - Atalanta",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Udinese",
+     "prob": 0.888
+    },
+    {
+     "seleccion": "Atalanta: más de 0.5 fueras de juego",
+     "prob": 0.857
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.849
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Atalanta: más de 0.5 goles",
+     "prob": 0.83
+    },
+    {
+     "seleccion": "Partido: menos de 5.5 fueras de juego",
+     "prob": 0.83
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.828
+    },
+    {
+     "seleccion": "Udinese: menos de 2.5 fueras de juego",
+     "prob": 0.825
+    }
+   ]
+  },
+  {
+   "id": 1550250,
+   "inicio": "dom 03-01 09:00",
+   "competicion": "Serie A (Italy)",
+   "partido": "Como - Lecce",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +0.5 Como",
+     "prob": 0.917
+    },
+    {
+     "seleccion": "Como o empate",
+     "prob": 0.915
+    },
+    {
+     "seleccion": "Como: más de 0.5 goles",
+     "prob": 0.905
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Lecce: más de 0.5 tarjetas",
+     "prob": 0.865
+    },
+    {
+     "seleccion": "no hay empate",
+     "prob": 0.845
+    },
+    {
+     "seleccion": "Partido: menos de 6.5 fueras de juego",
+     "prob": 0.826
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.818
+    }
+   ]
+  },
+  {
+   "id": 1552856,
+   "inicio": "dom 03-01 09:00",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Le Mans - Lyon",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Le Mans",
+     "prob": 0.9
+    },
+    {
+     "seleccion": "Le Mans: más de 0.5 tarjetas",
+     "prob": 0.889
+    },
+    {
+     "seleccion": "Lyon: más de 0.5 tarjetas",
+     "prob": 0.889
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "hándicap +1.5 Lyon",
+     "prob": 0.877
+    },
+    {
+     "seleccion": "Lyon: más de 2.5 corners",
+     "prob": 0.823
+    },
+    {
+     "seleccion": "Le Mans: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.816
+    },
+    {
+     "seleccion": "Partido: menos de 6.5 corners en el 1er tiempo",
+     "prob": 0.812
+    }
+   ]
+  },
+  {
+   "id": 1556759,
+   "inicio": "dom 03-01 09:30",
+   "competicion": "Premiership (Scotland)",
+   "partido": "ST Mirren - Aberdeen",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 ST Mirren",
+     "prob": 0.939
+    },
+    {
+     "seleccion": "hándicap +2.5 Aberdeen",
+     "prob": 0.911
+    },
+    {
+     "seleccion": "Aberdeen: más de 0.5 tarjetas",
+     "prob": 0.876
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.858
+    },
+    {
+     "seleccion": "Aberdeen: menos de 2.5 goles",
+     "prob": 0.851
+    },
+    {
+     "seleccion": "ST Mirren: menos de 4.5 corners en el 1er tiempo",
+     "prob": 0.832
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 2º tiempo",
+     "prob": 0.824
+    }
+   ]
+  },
+  {
+   "id": 1570510,
+   "inicio": "dom 03-01 10:15",
+   "competicion": "La Liga (Spain)",
+   "partido": "Real Madrid - Getafe",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Real Madrid o empate",
+     "prob": 0.949
+    },
+    {
+     "seleccion": "hándicap +0.5 Real Madrid",
+     "prob": 0.942
+    },
+    {
+     "seleccion": "Real Madrid: más de 0.5 fueras de juego",
+     "prob": 0.907
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Getafe: más de 0.5 tiros a puerta",
+     "prob": 0.896
+    },
+    {
+     "seleccion": "Getafe: menos de 5.5 corners",
+     "prob": 0.895
+    },
+    {
+     "seleccion": "no hay empate",
+     "prob": 0.89
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.878
+    }
+   ]
+  },
+  {
+   "id": 1575587,
+   "inicio": "dom 03-01 10:30",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Moreirense - Academico Viseu",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Moreirense: más de 0.5 atajadas del portero",
+     "prob": 0.91
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.88
+    },
+    {
+     "seleccion": "Academico Viseu: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.827
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Moreirense: menos de 6.5 tiros a puerta",
+     "prob": 0.825
+    },
+    {
+     "seleccion": "Academico Viseu: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.819
+    },
+    {
+     "seleccion": "Academico Viseu: más de 1.5 tarjetas",
+     "prob": 0.816
+    },
+    {
+     "seleccion": "Academico Viseu: más de 1.5 atajadas del portero",
+     "prob": 0.815
+    }
+   ]
+  },
+  {
+   "id": 1552857,
+   "inicio": "dom 03-01 11:15",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Lille - Strasbourg",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Lille",
+     "prob": 0.897
+    },
+    {
+     "seleccion": "Strasbourg: menos de 2.5 goles",
+     "prob": 0.887
+    },
+    {
+     "seleccion": "Lille: más de 0.5 tarjetas",
+     "prob": 0.863
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Strasbourg: menos de 3.5 tarjetas",
+     "prob": 0.829
+    },
+    {
+     "seleccion": "Strasbourg: más de 1.5 atajadas del portero",
+     "prob": 0.825
+    },
+    {
+     "seleccion": "Lille: más de 0.5 goles",
+     "prob": 0.803
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.801
+    }
+   ]
+  },
+  {
+   "id": 1552860,
+   "inicio": "dom 03-01 11:15",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Paris FC - Le Havre",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Paris FC o empate",
+     "prob": 0.903
+    },
+    {
+     "seleccion": "hándicap +0.5 Paris FC",
+     "prob": 0.903
+    },
+    {
+     "seleccion": "Paris FC: más de 0.5 goles",
+     "prob": 0.899
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Paris FC: más de 0.5 atajadas del portero",
+     "prob": 0.852
+    },
+    {
+     "seleccion": "no hay empate",
+     "prob": 0.826
+    },
+    {
+     "seleccion": "Le Havre: menos de 4.5 tiros a puerta",
+     "prob": 0.826
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.824
+    }
+   ]
+  },
+  {
+   "id": 1557554,
+   "inicio": "dom 03-01 11:30",
+   "competicion": "Premier League (England)",
+   "partido": "Manchester City - Tottenham",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Manchester City",
+     "prob": 0.928
+    },
+    {
+     "seleccion": "Manchester City: más de 0.5 atajadas del portero",
+     "prob": 0.906
+    },
+    {
+     "seleccion": "Tottenham: menos de 2.5 goles",
+     "prob": 0.892
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Tottenham: más de 1.5 atajadas del portero",
+     "prob": 0.88
+    },
+    {
+     "seleccion": "Manchester City: más de 0.5 goles",
+     "prob": 0.873
+    },
+    {
+     "seleccion": "Tottenham: más de 1.5 tiros a puerta",
+     "prob": 0.865
+    },
+    {
+     "seleccion": "Manchester City: más de 0.5 tarjetas",
+     "prob": 0.863
+    }
+   ]
+  },
+  {
+   "id": 1550254,
+   "inicio": "dom 03-01 12:00",
+   "competicion": "Serie A (Italy)",
+   "partido": "Parma - Napoli",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Napoli: más de 0.5 goles",
+     "prob": 0.869
+    },
+    {
+     "seleccion": "Napoli o empate",
+     "prob": 0.869
+    },
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.868
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Parma: más de 1.5 corners",
+     "prob": 0.866
+    },
+    {
+     "seleccion": "Parma: menos de 3.5 tarjetas",
+     "prob": 0.858
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.85
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.85
+    }
+   ]
+  },
+  {
+   "id": 1570507,
+   "inicio": "dom 03-01 12:30",
+   "competicion": "La Liga (Spain)",
+   "partido": "Malaga - Elche",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Malaga",
+     "prob": 0.917
+    },
+    {
+     "seleccion": "Malaga: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.863
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.857
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Partido: más de 2.5 tarjetas",
+     "prob": 0.844
+    },
+    {
+     "seleccion": "Elche: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.834
+    },
+    {
+     "seleccion": "Partido: menos de 4.5 goles",
+     "prob": 0.833
+    },
+    {
+     "seleccion": "Malaga: más de 2.5 corners",
+     "prob": 0.816
+    }
+   ]
+  },
+  {
+   "id": 1570508,
+   "inicio": "dom 03-01 12:30",
+   "competicion": "La Liga (Spain)",
+   "partido": "Racing Santander - Athletic Club",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Racing Santander: más de 0.5 tarjetas",
+     "prob": 0.886
+    },
+    {
+     "seleccion": "Racing Santander: más de 0.5 fueras de juego",
+     "prob": 0.84
+    },
+    {
+     "seleccion": "Racing Santander: menos de 3.5 fueras de juego",
+     "prob": 0.828
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Racing Santander: más de 2.5 tiros a puerta",
+     "prob": 0.823
+    },
+    {
+     "seleccion": "Racing Santander: más de 1.5 atajadas del portero",
+     "prob": 0.821
+    },
+    {
+     "seleccion": "Racing Santander: menos de 3.5 corners en el 1er tiempo",
+     "prob": 0.783
+    },
+    {
+     "seleccion": "Racing Santander: menos de 17.5 remates",
+     "prob": 0.742
+    }
+   ]
+  },
+  {
+   "id": 1550248,
+   "inicio": "dom 03-01 14:45",
+   "competicion": "Serie A (Italy)",
+   "partido": "Bologna - Juventus",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +2.5 Bologna",
+     "prob": 0.906
+    },
+    {
+     "seleccion": "Juventus: más de 0.5 tarjetas",
+     "prob": 0.897
+    },
+    {
+     "seleccion": "hándicap +1.5 Juventus",
+     "prob": 0.888
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Bologna: menos de 2.5 goles",
+     "prob": 0.886
+    },
+    {
+     "seleccion": "Partido: menos de 2.5 goles en el 1er tiempo",
+     "prob": 0.879
+    },
+    {
+     "seleccion": "Juventus: menos de 3.5 tarjetas",
+     "prob": 0.83
+    },
+    {
+     "seleccion": "Partido: menos de 6.5 corners en el 1er tiempo",
+     "prob": 0.825
+    }
+   ]
+  },
+  {
+   "id": 1552863,
+   "inicio": "dom 03-01 14:45",
+   "competicion": "Ligue 1 (France)",
+   "partido": "Lens - Paris Saint Germain",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Paris Saint Germain",
+     "prob": 0.903
+    },
+    {
+     "seleccion": "Paris Saint Germain: más de 0.5 goles",
+     "prob": 0.896
+    },
+    {
+     "seleccion": "Partido: más de 0.5 goles en el 2º tiempo",
+     "prob": 0.893
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Lens: más de 0.5 tarjetas",
+     "prob": 0.886
+    },
+    {
+     "seleccion": "Partido: más de 1.5 goles",
+     "prob": 0.876
+    },
+    {
+     "seleccion": "Partido: más de 1.5 tarjetas",
+     "prob": 0.874
+    },
+    {
+     "seleccion": "Lens: más de 1.5 atajadas del portero",
+     "prob": 0.871
+    }
+   ]
+  },
+  {
+   "id": 1570504,
+   "inicio": "dom 03-01 15:00",
+   "competicion": "La Liga (Spain)",
+   "partido": "Celta Vigo - Deportivo La Coruna",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "hándicap +1.5 Celta Vigo",
+     "prob": 0.916
+    },
+    {
+     "seleccion": "Celta Vigo: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.908
+    },
+    {
+     "seleccion": "Celta Vigo: más de 0.5 tarjetas",
+     "prob": 0.896
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Deportivo La Coruna: más de 1.5 tiros a puerta",
+     "prob": 0.855
+    },
+    {
+     "seleccion": "Celta Vigo: más de 0.5 atajadas del portero",
+     "prob": 0.844
+    },
+    {
+     "seleccion": "Partido: más de 1.5 fueras de juego",
+     "prob": 0.841
+    },
+    {
+     "seleccion": "Partido: más de 2.5 tarjetas",
+     "prob": 0.839
+    }
+   ]
+  },
+  {
+   "id": 1575589,
+   "inicio": "dom 03-01 15:30",
+   "competicion": "Primeira Liga (Portugal)",
+   "partido": "Vitória SC - Rio Ave",
+   "xi": "esperado",
+   "patas": [
+    {
+     "seleccion": "Vitória SC: más de 0.5 corners en el 1er tiempo",
+     "prob": 0.893
+    },
+    {
+     "seleccion": "Vitória SC: más de 0.5 goles",
+     "prob": 0.853
+    },
+    {
+     "seleccion": "Vitória SC o empate",
+     "prob": 0.853
+    }
+   ],
+   "siguientes": [
+    {
+     "seleccion": "Rio Ave: menos de 3.5 fueras de juego",
+     "prob": 0.847
+    },
+    {
+     "seleccion": "Partido: menos de 5.5 fueras de juego",
+     "prob": 0.837
+    },
+    {
+     "seleccion": "Vitória SC: menos de 3.5 tarjetas",
+     "prob": 0.829
+    },
+    {
+     "seleccion": "Partido: más de 2.5 corners en el 1er tiempo",
+     "prob": 0.801
+    }
+   ]
+  }
+ ]
+}
